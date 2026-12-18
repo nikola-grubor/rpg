@@ -116,7 +116,9 @@ WORLD.add({
    "file": "5308137c-6935-4cde-a877-0f6f03f27743.jpg",
    "title": "RIP Ivellious, forever in our hearts",
    "c": "",
-   "who": [],
+   "who": [
+    "ivellious"
+   ],
    "v": "seen"
   },
   {
@@ -701,7 +703,9 @@ WORLD.add({
    "file": "e3ce2083-26f2-4afd-86c1-439e43349260.jpg",
    "title": "August, August's sister and the old man",
    "c": "",
-   "who": [],
+   "who": [
+    "august"
+   ],
    "v": "seen"
   },
   {
@@ -1592,7 +1596,8 @@ WORLD.add({
    "c": "avernus",
    "who": [
     "oroz",
-    "argie"
+    "argie",
+    "langwrath"
    ],
    "v": "seen"
   }

@@ -820,7 +820,8 @@ WORLD.add({
      "v": "seen",
      "who": [
       "brox",
-      "hazirawn"
+      "hazirawn",
+      "rezmir"
      ]
     }
    ]

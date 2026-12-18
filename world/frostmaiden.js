@@ -1664,6 +1664,21 @@ WORLD.add({
    ]
   },
   {
+   "id": "kostchtchie",
+   "name": "Kostchtchie",
+   "kind": "person",
+   "role": "Demon lord of giants",
+   "facts": [],
+   "links": [
+    [
+     "bhaal",
+     "odd",
+     "The DM once wondered if he is Bhaal"
+    ]
+   ],
+   "av": "kostchtchie"
+  },
+  {
    "id": "ibrin-lodge",
    "name": "The Ibrin Hunting Lodge",
    "kind": "faction",

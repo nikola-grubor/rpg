@@ -1354,6 +1354,24 @@ WORLD.add({
    "av": "bhaal"
   },
   {
+   "id": "lulu",
+   "name": "Lulu",
+   "kind": "creature",
+   "role": "Hollyphant",
+   "facts": [],
+   "links": [],
+   "av": "lulu"
+  },
+  {
+   "id": "cyric",
+   "name": "Cyric",
+   "kind": "power",
+   "role": "The Mad God",
+   "facts": [],
+   "links": [],
+   "av": "cyric"
+  },
+  {
    "id": "glasya",
    "name": "Glasya",
    "kind": "power",
@@ -3882,6 +3900,14 @@ WORLD.add({
      "Won the Lockbox at their auction (S02E18)"
     ]
    ]
+  },
+  {
+   "id": "thay",
+   "name": "Red Wizards of Thay",
+   "kind": "faction",
+   "role": "The Ruby Throne",
+   "facts": [],
+   "links": []
   },
   {
    "id": "aemron",

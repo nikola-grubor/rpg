@@ -315,6 +315,26 @@ WORLD.add({
    ]
   },
   {
+   "id": "liara",
+   "name": "Liara Portyr",
+   "kind": "person",
+   "role": "Marshal of Baldur's Gate",
+   "facts": [],
+   "links": [
+    [
+     "flaming-fist",
+     "member",
+     "Her army"
+    ],
+    [
+     "baldurs-gate",
+     "",
+     "Brought the Chultan artifacts to its Hall of Wonders"
+    ]
+   ],
+   "av": "liara"
+  },
+  {
    "id": "baldurs-gate",
    "name": "Baldur's Gate",
    "kind": "place",
