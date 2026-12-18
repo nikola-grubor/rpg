@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The world map</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="skins.css">
+<style>
+/* A poster: every in-world character and their connections, outlined by campaign. Screenshot at 3840×2160. */
+body{margin:0;background:var(--bg)}
+svg{display:block;width:100vw;height:auto}
+.back{margin:24px 60px;font:400 18px "Alegreya Sans",sans-serif;color:var(--mute)}
+.title{font:700 96px/1 Alegreya,Georgia,serif;fill:var(--bone)}
+.sub{font:400 28px "Alegreya Sans",sans-serif;fill:var(--mute)}
+.key{font:400 21px "Alegreya Sans",sans-serif;fill:var(--mute)}
+.cname{font:700 40px Alegreya,Georgia,serif}
+.npc{font:500 21px "Alegreya Sans",sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:6px;stroke-linejoin:round}
+.pc{font:700 28px Alegreya,Georgia,serif;fill:var(--bone);paint-order:stroke;stroke:var(--bg);stroke-width:7px;stroke-linejoin:round}
+</style>
+<script src="emblems.js"></script>
+<script src="avernus-data.js"></script>
+<script src="world/world.js"></script>
+<script src="world/avernus-bridge.js"></script>
+<script src="world/boot.js"></script>
+<script src="world/graph.js"></script>
+</head>
+<body>
+<svg id="map" viewBox="0 0 3840 2160" role="img" aria-label="Every character across the campaigns and how they are connected"></svg>
+<p class="back"><a href="world.html">Back to the World</a> · to save the poster, see the README (it is a 3840×2160 screenshot)</p>
+<script>
+/* Colours: a campaign's skin accent where it has one, otherwise its own. */
+const OWN={rot:"#c79bf2",skt:"#9fb6c9",pota:"#e8a06a",explorers:"#e3cf8a",scoundrels:"#e58fb0"};
+function campColour(c){const el=document.createElement("i");el.setAttribute("data-skin",c);document.body.appendChild(el);
+  const v=getComputedStyle(el).getPropertyValue("--brass").trim(),base=getComputedStyle(document.body).getPropertyValue("--brass").trim();el.remove();
+  return OWN[c]||(v&&v!=base?v:"#cfc6b8")}
+const LINE={ally:"#7fb3d5",enemy:"#d9776b",family:"#e3c27a",love:"#e48bb5",pact:"#b48cf0"};
+
+function mulberry32(a){return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+
+function draw(W){
+  const G=posterGraph(W),Wd=3840,Ht=2160,top=230,pad=60,rnd=mulberry32(1494);
+  const cv=document.createElement("canvas").getContext("2d");
+  const width=n=>{cv.font=n.pc?"700 28px Alegreya":"500 21px 'Alegreya Sans'";return cv.measureText(n.name).width};
+  /* anchors: Avernus in the middle, the others round it in timeline order */
+  const others=G.camps.filter(c=>c!="avernus"),A={},cx=Wd/2,cy=(Ht+top)/2;
+  if(G.camps.includes("avernus"))A.avernus=[cx,cy];
+  others.forEach((c,i)=>{const t=Math.PI*(1+2*i/others.length);A[c]=[cx+1500*Math.cos(t),cy+740*Math.sin(t)]});
+  const N=G.nodes.map(n=>{const ax=n.camps.reduce((s,c)=>s+A[c][0],0)/n.camps.length,ay=n.camps.reduce((s,c)=>s+A[c][1],0)/n.camps.length;
+    return Object.assign(n,{ax,ay,x:ax+(rnd()-.5)*120,y:ay+(rnd()-.5)*120,r:n.pc?16:9,w:width(n)})});
+  const by=Object.fromEntries(N.map(n=>[n.id,n]));
+  for(let it=0;it<1400;it++){
+    const cool=1-it/1400;
+    for(const n of N){n.vx=(n.ax-n.x)*.025;n.vy=(n.ay-n.y)*.025}
+    for(const e of G.edges){const a=by[e.a],b=by[e.b],dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy)||1,k=(e.cross?0:.004)*(d-120)/d;
+      a.vx+=dx*k;a.vy+=dy*k;b.vx-=dx*k;b.vy-=dy*k}
+    for(let i=0;i<N.length;i++)for(let j=i+1;j<N.length;j++){const a=N[i],b=N[j];let dx=b.x-a.x,dy=b.y-a.y,d2=dx*dx+dy*dy||1;
+      if(d2<40000){const f=300/d2;a.vx-=dx*f;a.vy-=dy*f;b.vx+=dx*f;b.vy+=dy*f}}
+    for(const n of N){const m=40*cool+4;n.x+=Math.max(-m,Math.min(m,n.vx));n.y+=Math.max(-m,Math.min(m,n.vy));
+      n.x=Math.max(pad+n.w/2,Math.min(Wd-pad-n.w/2,n.x));n.y=Math.max(top+n.r,Math.min(Ht-pad-40,n.y))}
+    /* labels sit under their dot: push overlapping boxes apart along the shorter overlap */
+    for(let pass=0;pass<3;pass++)for(let i=0;i<N.length;i++)for(let j=i+1;j<N.length;j++){const a=N[i],b=N[j],dx=b.x-a.x,dy=b.y-a.y;
+      const ox=(a.w+b.w)/2+16-Math.abs(dx),oy=Math.max(a.r,b.r)+40-Math.abs(dy);
+      if(ox>0&&oy>0){if(ox*.45<oy){const s=(dx<0?-1:1)*ox/2;a.x-=s;b.x+=s}else{const s=(dy<0?-1:1)*oy/2;a.y-=s;b.y+=s}}}
+    for(const n of N){n.x=Math.max(pad+n.w/2,Math.min(Wd-pad-n.w/2,n.x));n.y=Math.max(top+n.r,Math.min(Ht-pad-40,n.y))}
+  }
+  const placed=[];
+  const col=Object.fromEntries(G.camps.map(c=>[c,campColour(c)])),esc=W.esc;
+  let defs="",blobs="",lines="",dots="",labels="",names="";
+  for(const c of G.camps){
+    const M=N.filter(n=>n.camps.includes(c)),circ=(r,f)=>M.map(n=>`<circle cx="${n.x.toFixed(1)}" cy="${(n.y+12).toFixed(1)}" r="${r}" fill="${f}"/>`).join("");
+    defs+=`<mask id="m-${c}" maskUnits="userSpaceOnUse" x="0" y="0" width="${Wd}" height="${Ht}"><rect width="${Wd}" height="${Ht}" fill="black"/>${circ(88,"white")}${circ(84,"black")}</mask>`;
+    blobs+=`<g class="camp" data-c="${c}"><g opacity=".07">${circ(86,col[c])}</g><rect width="${Wd}" height="${Ht}" fill="${col[c]}" opacity=".55" mask="url(#m-${c})"/></g>`;
+    const few=Math.min(...M.map(n=>n.camps.length)),core=M.filter(n=>n.camps.length==few),mx=core.reduce((t,n)=>t+n.x,0)/core.length,my=core.reduce((t,n)=>t+n.y,0)/core.length;
+    /* the title sits above or below its cluster, whichever is nearer once it touches no name and fits on the page */
+    const up=A[c][1]<cy-1,em=(EMBLEMS[c]||"").replace('class="emblem"','class="emblem" x="0" y="0" width="48" height="48"');
+    cv.font="700 40px Alegreya";const tw=cv.measureText(W.C[c].name).width+60,minX=Math.min(...core.map(n=>n.x-n.w/2)),maxX=Math.max(...core.map(n=>n.x+n.w/2));
+    const hits=(x0,y)=>N.some(n=>n.x+n.w/2>x0&&n.x-n.w/2<x0+tw&&n.y-n.r-6<y+12&&n.y+n.r+40>y-44)||placed.some(p=>x0<p[0]+p[2]&&p[0]<x0+tw&&Math.abs(p[1]-y)<60);
+    const fits=y=>y>=top+40&&y<=Ht-pad;
+    const tryFrom=(x0,y,step)=>{let k=0;while(k<8&&hits(x0,y)){y+=step;k++}return fits(y)&&!hits(x0,y)?[k,x0,y]:[99,x0,y]};
+    const ya=Math.min(...core.map(n=>n.y))-80,yb=Math.max(...core.map(n=>n.y))+110;
+    /* above or below (centred, or lined up with either edge), else beside it; the side the cluster faces outward wins ties */
+    const cands=[mx-tw/2,minX,maxX-tw].map(x=>Math.max(pad,Math.min(Wd-pad-tw,x))).flatMap((x,i)=>[[...tryFrom(x,ya,-20),i,up?0:1],[...tryFrom(x,yb,20),i,up?1:0]]);
+    for(const x of [minX-tw-30,maxX+30])if(x>=pad&&x+tw<=Wd-pad)cands.push([...tryFrom(x,my+14,20),3,2]);
+    cands.sort((p,q)=>p[0]-q[0]||p[4]-q[4]||p[3]-q[3]);
+    const x0=cands[0][1];let y0=cands[0][2];
+    y0=Math.max(top+40,Math.min(Ht-pad,y0));
+    placed.push([x0,y0,tw]);
+    names+=`<g transform="translate(${x0.toFixed(0)},${y0.toFixed(0)})" style="color:${col[c]}">${em?`<g transform="translate(0,-36)">${em}</g>`:""}<text class="cname" x="${em?60:0}" y="0" fill="${col[c]}">${esc(W.C[c].name)}</text></g>`;
+  }
+  for(const e of G.edges){const a=by[e.a],b=by[e.b];
+    lines+=`<line x1="${a.x.toFixed(1)}" y1="${a.y.toFixed(1)}" x2="${b.x.toFixed(1)}" y2="${b.y.toFixed(1)}" stroke="${LINE[e.type]||"#a39b8f"}" stroke-width="${e.cross?3.5:2.5}" opacity="${e.cross?.85:.5}"/>`}
+  for(const n of N){const c=col[n.camps[0]];
+    dots+=`<circle cx="${n.x.toFixed(1)}" cy="${n.y.toFixed(1)}" r="${n.r}" fill="${c}" stroke="${n.camps.length>1?"#f6efe4":"#131211"}" stroke-width="${n.camps.length>1?4:2}"/>`;
+    labels+=`<text class="${n.pc?"pc":"npc"}" x="${n.x.toFixed(1)}" y="${(n.y+n.r+(n.pc?30:24)).toFixed(1)}" text-anchor="middle">${esc(n.name)}</text>`}
+  const pcN=N.filter(n=>n.pc).length,keyItems=[["Allies","ally"],["Enemies","enemy"],["Family","family"],["Love","love"],["Pacts","pact"],["Other","x"]];
+  const key=keyItems.map(([t,k],i)=>`<g transform="translate(${2700+i*175},150)"><line x1="0" y1="-7" x2="44" y2="-7" stroke="${LINE[k]||"#a39b8f"}" stroke-width="4"/><text class="key" x="54" y="0">${t}</text></g>`).join("")
+    +`<g transform="translate(2700,104)"><circle cx="9" cy="-8" r="9" fill="#cfc6b8" stroke="#f6efe4" stroke-width="4"/><text class="key" x="30" y="0">In more than one campaign</text><circle cx="360" cy="-8" r="16" fill="#cfc6b8"/><text class="key" x="388" y="0">Player character</text></g>`;
+  document.getElementById("map").innerHTML=`<defs>${defs}</defs><rect width="${Wd}" height="${Ht}" fill="var(--bg)"/>${blobs}${lines}${dots}${labels}${names}
+<text class="title" x="${pad}" y="130">The World</text><text class="sub" x="${pad+4}" y="185">${G.camps.length} campaigns · ${pcN} player characters · ${N.length-pcN} others · ${G.edges.length} connections</text>${key}`;
+  window.MAP_DONE=true;
+}
+WORLD.ready(()=>document.fonts.ready.then(()=>draw(WORLD)));
+</script>
+</body>
+</html>

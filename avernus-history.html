@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en" data-campaign="avernus">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avernus: the story so far</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="skins.css">
+<style>
+.top h1{font-size:clamp(40px,6vw,68px)}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0}
+#count{color:var(--mute);font-size:16px}
+.row{display:grid;grid-template-columns:104px minmax(0,1fr);gap:4px 20px;padding:18px 0;border-top:1px solid var(--line)}
+.row .c{font:700 18px Alegreya,serif;color:var(--brass);font-variant-numeric:tabular-nums}
+.row .d{font-size:16px;color:var(--mute)}
+.row h3{font-size:21px;margin:0 0 4px}
+.row p{margin:0;font-size:18px;line-height:1.55;max-width:72ch;white-space:pre-line}
+.none{color:var(--mute);font-size:18px}
+@media(max-width:520px){.row{grid-template-columns:minmax(0,1fr)}.row>div:first-child{display:flex;gap:10px;align-items:baseline}}
+</style>
+<script src="world/world.js"></script>
+<script src="world/campaigns.js"></script>
+<script src="nav.js"></script>
+<script src="nav-players.js"></script>
+</head>
+<body>
+<nav class="site" aria-label="Site" data-campaign="avernus" data-page="history"></nav>
+<section class="band top"><div class="wrap">
+<h1>The story so far</h1>
+<p class="deck" id="deck"></p>
+<div class="tools"><input type="search" id="q" placeholder="Search the sessions" aria-label="Search the sessions"><span id="count"></span></div>
+<div id="rows"></div>
+</div></section>
+<script src="avernus-data.js"></script>
+<script>
+{
+const {LOG,NOW,LOC,esc,ord}=AV,$=id=>document.getElementById(id);
+const rows=[...LOG].sort((a,b)=>ord(b[0])-ord(a[0]));
+const day=s=>{const[y,m,x]=s.split('-').map(Number);return new Date(y,m-1,x).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})};
+$("deck").textContent=`Every session of Descent into Avernus, newest first. The last one was ${NOW}; the party is in ${LOC}.`;
+function draw(){const k=$("q").value.trim().toLowerCase(),r=rows.filter(s=>!k||s.join(" ").toLowerCase().includes(k));
+$("count").textContent=rows.length?`${r.length} of ${rows.length} sessions`:"";
+$("rows").innerHTML=rows.length?r.map(s=>`<div class="row"><div><div class="c">${esc(s[0])}</div><div class="d">${s[1]?day(s[1]):""}</div></div><div><h3>${esc(s[2])}</h3><p>${esc(s[3])}</p></div></div>`).join(""):'<p class="none">Nothing here yet.</p>'}
+$("q").addEventListener("input",draw);draw();
+}
+</script>
+</body>
+</html>

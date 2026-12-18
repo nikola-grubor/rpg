@@ -1,0 +1,97 @@
+/* The site's own look: every page starts here. Campaign colours and title fonts are skins in skins.css (data-campaign on <html>).
+   Page-specific rules live in each page's <style>. */
+:root,.site .toprow{color-scheme:dark;
+--bg:#1b1a18;--deep:#131211;--panel:#252320;--line:#3d3933;
+--ink:#f2eee8;--mute:#d6cfc4;--soft:#a39b8f;--bone:#f6efe4;
+--brass:#8db8d9;--fire:#ff6a2b;--blood:#c4313a;--styx:#6cc0b2;--dmc:#c9a2ff;
+--title-font:Alegreya,Georgia,serif;--title-weight:700}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip;font-variant-numeric:lining-nums}
+h1{font:var(--title-weight) clamp(44px,7vw,84px)/.95 var(--title-font);color:var(--bone);margin:0 0 .25em}
+h2{font:700 clamp(28px,3.6vw,40px)/1.1 Alegreya,Georgia,serif;color:var(--bone);margin:0 0 .35em}
+h3{font:700 21px/1.25 Alegreya,Georgia,serif;color:var(--bone);margin:0 0 .3em}
+p{margin:0 0 .9em;max-width:68ch}
+a{color:var(--brass);text-underline-offset:3px}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.alt{background:var(--panel)}
+.deck{color:var(--mute);font-size:21px;margin-bottom:24px}
+.scroll{overflow-x:auto}
+.num{font-variant-numeric:tabular-nums lining-nums}
+
+/* The menu (drawn by nav.js): a top row the same on every page, in the base colours (it re-declares them above),
+   and, inside a campaign, a second row in that campaign's skin (skins.css styles .camprow[data-campaign]). */
+.site{display:block;position:relative;z-index:20;background:var(--deep);border-bottom:1px solid var(--line)}
+.site .toprow,.site .camprow{display:flex;flex-wrap:wrap;align-items:center;gap:0 6px;padding:4px max(5vw,16px)}
+.site .toprow{position:relative;background:var(--deep);color:var(--ink)}
+.site .camprow{background:var(--panel);border-top:1px solid var(--line);padding-block:0}
+.site a,.site summary{display:inline-flex;align-items:center;min-height:48px;padding:0 10px;color:var(--mute);text-decoration:none;font:500 16px "Alegreya Sans",sans-serif;border-bottom:2px solid transparent;cursor:pointer}
+.site a:hover,.site summary:hover{color:var(--ink)}
+.site a[aria-current]{color:var(--bone);border-bottom-color:var(--brass)}
+.site .home{font:700 28px/1 Alegreya,Georgia,serif;color:var(--bone);margin-right:8px;padding:0 4px;border:0}
+.site .home:hover{color:var(--brass)}
+.site .camp{font:var(--title-weight) 21px/1 var(--title-font);color:var(--brass);padding:0 14px 0 0;margin-right:6px;border-right:1px solid var(--line);min-height:32px}
+.site .camp:hover{color:var(--bone)}
+.site .now{margin-left:auto;gap:6px}
+.site .now b{font:var(--title-weight) 18px/1 var(--title-font);color:var(--brass)}
+.site .now:hover b{color:var(--bone)}
+/* The Campaigns dropdown */
+.site .camps{position:relative}
+.site .camps summary{list-style:none;gap:6px}
+.site .camps summary::-webkit-details-marker{display:none}
+.site .camps summary::after{content:"";width:7px;height:7px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg);transition:transform .15s}
+.site .camps[open] summary{color:var(--bone)}
+.site .camps[open] summary::after{transform:translateY(2px) rotate(-135deg)}
+.site .camps .menu{position:absolute;top:100%;left:0;min-width:320px;max-width:min(420px,90vw);max-height:70vh;overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px;box-shadow:0 12px 32px rgba(0,0,0,.5);z-index:30}
+.site .camps ul{list-style:none;margin:0;padding:0}
+.site .camps .menu a{display:flex;min-height:44px;padding:6px 12px;border-radius:6px;border:0;color:var(--ink);line-height:1.3}
+.site .camps .menu a:hover{background:var(--deep)}
+.site .camps .menu a[aria-current]{color:var(--brass)}
+.site .camps .grp{margin:8px 12px 4px;padding-top:8px;border-top:1px solid var(--line);color:var(--mute);font-size:15px}
+.site .camps .grp:first-child{margin-top:2px;padding-top:0;border-top:0}
+@media(max-width:520px){
+ .site .toprow{padding-inline:12px;gap:0}.site .toprow a,.site .toprow summary{padding:0 6px}
+ .site .home{font-size:21px}.site .now{margin-left:0}
+ .site .camps{position:static}.site .camps .menu{left:12px;right:12px;min-width:0;max-width:none}
+ .site .camprow{padding-inline:12px;gap:0;flex-wrap:nowrap;overflow-x:auto;white-space:nowrap}.site .camprow a{flex:none;padding:0 6px}.site .camp{padding-right:10px}}
+
+nav.scroll{display:flex;gap:2px;padding:6px max(5vw,16px);background:var(--deep);border-bottom:1px solid var(--line);white-space:nowrap}
+nav.scroll a{flex:none;color:var(--mute);text-decoration:none;padding:10px 12px;border-radius:6px;font-weight:500}
+nav.scroll a:hover{color:var(--ink);background:var(--panel)}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:5}}
+
+input[type=search],select{font:16px "Alegreya Sans",sans-serif;padding:10px 14px;min-height:46px;border-radius:8px;border:1px solid var(--line);background:var(--deep);color:var(--ink)}
+input[type=search]{flex:1 1 240px}
+input::placeholder{color:var(--soft)}
+button{font:500 16px "Alegreya Sans",sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--soft)}
+button[aria-pressed=true]{background:var(--brass);border-color:var(--brass);color:var(--deep)}
+:focus-visible{outline:2px solid var(--brass);outline-offset:2px}
+footer,.note{color:var(--soft);font-size:16px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
+/* Site-wide additions: home link, form fields, DM boxes, clocks, chips */
+input[type=text],input[type=date],input[type=number],textarea{font:18px/1.5 "Alegreya Sans",sans-serif;padding:9px 12px;border-radius:8px;border:1px solid var(--line);background:var(--deep);color:var(--ink);width:100%}
+input[type=text]:hover,input[type=date]:hover,textarea:hover{border-color:var(--soft)}
+textarea{resize:vertical;min-height:84px;display:block}
+input[type=checkbox]{width:22px;height:22px;accent-color:var(--brass);margin:0;flex:none}
+.btn{background:var(--brass);border-color:var(--brass);color:var(--deep);font-weight:700}
+.btn:hover{filter:brightness(1.12)}
+.dm{margin-top:14px;padding:12px 14px;border:1px dashed var(--dmc);border-radius:8px;color:var(--ink);font-size:18px;line-height:1.5}
+.dm b{color:var(--dmc)}
+.opt{margin-top:14px;padding:12px 14px;border:1px solid var(--line);border-radius:8px;color:var(--mute);font-size:18px;line-height:1.5}
+.opt b{color:var(--bone)}
+.pips{display:flex;gap:6px;flex-wrap:wrap}
+.pips i{width:18px;height:18px;border-radius:50%;border:2px solid var(--brass)}
+.pips i.on{background:var(--brass)}
+.pips i.plan{background:repeating-linear-gradient(45deg,var(--brass) 0 2px,transparent 2px 5px)}
+
+/* Links in lists and headings: quiet until pointed at. Links in running text keep their underline. */
+.hotl a,.town a,.box li a,.sug h3 a,.npc h3 a,aside li button,.dr button,.card h3 a{text-decoration:none!important}
+:is(.hotl a,.town a,.box li a,.sug h3 a,.npc h3 a,aside li button,.dr button,.card h3 a):is(:hover,:focus-visible){text-decoration:underline!important;color:var(--brass)!important}
+
+/* Orange (--fire) means "needs attention now": errors, deletes, deadly fights, cliffhangers, enemies. Everything else uses brass. */
+.chip{display:inline-flex;align-items:center;gap:6px;padding:3px 12px;border:1px solid var(--line);border-radius:999px;font-size:16px;color:var(--bone);text-decoration:none;line-height:1.5}
+a.chip:hover{border-color:var(--brass);color:var(--brass)}
+.tbd{color:var(--soft);font-style:italic}

@@ -1,0 +1,47 @@
+/* The connection map with its side panel: the Avernus People page and each campaign's page (webmap.js). */
+:root{--pact:#c9a2ff;--love:#ff8fb1;--odd:#b3a196;--kin:#f0dcc4;--foe:#c2876c}
+.tools{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;margin:20px 0}
+.types{display:flex;flex-wrap:wrap;gap:8px}
+.tools .sw{width:18px;height:4px;border-radius:2px;display:inline-block;margin-right:8px;vertical-align:middle}
+.tools button[aria-pressed]{background:transparent;color:var(--ink);border-color:var(--line)}
+.tools button[aria-pressed=true]{border-color:var(--soft)}
+.tools button[aria-pressed=false]{opacity:.45;text-decoration:line-through}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:24px;align-items:start}
+@media(max-width:940px){.stage{grid-template-columns:minmax(0,1fr)}}
+.map{background:radial-gradient(ellipse at 50% 45%,var(--glow,var(--panel)),var(--deep) 72%);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.map svg{display:block;width:100%}
+.map svg text{font:500 15px "Alegreya Sans",sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--deep);stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+.map svg .pc text{font:700 18px Alegreya,serif;fill:var(--bone)}
+.map svg .n{cursor:pointer}
+.map svg .n circle{stroke:var(--deep);stroke-width:2}
+.map svg .n:focus-visible{outline:none}
+.map svg .n:focus-visible circle{stroke:var(--brass);stroke-width:3}
+.map svg .dim{opacity:var(--dim,.13)}
+.map svg .n.dim:not(.pc) text{display:none}
+.map svg .n.dim:is(:hover,:focus){opacity:1}
+.map svg .n.dim:is(:hover,:focus) text{display:inline}
+.map svg line{stroke-width:1.6;opacity:.55}
+.map svg line.hi{stroke-width:3;opacity:1}
+aside{background:var(--panel);border-radius:12px;padding:24px 24px 12px}
+@media(min-width:941px){aside{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto}}
+aside h3{font-size:28px;margin-bottom:6px}
+aside .role{color:var(--brass);font-size:16px;line-height:1.4;margin-bottom:6px}
+aside .at{font-size:16px;color:var(--mute);margin-bottom:14px}
+aside .at b{color:var(--bone)}
+dl.mot{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 16px;margin:18px 0 0;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+dl.mot dt{font:700 16px/1.5 Alegreya,serif;color:var(--brass)}
+dl.mot dd{margin:0;line-height:1.5}
+ul.lore{list-style:disc;padding-left:1.2em}
+ul.lore li{display:list-item;border:0;padding:0;margin-bottom:8px;line-height:1.5}
+aside .k{font:700 16px Alegreya,serif;color:var(--brass);margin-top:18px}
+aside ul{list-style:none;padding:0;margin:6px 0 0}
+aside li{padding:12px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:12px minmax(0,1fr);gap:12px}
+aside li i{width:12px;height:12px;border-radius:50%;margin-top:7px}
+aside li button{min-height:32px;padding:0;border:0;border-radius:0;font:700 18px "Alegreya Sans",sans-serif;color:var(--bone);text-decoration:underline;text-decoration-color:var(--soft);text-underline-offset:3px;background:none}
+aside li button:hover{color:var(--brass)}
+aside li span{display:block;color:var(--mute);font-size:16px;line-height:1.45}
+aside li em{font-style:normal;font-weight:700}
+aside .more{margin:14px 0 6px}
+.mapkey{list-style:none;display:flex;flex-wrap:wrap;gap:6px 20px;margin:12px 0 0;padding:0;color:var(--mute);font-size:16px}
+.mapkey li{display:flex;align-items:center;gap:8px}
+.mapkey i{width:12px;height:12px;border-radius:50%}

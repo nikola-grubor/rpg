@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en" data-campaign="avernus">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avernus people</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="skins.css">
+<link rel="stylesheet" href="webmap.css">
+<style>
+:root{--glow:#3a1513}
+.top h1{font-size:clamp(40px,6vw,68px)}
+.top .deck{max-width:60ch}
+.groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:32px 40px}
+.groups h3{display:flex;align-items:center;gap:10px}
+.groups h3 i{width:12px;height:12px;border-radius:50%}
+.groups ul{list-style:none;padding:0;margin:0}
+.groups li{border-top:1px solid var(--line)}
+.groups li button{width:100%;display:flex;justify-content:space-between;align-items:center;border:0;border-radius:0;padding:8px 2px;text-align:left;background:none}
+.groups li button:hover span{color:var(--brass)}
+.groups li small{color:var(--mute);font-size:16px;font-variant-numeric:tabular-nums;margin-left:12px}
+.none{color:var(--mute);font-size:18px}
+</style>
+<script src="world/world.js"></script>
+<script src="world/campaigns.js"></script>
+<script src="nav.js"></script>
+<script src="nav-players.js"></script>
+</head>
+<body>
+<nav class="site" aria-label="Site" data-campaign="avernus" data-page="people"></nav>
+
+<section class="band top"><div class="wrap">
+<h1>People</h1>
+<p class="deck">Everyone the party has met, and who is tied to whom. Pick anyone on the map or in the list to see what the party knows about them.</p>
+<div class="tools">
+<input type="search" id="q" placeholder="Find a character" aria-label="Find a character" list="names">
+<datalist id="names"></datalist>
+<div id="types" class="types" role="group" aria-label="Show connection types"></div>
+</div>
+<div class="stage">
+<div class="map"><svg id="web" role="img" aria-label="Web of character connections"></svg></div>
+<aside id="info" aria-live="polite"></aside>
+</div>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+<h2>Everyone, grouped</h2>
+<div class="groups" id="dir"></div>
+</div></section>
+
+<script src="avernus-data.js"></script>
+<script src="webmap.js"></script>
+<script>
+{
+const G={pc:["Player characters","var(--brass)"],kin:["Kin & past lives","var(--kin)"],ally:["Allies & friends","var(--styx)"],power:["Gods & archdevils","var(--blood)"],foe:["Foes & agents","var(--foe)"]};
+const TY={family:["Family","var(--kin)"],ally:["Ally","var(--styx)"],enemy:["Enemy","var(--fire)"],pact:["Pact or bond","var(--pact)"],love:["Romance","var(--love)"],odd:["Complicated","var(--odd)"]};
+const {N,E,esc}=AV;
+const idx={};N.forEach((n,i)=>idx[n[0]]=i);
+const on={};Object.keys(TY).forEach(k=>on[k]=true);
+let sel=0;
+const svg=document.getElementById('web');
+const nb=i=>E.filter(e=>on[e[2]]&&(idx[e[0]]==i||idx[e[1]]==i));
+const web=WebMap(svg,{nodes:N.map(n=>({name:n[1],pc:n[2]=='pc',color:(G[n[2]]||G.ally)[1]})),edges:E.map(e=>({a:idx[e[0]],b:idx[e[1]],ties:[{type:e[2]}]})),types:TY,on,onPick:i=>pick(i)});
+function info(){
+const n=N[sel],c=nb(sel);
+document.getElementById('info').innerHTML=`<h3>${esc(n[1])}</h3><div class="role">${esc(n[3]).split(' · ').join('<br>')}</div>${n[4]?`<p>${esc(n[4])}</p>`:''}`+
+`<div class="k">${c.length} connection${c.length==1?'':'s'}${Object.values(on).every(Boolean)?'':' shown'}</div><ul>${c.map(e=>{const o=idx[e[0]]==sel?idx[e[1]]:idx[e[0]];return`<li><i style="background:${TY[e[2]][1]}"></i><div><button data-i="${o}">${esc(N[o][1])}</button><span><em style="color:${TY[e[2]][1]}">${TY[e[2]][0]}.</em> ${esc(e[3])}</span></div></li>`}).join('')}</ul>`;
+}
+function pick(i,quiet){sel=i;web.show(i);info();if(!quiet)try{history.replaceState(null,'','#'+N[i][0])}catch(e){}}
+document.getElementById('info').addEventListener('click',e=>{const b=e.target.closest('button[data-i]');if(b)pick(+b.dataset.i)});
+const tw=document.getElementById('types');
+tw.innerHTML=Object.entries(TY).map(([k,v])=>`<button id="t-${k}" data-t="${k}" aria-pressed="true"><span class="sw" style="background:${v[1]}"></span>${v[0]}</button>`).join('');
+tw.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.t;on[k]=!on[k];b.setAttribute('aria-pressed',on[k]);web.show(sel);info()});
+document.getElementById('names').innerHTML=N.map(n=>`<option value="${esc(n[1])}">`).join('');
+const q=document.getElementById('q');
+q.addEventListener('input',()=>{const k=q.value.trim().toLowerCase();if(k.length<2)return;let i=N.findIndex(n=>n[1].toLowerCase()==k);if(i<0)i=N.findIndex(n=>n[1].toLowerCase().includes(k));if(i>=0)pick(i)});
+const cnt=i=>E.filter(e=>idx[e[0]]==i||idx[e[1]]==i).length;
+document.getElementById('dir').innerHTML=Object.entries(G).map(([g,v])=>{const l=N.map((n,i)=>n[2]==g?`<li><button data-i="${i}"><span>${esc(n[1])}</span><small>${cnt(i)} links</small></button></li>`:'').join('');return l?`<div><h3><i style="background:${v[1]}"></i>${v[0]}</h3><ul>${l}</ul></div>`:''}).join('')+(N.some(n=>n[2]!='pc')?'':'<p class="none">Nothing here yet.</p>');
+document.getElementById('dir').addEventListener('click',e=>{const b=e.target.closest('button[data-i]');if(!b)return;pick(+b.dataset.i);document.querySelector('.stage').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
+const fromHash=()=>{const h=location.hash.slice(1);if(h in idx){pick(idx[h],true);return true}};
+if(N.length){if(!fromHash())pick(sel,true);else document.querySelector('.stage').scrollIntoView()}
+addEventListener('hashchange',fromHash);
+}
+</script>
+</body>
+</html>

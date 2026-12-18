@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Campaign</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="skins.css">
+<link rel="stylesheet" href="webmap.css">
+<link rel="stylesheet" href="world.css">
+<script src="avernus-data.js"></script>
+<script src="world/world.js"></script>
+<script src="world/avernus-bridge.js"></script>
+<script src="world/boot.js"></script>
+<script src="nav.js"></script>
+<script src="nav-players.js"></script>
+<script src="world/graph.js"></script>
+<script src="webmap.js"></script>
+<script src="world/campaign-map.js"></script>
+<script src="world/highlights.js"></script>
+</head>
+<body>
+<nav class="site" aria-label="Site" data-page="campaign"></nav>
+<main>
+<section class="band"><div class="wrap">
+<p class="meta"><a href="world.html" id="back">The World</a></p>
+<h1 id="name"></h1>
+<p class="meta" id="sub"></p>
+<p class="deck" id="summary"></p>
+<div id="more"></div>
+</div></section>
+<section class="band partyband" id="partyband" hidden><div class="wrap">
+<h2>The party</h2><div class="pcs" id="party"></div>
+<dl class="stats" id="numbers"></dl>
+</div></section>
+<section class="band alt" id="mapband" hidden><div class="wrap">
+<h2>Connections</h2><div id="map"></div>
+</div></section>
+<section class="band" id="sessband"><div class="wrap">
+<h2>Sessions</h2><ul class="sess" id="sessions"></ul>
+</div></section>
+<section class="band alt" id="tiesband"><div class="wrap">
+<h2>Ties to other campaigns</h2><ul class="impacts" id="ties"></ul>
+</div></section>
+<section class="band" id="peopleband"><div class="wrap">
+<h2>People, places and things</h2><div class="kinds" id="entries"></div>
+</div></section>
+</main>
+<script>
+WORLD.ready(()=>{
+const W=WORLD,esc=W.esc,$=s=>document.querySelector(s);
+$("#back").href=W.href("world.html");
+const SKINS=["avernus","frostmaiden","toa","oota"];
+let map=null;
+function draw(){
+ if(map)map.destroy();map=null;$("#map").innerHTML="";$("#mapband").hidden=true;
+ const id=decodeURIComponent(location.hash.slice(1))||W.order[0],c=W.C[id];
+ /* Wear the campaign's skin (skins.css) if it has one, the base otherwise */
+ if(c&&SKINS.includes(id))document.documentElement.dataset.campaign=id;else delete document.documentElement.dataset.campaign;
+ if(!c){$("#name").textContent="Not found";Nav.draw({page:"campaign"});return}
+ document.title=c.name;$("#name").textContent=c.name;
+ $("#sub").textContent=[c.years,c.system,W.CKIND[c.kind],c.played&&c.played[0]?"played "+c.played.filter(Boolean).join(" to "):"",c.inWorld?"":"outside the world"].filter(Boolean).join(" · ");
+ $("#summary").textContent=c.summary||"";
+ $("#more").innerHTML=(c.outcome?`<p><b>How it ended.</b> ${esc(c.outcome)}</p>`:"")+
+  (c.home?`<p><a href="${esc(c.home)}">Open the ${esc(c.name)} pages</a></p>`:"");
+ /* The party, each with an achievement title, then the campaign in numbers (world/highlights.js) */
+ const HL=campaignHighlights(W,id);
+ $("#partyband").hidden=!HL.party.length&&!HL.numbers.length;
+ const star='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.3l7.1-.7z"/></svg>';
+ $("#party").innerHTML=HL.party.map(m=>`<article class="pc"><div class="face"><span class="ini" aria-hidden="true">${esc(m.initials)}</span>${m.id?`<img src="portraits/${esc(id)}/${esc(m.id)}.jpg" alt="" onerror="if(/\\.jpg$/.test(this.src))this.src=this.src.replace(/\\.jpg$/,'.png');else this.remove()">`:""}</div>
+<div class="who"><h3>${m.id?`<a href="${W.href("codex.html",m.id)}">${esc(m.name)}</a>`:esc(m.name)}</h3>${m.cls||m.player?`<p class="cls">${esc(m.cls)}${m.cls&&m.player?" · ":""}${m.player?"played by "+esc(m.player):""}</p>`:""}
+${m.title?`<p class="ach${m.won?" won":""}">${star}<span><b>${esc(m.title)}</b><small>${esc(m.line)}</small></span></p>`:""}${m.id&&W.deedsOf(m.id,id).length?`<ul class="deedchips">${W.deedsOf(m.id,id).map(x=>`<li${x.v=="dm"?' class="dm"':""}><a href="${W.href("codex.html",m.id)}" title="${esc(x.why||"")}">${esc(x.t)}</a></li>`).join("")}</ul>`:""}</div></article>`).join("");
+ $("#party").previousElementSibling.hidden=!HL.party.length;
+ $("#numbers").innerHTML=HL.numbers.map(x=>`<div><dt>${esc(x.n)}</dt><dd>${x.href?esc(x.label).replace(esc(W.E[x.href].name),`<a href="${W.href("codex.html",x.href)}">${esc(W.E[x.href].name)}</a>`):esc(x.label)}</dd></div>`).join("");
+ /* The connection map: Avernus has its own page; a campaign without connections shows none */
+ $("#mapband").hidden=false;
+ if(id=="avernus")$("#map").innerHTML='<p><a href="avernus-characters.html">Open the Avernus connection map</a></p>';
+ else if(!(map=CampaignMap($("#map"),W,id)))$("#mapband").hidden=true;
+ const S=W.S[id]||[];
+ $("#sessions").innerHTML=S.length?S.map(s=>`<li${s.v=="dm"?' class="dm"':""}><h3>${esc(s.title||s.code)}</h3><p class="meta">${esc([s.code,s.date].filter(Boolean).join(" · "))}${s.v=="dm"?" · <b>DM only</b>":""}</p>${s.text?`<p>${esc(s.text)}</p>`:""}${s.more?`<details class="more"><summary>The longer account</summary>${s.more.split(/\n\n+/).map(p=>`<p>${esc(p)}</p>`).join("")}</details>`:""}</li>`).join(""):`<li><p class="note">No session notes for this campaign${c.home?": it has its own pages":""}.</p></li>`;
+ $("#ties").innerHTML=W.impactsFor(id).map(i=>W.impactHTML(i)).join("")||"<li class='note'>None recorded yet.</li>";
+ const E=W.byCampaign(id).sort((a,b)=>a.name.localeCompare(b.name));
+ $("#entries").innerHTML=E.length?Object.keys(W.KIND).filter(k=>E.some(e=>e.kind==k)).map(k=>`<div><h3>${W.KIND[k]}</h3><ul>${E.filter(e=>e.kind==k).map(e=>`<li><a href="${W.href("codex.html",e.id)}">${esc(e.name)}</a></li>`).join("")}</ul></div>`).join(""):"<p class='note'>Nothing in the codex yet.</p>";
+ Nav.draw({campaign:c?id:"",page:"overview"});
+}
+addEventListener("hashchange",draw);draw();
+});
+</script>
+</body>
+</html>

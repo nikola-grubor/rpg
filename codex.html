@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Codex</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="skins.css">
+<link rel="stylesheet" href="webmap.css">
+<link rel="stylesheet" href="world.css">
+<script src="avernus-data.js"></script>
+<script src="world/world.js"></script>
+<script src="world/avernus-bridge.js"></script>
+<script src="world/boot.js"></script>
+<script src="nav.js"></script>
+<script src="nav-players.js"></script>
+</head>
+<body>
+<nav class="site" aria-label="Site" data-page="codex"></nav>
+<main>
+<section class="band"><div class="wrap">
+<h1>Codex</h1>
+<p class="deck" id="deck">Everyone and everything, across every campaign.</p>
+<div class="cbar">
+<input type="search" id="q" placeholder="Search names and facts" aria-label="Search names and facts">
+<div class="kindbtns" role="group" aria-label="Show"></div>
+<select id="camp" aria-label="Campaign"><option value="">Every campaign</option></select>
+<p class="count" id="count" role="status"></p>
+</div>
+<div class="codex">
+<ul class="list" id="list" aria-label="Entries"></ul>
+<div class="main" id="main">
+<p class="backline"><a href="#" id="back" hidden></a></p>
+<article id="entry"><p class="note">Pick a name from the list.</p></article>
+</div>
+</div>
+</div></section>
+</main>
+<script>
+WORLD.ready(()=>{
+const W=WORLD,esc=W.esc,$=s=>document.querySelector(s);
+const cap=s=>s?s[0].toUpperCase()+s.slice(1):s;
+/* Kind buttons: one pressed at a time; "" is Everything */
+let kind="";
+$(".kindbtns").innerHTML=[["","Everything"],...Object.entries(W.KIND)].map(([k,v])=>`<button type="button" data-kind="${k}" aria-pressed="${k==""}">${v}</button>`).join("");
+$(".kindbtns").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;kind=b.dataset.kind;$(".kindbtns").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x==b));list()});
+for(const id of W.order)$("#camp").insertAdjacentHTML("beforeend",`<option value="${id}">${esc(W.C[id].name)}</option>`);
+const all=Object.values(W.E).sort((a,b)=>a.name.localeCompare(b.name));
+$("#deck").textContent=`Everyone and everything, across every campaign: ${all.length} entries.`;
+const cur=()=>decodeURIComponent(location.hash.slice(1));
+/* Keep the current entry in view inside the list, without moving the page */
+function keepInView(){const L=$("#list"),a=L.querySelector("a[aria-current]");if(!a||L.scrollHeight<=L.clientHeight)return;
+ const top=a.getBoundingClientRect().top-L.getBoundingClientRect().top+L.scrollTop,bottom=top+a.offsetHeight;
+ if(top<L.scrollTop||bottom>L.scrollTop+L.clientHeight)L.scrollTop=Math.max(0,top-L.clientHeight/3)}
+function list(){
+ const q=$("#q").value.trim().toLowerCase(),c=$("#camp").value;
+ const hit=all.filter(e=>(!kind||e.kind==kind)&&(!c||e.campaigns.includes(c))&&(!q||(e.name+" "+e.role+" "+e.facts.map(f=>f.t).join(" ")).toLowerCase().includes(q)));
+ $("#count").textContent=`${hit.length} found`;
+ $("#list").innerHTML=hit.map(e=>`<li><a href="${W.href("codex.html",e.id)}"${e.id==cur()?' aria-current="true"':""}><span class="nm">${esc(e.name)}</span><small>${esc([e.role,e.campaigns.map(i=>W.C[i]?W.C[i].name:i).join(", ")].filter(Boolean).join(" · "))}</small></a></li>`).join("")||"<li><p class='note'>Nothing matches.</p></li>";
+ keepInView();
+}
+function entry(){
+ const e=W.E[cur()];$("#main").scrollTop=0;
+ if(!e){if(cur())$("#entry").innerHTML="<p class='note'>Not in the codex.</p>";return}
+ document.title=e.name+" · Codex";
+ const camps=W.order.filter(i=>e.campaigns.includes(i));
+ const fact=f=>f.v=="dm"?`<li class="dm"><b>DM only.</b> ${esc(f.t)}</li>`:f.v=="idea"?`<li class="opt"><b>Idea, never played.</b> ${esc(f.t)}</li>`:`<li class="seen">${esc(f.t)}</li>`;
+ const note=n=>`<div class="${n.v=="dm"?"dm":n.v=="idea"?"opt":"seen"}">${n.v=="dm"?"<b>DM only.</b> ":n.v=="idea"?"<b>Idea, never played.</b> ":""}${n.h?`<b>${esc(n.h)}.</b> `:""}${esc(n.t).replace(/\n/g,"<br>")}</div>`;
+ const cross=W.impacts.filter(x=>(x.who||[]).includes(e.id));
+ const nm=id=>W.E[id]?`<a href="${W.href("codex.html",id)}">${esc(W.E[id].name)}</a>`:`<span class="gone">${esc(id)}</span>`;
+ /* Connections grouped by type, in the maps' order; an unknown type goes under Other and keeps its word */
+ const G={};for(const l of e.links){const t=W.TIES[l[1]]?l[1]:"other";(G[t]=G[t]||[]).push(l)}
+ const conn=(t,l)=>{const o=W.E[l[0]],word=t=="other"&&l[1]&&l[1]!="other"?`<b>${esc(cap(l[1]))}.</b> `:"";
+  return`<li><div class="who">${nm(l[0])}${o&&o.role?` <small>${esc(o.role)}</small>`:""}</div>${word||l[2]?`<p>${word}${esc(l[2]||"")}</p>`:""}</li>`};
+ const conns=Object.keys(W.TIES).filter(t=>G[t]).map(t=>`<div class="grp"><h4><i style="background:${W.TIES[t][1]}"></i>${W.TIES[t][2]}</h4><ul>${G[t].map(l=>conn(t,l)).join("")}</ul></div>`).join("");
+ /* Portraits: portraits/<campaign>/<id>.jpg or .png; Avernus in portraits/avernus/<id>.jpg */
+ const pic=i=>{const srcs=i=="avernus"?[`portraits/avernus/${e.av||e.id}.jpg`]:[`portraits/${i}/${e.id}.jpg`,`portraits/${i}/${e.id}.png`];
+  return `<figure class="face" data-c="${esc(i)}"><img src="${esc(srcs[0])}" data-next="${esc(srcs.slice(1).join(" "))}" alt="Portrait of ${esc(e.name)} in ${esc(W.C[i].name)}" onerror="const n=this.dataset.next.split(' ').filter(Boolean);if(n.length){this.dataset.next=n.slice(1).join(' ');this.src=n[0]}else this.closest('figure').remove()"><figcaption>${esc(W.C[i].name)}</figcaption></figure>`};
+ $("#entry").innerHTML=`<div class="faces">${camps.map(pic).join("")}</div><h2>${esc(e.name)}</h2><p class="chips"><span>${esc(W.KIND[e.kind]||e.kind)}</span>${e.role?`<span>${esc(e.role)}</span>`:""}${e.av?`<a href="avernus-characters.html#${esc(e.av)}">On the Avernus People page</a>`:""}</p>`+
+  (camps.length?`<p class="tags">${camps.map(i=>`<a href="${W.href("campaign.html",i)}">${esc(W.C[i].name)}</a>`).join("")}</p>`:"")+
+  (W.profilesOf(e.id).length?`<div class="profiles">${W.profilesOf(e.id).map(x=>W.profileHTML(x,camps.length>1)).join("")}</div>`:"")+
+  (W.deedsOf(e.id).length?`<section class="camp rel deeds"><h3>Achievements</h3><ul class="deedlist">${camps.filter(i=>W.deedsOf(e.id,i).length).map(i=>W.deedsOf(e.id,i).map(x=>W.deedHTML(x,camps.length>1)).join("")).join("")}</ul></section>`:"")+
+  camps.map(i=>{const F=W.facts(e,{c:i}),N=e.notes.filter(n=>n.c==i);return `<section class="camp"><h3>${esc(W.C[i].name)}</h3>${F.length?`<ul class="facts">${F.map(fact).join("")}</ul>`:N.length?"":"<p class='note'>Appears here.</p>"}${N.length?`<details class="more"><summary>In depth</summary>${N.map(note).join("")}</details>`:""}</section>`}).join("")+
+  (cross.length?`<section class="camp rel"><h3>Across campaigns</h3><ul class="impacts">${cross.map(x=>W.impactHTML(x)).join("")}</ul></section>`:"")+
+  (conns?`<section class="camp rel conns"><h3>Connections</h3>${conns}</section>`:"");
+}
+/* Back: offered after following a link inside the entry; the browser's history does the rest */
+let from=null,backTo=null;
+$("#entry").addEventListener("click",e=>{const a=e.target.closest('a[href^="codex.html"]');if(a)from=cur()});
+$("#back").addEventListener("click",e=>{e.preventDefault();history.back()});
+function back(){backTo=from&&from!=cur()?from:null;from=null;const b=$("#back");
+ if(backTo&&W.E[backTo]){b.hidden=false;b.textContent="Back to "+W.E[backTo].name}else{b.hidden=true;b.textContent=""}}
+const both=()=>{back();list();entry()};
+$("#q").addEventListener("input",list);$("#camp").addEventListener("change",list);
+addEventListener("hashchange",both);both();
+});
+</script>
+</body>
+</html>

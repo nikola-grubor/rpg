@@ -1,0 +1,29 @@
+/* Campaign skins over base.css. A page wears one by setting data-campaign on <html>: the Avernus pages always,
+   campaign.html for the campaign it shows. A skin sets the colours and the title font; everything else is the base.
+   [data-skin=<id>] applies a skin's colours to one element only (the World timeline's emblems), and .camprow[data-campaign=<id>] to the menu's second row.
+   Every skin must pass the contrast checks in tests/test-layout.html. --fire stays orange everywhere: it means "needs attention now". */
+
+/* Descent into Avernus: blood, brass and blackletter */
+:root[data-campaign=avernus],[data-skin=avernus],.camprow[data-campaign=avernus]{
+--bg:#1c0b0d;--deep:#130709;--panel:#2a1212;--line:#55291f;
+--ink:#f5ebe0;--mute:#d4bdae;--soft:#ab9385;--bone:#f0dcc4;
+--brass:#e3a857;--fire:#ff6a2b;--blood:#c4313a;--styx:#6cc0b2;
+--title-font:"Grenze Gotisch",Georgia,serif;--title-weight:600}
+
+/* Rhyme of the Frostmaiden: ice */
+:root[data-campaign=frostmaiden],[data-skin=frostmaiden],.camprow[data-campaign=frostmaiden]{
+--bg:#121820;--deep:#0c1117;--panel:#1a2330;--line:#2e3d50;
+--ink:#eef4f8;--mute:#c9d6e2;--soft:#93a4b6;--bone:#f2f7fb;
+--brass:#9fd3f0;--fire:#ff6a2b;--blood:#c4313a;--styx:#6cc0b2}
+
+/* Tomb of Annihilation: jungle */
+:root[data-campaign=toa],[data-skin=toa],.camprow[data-campaign=toa]{
+--bg:#121a14;--deep:#0b110d;--panel:#19251c;--line:#2f4433;
+--ink:#eef3ea;--mute:#cddbc8;--soft:#97ab93;--bone:#f3f6ea;
+--brass:#b8d77a;--fire:#ff6a2b;--blood:#c4313a;--styx:#6cc0b2}
+
+/* Out of the Abyss: the Underdark, violet dark with glowing-fungus teal */
+:root[data-campaign=oota],[data-skin=oota],.camprow[data-campaign=oota]{
+--bg:#17121e;--deep:#0f0b14;--panel:#211a2b;--line:#3a2f4a;
+--ink:#f1ecf6;--mute:#d4cbe0;--soft:#a397b5;--bone:#f5f0fa;
+--brass:#7fd6c0;--fire:#ff6a2b;--blood:#c4313a;--styx:#6cc0b2}

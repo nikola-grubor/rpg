@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our table</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="skins.css">
+<style>
+.top h1{font-size:clamp(40px,6vw,68px)}
+.welcome{font-size:21px;line-height:1.55;max-width:62ch;white-space:pre-line}
+.now{display:flex;flex-wrap:wrap;gap:8px 28px;font-size:18px;color:var(--mute);margin:18px 0 0}
+.now b{color:var(--bone)}
+.stand{list-style:none;padding:0;margin:0;max-width:72ch}
+.stand li{border-top:1px solid var(--line);padding:12px 0;font-size:18px;line-height:1.5}
+.stand li b{color:var(--bone)}
+.go{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-top:8px}
+.go a{display:block;padding:18px 20px;border:1px solid var(--line);border-radius:12px;background:var(--panel);text-decoration:none;color:var(--ink)}
+.go a:hover{border-color:var(--brass)}
+.go a b{display:block;font:700 21px Alegreya,serif;color:var(--brass);margin-bottom:4px}
+.go a span{color:var(--mute);font-size:16px;line-height:1.4}
+.none{color:var(--mute);font-size:18px}
+</style>
+<script src="world/world.js"></script>
+<script src="world/campaigns.js"></script>
+<script src="nav.js"></script>
+<script src="nav-players.js"></script>
+</head>
+<body>
+<nav class="site" aria-label="Site" data-page="home"></nav>
+
+<section class="band top"><div class="wrap">
+<h1>Our table</h1>
+<div id="welcome"></div>
+<p class="now" id="now"></p>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+<h2>Avernus: where things stand</h2>
+<ul class="stand" id="stand"></ul>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>Read on</h2>
+<div class="go">
+<a href="avernus-history.html"><b>The story so far</b><span>Every Avernus session, newest first.</span></a>
+<a href="avernus-party.html"><b>The party</b><span>Beliefs, Belief dice and gear.</span></a>
+<a href="avernus-characters.html"><b>People</b><span>Everyone the party has met, on a map of who knows whom.</span></a>
+<a href="avernus-threads.html"><b>Open questions</b><span>What the party is still trying to find out.</span></a>
+<a href="world.html"><b>The World</b><span>Every campaign we have played in this world, in order.</span></a>
+<a href="codex.html"><b>Codex</b><span>Every person, place and power, across the campaigns.</span></a>
+<a href="memes.html"><b>Memes</b><span>From the table, over the years.</span></a>
+</div>
+</div></section>
+
+<script src="avernus-data.js"></script>
+<script>
+{
+const {esc,WELCOME,NOW,LOC,STAND}=AV,$=id=>document.getElementById(id);
+$("welcome").innerHTML=WELCOME?`<p class="welcome">${esc(WELCOME)}</p>`:"";
+$("now").innerHTML=`<span>Last session: <b>${esc(NOW)}</b></span><span>The party is in <b>${esc(LOC)}</b></span>`;
+$("stand").innerHTML=STAND.length?STAND.map(([a,b])=>`<li><b>${esc(a)}</b> ${esc(b)}</li>`).join(""):'<li class="none">Nothing here yet.</li>';
+}
+</script>
+</body>
+</html>
