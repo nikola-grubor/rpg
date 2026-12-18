@@ -956,15 +956,20 @@ WORLD.add({
    "id": "paavu",
    "name": "Paavu the Monolith",
    "kind": "person",
-   "role": "Goliath, holder of Oyaminartok's spirit",
+   "role": "Goliath, the chosen one who did not know it",
    "facts": [
     {
-     "t": "Kannuki was her chosen, and in the end they lived their lives together in the tribe.",
+     "t": "Searched for years for the one who carried Oyaminartok's spirit, and was sure she had found him in Kannuki. The spirit was in her all along (E13).",
      "v": "seen",
      "c": "frostmaiden"
     },
     {
-     "t": "Thought Kannuki held Oyaminartok's spirit, but held it herself. Saved from the Nightwalker, she went to save the other clans.",
+     "t": "The Nightwalker hunted her as the chosen one; the lodge killed it (E13-14). Harad tried to keep her by threats, and the lodge sent her on to save the other clans (E14-15).",
+     "v": "seen",
+     "c": "frostmaiden"
+    },
+    {
+     "t": "Kannuki was her chosen, and in the end they lived their lives together in the tribe.",
      "v": "seen",
      "c": "frostmaiden"
     }
@@ -1000,6 +1005,14 @@ WORLD.add({
      "enemy",
      "The Nightwalker hunted her (E13-14)"
     ]
+   ],
+   "notes": [
+    {
+     "t": "Paavu spent years looking for the chosen one: the child who carried Oyaminartok, the Wanderer, the white-furred spirit who helps those in need. When she met Kannuki, raised by yetis, gifted with magic and never put to the Trials, she was certain. \"It is him. I've searched so long.\"\n\nShe was right about everything except whom. The spirit had been in her the whole time (E13). The Nightwalker knew it before she did, and it came hunting her, not him. When the lodge had killed it and Harad tried to hold her by threats, they sent her on, and she went the way the Wanderer goes: to save the other clans (E14-15).\n\nThe one she named chosen chose too. Annam, Auril and Oyaminartok all vied for Kannuki, and he took Oyaminartok, the spirit she carried. In the end the two of them lived their lives together in the tribe. She went looking for the chosen one, and found the one who would choose her.",
+     "v": "seen",
+     "c": "frostmaiden",
+     "h": "The chosen one"
+    }
    ]
   },
   {
