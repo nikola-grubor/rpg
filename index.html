@@ -3,65 +3,101 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Our table</title>
+<title>The world</title>
 <link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="base.css">
 <link rel="stylesheet" href="skins.css">
-<style>
-.top h1{font-size:clamp(40px,6vw,68px)}
-.welcome{font-size:21px;line-height:1.55;max-width:62ch;white-space:pre-line}
-.now{display:flex;flex-wrap:wrap;gap:8px 28px;font-size:18px;color:var(--mute);margin:18px 0 0}
-.now b{color:var(--bone)}
-.stand{list-style:none;padding:0;margin:0;max-width:72ch}
-.stand li{border-top:1px solid var(--line);padding:12px 0;font-size:18px;line-height:1.5}
-.stand li b{color:var(--bone)}
-.go{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-top:8px}
-.go a{display:block;padding:18px 20px;border:1px solid var(--line);border-radius:12px;background:var(--panel);text-decoration:none;color:var(--ink)}
-.go a:hover{border-color:var(--brass)}
-.go a b{display:block;font:700 21px Alegreya,serif;color:var(--brass);margin-bottom:4px}
-.go a span{color:var(--mute);font-size:16px;line-height:1.4}
-.none{color:var(--mute);font-size:18px}
-</style>
+<link rel="stylesheet" href="world.css">
+<script src="emblems.js"></script>
+<script src="avernus-data.js"></script>
 <script src="world/world.js"></script>
-<script src="world/campaigns.js"></script>
+<script src="world/avernus-bridge.js"></script>
+<script src="world/boot.js"></script>
 <script src="nav.js"></script>
 <script src="nav-players.js"></script>
+<script src="world/graph.js"></script>
 </head>
 <body>
-<nav class="site" aria-label="Site" data-page="home"></nav>
-
-<section class="band top"><div class="wrap">
-<h1>Our table</h1>
-<div id="welcome"></div>
-<p class="now" id="now"></p>
-</div></section>
-
-<section class="band alt"><div class="wrap">
-<h2>Avernus: where things stand</h2>
-<ul class="stand" id="stand"></ul>
-</div></section>
-
+<nav class="site" aria-label="Site" data-page="world"></nav>
+<main>
 <section class="band"><div class="wrap">
-<h2>Read on</h2>
-<div class="go">
-<a href="avernus-history.html"><b>The story so far</b><span>Every Avernus session, newest first.</span></a>
-<a href="avernus-party.html"><b>The party</b><span>Beliefs, Belief dice and gear.</span></a>
-<a href="avernus-characters.html"><b>People</b><span>Everyone the party has met, on a map of who knows whom.</span></a>
-<a href="avernus-threads.html"><b>Open questions</b><span>What the party is still trying to find out.</span></a>
-<a href="world.html"><b>The World</b><span>Every campaign we have played in this world, in order.</span></a>
-<a href="codex.html"><b>Codex</b><span>Every person, place and power, across the campaigns.</span></a>
-<a href="memes.html"><b>Memes</b><span>From the table, over the years.</span></a>
-</div>
+<h1>The World</h1>
+<p class="deck" id="deck">Every campaign, in one world.</p>
+<p id="table" hidden></p>
+<p><a href="codex.html" id="tocodex">Search everyone and everything in the codex</a></p>
+<dl class="stats" id="stats"></dl>
 </div></section>
-
-<script src="avernus-data.js"></script>
+<section class="band alt" id="todayband" hidden><div class="wrap">
+<h2>Today at the table</h2>
+<div class="today stack" id="today"><div id="todayquote"></div><div id="todaytrivia"></div><div id="todaymeme"></div></div>
+<p><a id="tomemes" href="memes.html">Every meme</a></p>
+</div></section>
+<section class="band"><div class="wrap">
+<h2>Timeline</h2>
+<ol class="tl" id="timeline"></ol>
+</div></section>
+<section class="band alt" id="campaigns"><div class="wrap">
+<h2>In the world</h2><div class="cards" id="inworld"></div>
+<h2 style="margin-top:40px">Outside the world</h2><div class="cards" id="outside"></div>
+<h2 style="margin-top:40px">Not played</h2><div class="cards" id="unplayed"></div>
+</div></section>
+<section class="band"><div class="wrap">
+<h2>How the campaigns shape each other</h2><ul class="impacts" id="impacts"></ul>
+</div></section>
+<section class="band alt"><div class="wrap">
+<h2>Story lines across the campaigns</h2><div class="stories" id="storylines"></div>
+<p style="margin-top:28px"><a href="world-map.html">The world map</a>: the main characters of every campaign and how they are connected, on one poster for the players.</p>
+</div></section>
+<section class="band"><div class="wrap">
+<h2>House rules</h2><div class="rules" id="rules"></div>
+</div></section>
+</main>
 <script>
-{
-const {esc,WELCOME,NOW,LOC,STAND}=AV,$=id=>document.getElementById(id);
-$("welcome").innerHTML=WELCOME?`<p class="welcome">${esc(WELCOME)}</p>`:"";
-$("now").innerHTML=`<span>Last session: <b>${esc(NOW)}</b></span><span>The party is in <b>${esc(LOC)}</b></span>`;
-$("stand").innerHTML=STAND.length?STAND.map(([a,b])=>`<li><b>${esc(a)}</b> ${esc(b)}</li>`).join(""):'<li class="none">Nothing here yet.</li>';
-}
+WORLD.ready(()=>{
+const W=WORLD,esc=W.esc,$=s=>document.querySelector(s);
+$("#tocodex").href=W.href("codex.html");
+const yrs=c=>[c.years,c.system,W.CKIND[c.kind]].filter(Boolean).join(" · ");
+const card=id=>{const c=W.C[id],n=(W.S[id]||[]).length,e=W.byCampaign(id).length;
+ return `<article class="card"><h3><a class="camp" href="${W.href(c.home||"campaign.html",c.home?"":id)}">${esc(c.name)}</a></h3><p class="meta">${esc(yrs(c))}</p><p>${esc(c.summary||"")}</p><p class="count">${c.home?"Has its own pages":(n||e?`${n} session${n==1?"":"s"} · ${e} in the codex`:"No session notes yet")}</p></article>`};
+const ids=W.order;
+/* the whole world in numbers: the same graph as the world map */
+{const G=buildGraph(W),inW=ids.filter(i=>W.C[i].inWorld&&W.C[i].kind=="played"),played=ids.filter(i=>["played","solo","oneshot"].includes(W.C[i].kind));
+ const dates=Object.values(W.S).flat().map(s=>s.date).filter(Boolean).concat(typeof AV!="undefined"?[AV.LAST_PLAYED]:[]).sort();
+ const since=W.table.since&&(!dates[0]||W.table.since<dates[0])?W.table.since:"",first=since||dates[0],years=first?Math.floor((new Date(dates[dates.length-1])-new Date(since?since+"-01-01":first))/31557600000):0;
+ const players=new Set([...ids.flatMap(i=>(W.C[i].party||[]).map(p=>p.player)),...(typeof AV!="undefined"?AV.P.map(p=>p.player):[])].filter(Boolean));
+ const deg={};for(const e of G.edges){deg[e.a]=(deg[e.a]||0)+1;deg[e.b]=(deg[e.b]||0)+1}
+ const by=Object.fromEntries(G.nodes.map(n=>[n.id,n])),hub=G.nodes.slice().sort((a,b)=>deg[b.id]-deg[a.id])[0],far=G.nodes.slice().sort((a,b)=>b.camps.length-a.camps.length||deg[b.id]-deg[a.id])[0];
+ const pcs=G.nodes.filter(n=>n.pc).length,cross=G.edges.filter(e=>e.cross).length,sess=Object.values(W.S).reduce((t,l)=>t+l.length,0);
+ const link=n=>`<a href="${W.href("codex.html",n.id)}">${esc(n.name)}</a>`;
+ const box=(big,what)=>`<div><dt>${big}</dt><dd>${what}</dd></div>`;
+ $("#stats").innerHTML=[
+  years&&box(`${years} years`,`at the table, since ${since||new Date(first).toLocaleDateString("en-GB",{month:"long",year:"numeric"})}`),
+  box(inW.length,`campaigns in one world, out of ${played.length} played`),
+  box(pcs,`player characters${players.size?`, played by ${players.size} players`:""}`),
+  box(G.nodes.length-pcs,"other people, powers and creatures they met"),
+  box(G.edges.length,`connections between them; ${cross} cross from one campaign to another`),
+  box(W.storylines.length,`story lines run through several campaigns`),
+  hub&&box(deg[hub.id],`connections for ${link(hub)}, more than anyone`),
+  far&&box(far.camps.length,`campaigns for ${link(far)}, the furthest travelled`),
+  sess&&box(sess,"sessions written up outside Avernus")
+ ].filter(Boolean).join("");}
+$("#inworld").innerHTML=ids.filter(i=>W.C[i].inWorld&&["played","solo"].includes(W.C[i].kind)).map(card).join("");
+$("#outside").innerHTML=ids.filter(i=>!W.C[i].inWorld&&["played","solo","oneshot"].includes(W.C[i].kind)).map(card).join("")||"<p class='note'>None.</p>";
+$("#unplayed").innerHTML=ids.filter(i=>["future","design"].includes(W.C[i].kind)).map(card).join("")||"<p class='note'>None.</p>";
+$("#timeline").innerHTML=W.timeline.map(t=>{const c=t.c&&W.C[t.c],inner=`<b class="yr">${esc(t.when||"Undated")}</b><span class="mark"${t.c?` data-skin="${esc(t.c)}"`:""}><i class="dot"></i>${EMBLEMS[t.c]||""}</span><span class="nm">${esc(t.text)}</span>`;
+ return `<li>${c?`<a href="${W.href(c.home||"campaign.html",c.home?"":t.c)}">${inner}</a>`:`<div>${inner}</div>`}</li>`}).join("");
+$("#impacts").innerHTML=W.impacts.map(i=>W.impactHTML(i)).join("")||"<li class='note'>None recorded yet.</li>";
+const mark=v=>v=="dm"?' class="dm"':v=="idea"?' class="opt"':"",label=v=>v=="dm"?"<b>DM only.</b> ":v=="idea"?"<b>Idea, never played.</b> ":"";
+const step=s=>{const c=W.C[s.c],who=(s.who||[]).filter(w=>W.E[w]).map(w=>`<a href="${W.href("codex.html",w)}">${esc(W.E[w].name)}</a>`).join(", ");
+ return `<li${mark(s.v)}><span class="mark" data-skin="${esc(s.c)}">${EMBLEMS[s.c]||'<i class="dot"></i>'}</span><p>${label(s.v)}<a class="cn" href="${c?W.href(c.home||"campaign.html",c.home?"":s.c):"#"}">${esc(c?c.name:s.c)}</a>: ${esc(s.t)}${who?` <span class="who">(${who})</span>`:""}</p></li>`};
+$("#storylines").innerHTML=W.storylines.map(x=>`<article class="story"><h3>${esc(x.name)}</h3><p class="what${x.v!="seen"?" "+(x.v=="dm"?"dm":"opt"):""}">${label(x.v)}${esc(x.t)}</p><ol class="steps">${x.steps.map(step).join("")}</ol></article>`).join("")||"<p class='note'>None yet.</p>";
+$("#rules").innerHTML=W.rules.map(r=>`<div><h3>${esc(r.title)}</h3><p>${esc(r.text)}</p></div>`).join("")||"<p class='note'>None yet.</p>";
+{const m=W.ofDay(W.memes),q=W.ofDay(W.quotes),k=W.ofDay(W.trivia);
+ $("#todaymeme").innerHTML=m?W.memeHTML(m):"";$("#todayquote").innerHTML=q?W.quoteHTML(q):"";$("#todaytrivia").innerHTML=k?W.triviaHTML(k):"";
+ $("#tomemes").href=W.href("memes.html");$("#todayband").hidden=!m&&!q&&!k;}
+if(W.table.story){$("#table").textContent=W.table.story;$("#table").hidden=false}
+const nE=Object.keys(W.E).length;$("#deck").textContent=`Every campaign, in one world: ${ids.length} campaigns, ${nE} people, places and things.`;
+});
 </script>
 </body>
 </html>

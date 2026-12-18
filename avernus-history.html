@@ -17,6 +17,10 @@
 .row h3{font-size:21px;margin:0 0 4px}
 .row p{margin:0;font-size:18px;line-height:1.55;max-width:72ch;white-space:pre-line}
 .none{color:var(--mute);font-size:18px}
+.stand{list-style:none;padding:0;margin:0 0 8px;max-width:72ch}
+.stand li{border-top:1px solid var(--line);padding:12px 0;font-size:18px;line-height:1.5}
+.stand li b{color:var(--bone)}
+h2.log{margin-top:40px}
 @media(max-width:520px){.row{grid-template-columns:minmax(0,1fr)}.row>div:first-child{display:flex;gap:10px;align-items:baseline}}
 </style>
 <script src="world/world.js"></script>
@@ -29,13 +33,17 @@
 <section class="band top"><div class="wrap">
 <h1>The story so far</h1>
 <p class="deck" id="deck"></p>
+<h2>Where things stand</h2>
+<ul class="stand" id="stand"></ul>
+<h2 class="log">Every session</h2>
 <div class="tools"><input type="search" id="q" placeholder="Search the sessions" aria-label="Search the sessions"><span id="count"></span></div>
 <div id="rows"></div>
 </div></section>
 <script src="avernus-data.js"></script>
 <script>
 {
-const {LOG,NOW,LOC,esc,ord}=AV,$=id=>document.getElementById(id);
+const {LOG,NOW,LOC,STAND,esc,ord}=AV,$=id=>document.getElementById(id);
+$("stand").innerHTML=STAND.length?STAND.map(([a,b])=>`<li><b>${esc(a)}</b> ${esc(b)}</li>`).join(""):'<li class="none">Nothing here yet.</li>';
 const rows=[...LOG].sort((a,b)=>ord(b[0])-ord(a[0]));
 const day=s=>{const[y,m,x]=s.split('-').map(Number);return new Date(y,m-1,x).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})};
 $("deck").textContent=`Every session of Descent into Avernus, newest first. The last one was ${NOW}; the party is in ${LOC}.`;

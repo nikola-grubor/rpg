@@ -268,7 +268,7 @@ WORLD.add({
     "2025-04-12",
     null
    ],
-   "home": "index.html",
+   "home": "avernus-history.html",
    "summary": "The current campaign: Elturel dragged into Hell, Zariel's two swords, Bhaal's return. It has its own pages.",
    "file": "avernus.js"
   },
