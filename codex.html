@@ -74,8 +74,8 @@ function entry(){
  const conn=(t,l)=>{const o=W.E[l[0]],word=t=="other"&&l[1]&&l[1]!="other"?`<b>${esc(cap(l[1]))}.</b> `:"";
   return`<li><div class="who">${nm(l[0])}${o&&o.role?` <small>${esc(o.role)}</small>`:""}</div>${word||l[2]?`<p>${word}${esc(l[2]||"")}</p>`:""}</li>`};
  const conns=Object.keys(W.TIES).filter(t=>G[t]).map(t=>`<div class="grp"><h4><i style="background:${W.TIES[t][1]}"></i>${W.TIES[t][2]}</h4><ul>${G[t].map(l=>conn(t,l)).join("")}</ul></div>`).join("");
- /* Portraits: portraits/<campaign>/<id>.jpg or .png; Avernus in portraits/avernus/<id>.jpg */
- const pic=i=>{const srcs=i=="avernus"?[`portraits/avernus/${e.av||e.id}.jpg`]:[`portraits/${i}/${e.id}.jpg`,`portraits/${i}/${e.id}.png`];
+ /* Portraits: portraits/<campaign>/<id>.jpg or .png; Avernus in portraits/avernus/<id>.jpg (3:4), or a square <id>-face.jpg when the full picture's centre misses the face */
+ const pic=i=>{const srcs=i=="avernus"?[`portraits/avernus/${e.av||e.id}-face.jpg`,`portraits/avernus/${e.av||e.id}.jpg`]:[`portraits/${i}/${e.id}.jpg`,`portraits/${i}/${e.id}.png`];
   return `<figure class="face" data-c="${esc(i)}"><img src="${esc(srcs[0])}" data-next="${esc(srcs.slice(1).join(" "))}" alt="Portrait of ${esc(e.name)} in ${esc(W.C[i].name)}" onerror="const n=this.dataset.next.split(' ').filter(Boolean);if(n.length){this.dataset.next=n.slice(1).join(' ');this.src=n[0]}else this.closest('figure').remove()"><figcaption>${esc(W.C[i].name)}</figcaption></figure>`};
  $("#entry").innerHTML=`<div class="faces">${camps.map(pic).join("")}</div><h2>${esc(e.name)}</h2><p class="chips"><span>${esc(W.KIND[e.kind]||e.kind)}</span>${e.role?`<span>${esc(e.role)}</span>`:""}${e.av?`<a href="avernus-characters.html#${esc(e.av)}">On the Avernus People page</a>`:""}</p>`+
   (camps.length?`<p class="tags">${camps.map(i=>`<a href="${W.href("campaign.html",i)}">${esc(W.C[i].name)}</a>`).join("")}</p>`:"")+
