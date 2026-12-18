@@ -781,7 +781,7 @@ WORLD.add({
    "id": "ninnith",
    "name": "Ninnith",
    "kind": "person",
-   "role": "Lodge hunter (died)",
+   "role": "PC · human fighter, lodge hunter (died)",
    "facts": [
     {
      "t": "A hunter of the lodge and a terrible drinker. Died after the fight with the Tiger Tribe; the party left her in the chair of her workshop, with the cold let in to keep her. Kannuki carries her axe.",

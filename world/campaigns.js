@@ -253,6 +253,11 @@ WORLD.add({
      "player": "Paja"
     },
     {
+     "name": "Ninnith",
+     "cls": "Human fighter",
+     "player": "Lale"
+    },
+    {
      "name": "Kheledrim",
      "player": "Lale"
     }
