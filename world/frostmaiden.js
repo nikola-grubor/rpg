@@ -526,7 +526,7 @@ WORLD.add({
    "id": "kannuki",
    "name": "Kannuki",
    "kind": "person",
-   "role": "PC · raised by yetis",
+   "role": "PC · raised by yetis, Chosen of Paavu",
    "facts": [
     {
      "t": "Raised by yetis; has giant's blood and an innate magic. One of the worst drinkers the lodge ever saw.",
@@ -539,7 +539,12 @@ WORLD.add({
      "c": "frostmaiden"
     },
     {
-     "t": "Finished his Saga and led the nomadic goliaths south.",
+     "t": "Chosen of Paavu the Monolith: she sought him as the child who held Oyaminartok's spirit, though in the end the spirit was hers, and she stood by him.",
+     "v": "seen",
+     "c": "frostmaiden"
+    },
+    {
+     "t": "Finished his Saga and led the nomadic goliaths south, and lived his life with Paavu in the tribe.",
      "v": "seen",
      "c": "frostmaiden"
     }
@@ -567,8 +572,8 @@ WORLD.add({
     ],
     [
      "paavu",
-     "ally",
-     "Paavu told the lodge he was raised by yetis (E10). He saved her from the Nightwalker (E14), and she stood by him to the end"
+     "love",
+     "Kannuki was her chosen. Paavu told the lodge he was raised by yetis (E10); he saved her from the Nightwalker (E14); she stood by him, and they lived their lives together in the tribe"
     ],
     [
      "oyaminartok",
@@ -954,6 +959,11 @@ WORLD.add({
    "role": "Goliath, holder of Oyaminartok's spirit",
    "facts": [
     {
+     "t": "Kannuki was her chosen, and in the end they lived their lives together in the tribe.",
+     "v": "seen",
+     "c": "frostmaiden"
+    },
+    {
      "t": "Thought Kannuki held Oyaminartok's spirit, but held it herself. Saved from the Nightwalker, she went to save the other clans.",
      "v": "seen",
      "c": "frostmaiden"
@@ -962,8 +972,8 @@ WORLD.add({
    "links": [
     [
      "kannuki",
-     "ally",
-     "Paavu told the lodge he was raised by yetis (E10). He saved her from the Nightwalker (E14), and she stood by him to the end"
+     "love",
+     "Kannuki was her chosen. Paavu told the lodge he was raised by yetis (E10); he saved her from the Nightwalker (E14); she stood by him, and they lived their lives together in the tribe"
     ],
     [
      "harad",

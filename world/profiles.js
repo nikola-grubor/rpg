@@ -81,7 +81,7 @@ WORLD.add({
   {
    "who": "kannuki",
    "c": "frostmaiden",
-   "t": "Raised by yetis, with giant's blood and an innate magic, and one of the worst drinkers the lodge ever saw. Annam, Auril and Oyaminartok vied for him and he chose Oyaminartok. He finished his Saga and led the nomadic goliaths south.",
+   "t": "Raised by yetis, with giant's blood and an innate magic, and one of the worst drinkers the lodge ever saw. Annam, Auril and Oyaminartok vied for him and he chose Oyaminartok. The Chosen of Paavu the Monolith, he finished his Saga, led the nomadic goliaths south and lived his life with Paavu in the tribe.",
    "v": "seen"
   },
   {

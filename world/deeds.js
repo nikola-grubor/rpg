@@ -183,6 +183,13 @@ WORLD.add({
   {
    "who": "kannuki",
    "c": "frostmaiden",
+   "t": "Chosen of Paavu",
+   "why": "Paavu the Monolith sought him as her chosen, and he lived his life with her in the tribe",
+   "v": "seen"
+  },
+  {
+   "who": "kannuki",
+   "c": "frostmaiden",
    "t": "The Saga Complete",
    "why": "Led the nomadic goliaths south",
    "v": "seen"
