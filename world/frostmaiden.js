@@ -731,7 +731,7 @@ WORLD.add({
    "id": "kheledrim",
    "name": "Kheledrim",
    "kind": "person",
-   "role": "PC · hunting a traitor commander",
+   "role": "PC · ranger, hunting a traitor commander",
    "facts": [
     {
      "t": "Lost his memories and searched for the commander who betrayed him.",
@@ -1178,7 +1178,7 @@ WORLD.add({
    "id": "adraith",
    "name": "Adraith",
    "kind": "person",
-   "role": "Necromancer of the Arcane Brotherhood",
+   "role": "Sorcerer of the Arcane Brotherhood",
    "facts": [
     {
      "t": "Took the dead of Caer-Dineval in exchange for prisoners and planned a rich expedition. Taught Nemo Infernal. Valindra eliminated her.",
@@ -2195,7 +2195,7 @@ WORLD.add({
   },
   {
    "id": "dannika",
-   "name": "Dannika Graysteel",
+   "name": "Dannika Greysteel",
    "kind": "person",
    "role": "Rival of Valindra",
    "facts": [

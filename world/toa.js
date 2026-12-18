@@ -413,7 +413,7 @@ WORLD.add({
     "code": "S2E10",
     "date": "2019-12-02",
     "title": "Cat's in the Cradle",
-    "text": "To steal Asriel's cat familiar, the key to the Archivist, they lost Xhorace, killed by Asriel's spell. Ash's armour woke.",
+    "text": "To steal Asriel's cat familiar, the key to the Archivist, they lost Xhorace: Asriel's Wish cast him into Pandemonium. Ash's armour woke.",
     "v": "seen",
     "more": "When last we left our heroes…\n\n• They had successfully made their way out of the tunnels and into the lower docks of Anchor. Since it was crawling with Black Company soldiers they had to figure out a way to retrieve their gear and board Wirra's disguised ship.\n\n• Both Xhorace and Nympa managed to, in their own ways return to the ship and evade the gaze of Vecna's Wraith-Mage.\n\n• Nympa discovered a militant restence force hidden in a sailing ship in the docks. The group wore a tattoo with a hammer inside a triangle. Soon they would strike against the lower levels of the docks as Wirra's ship was departing.\n\n• In a last ditch attempt to fool every faction in the city, and get away with everything they need the party decided on a plan formulated by Ash (done in Nympa's absence) to steal Asriel's cat familiar who serves as the key to the Archivist.\n\n• Sadly, Asriel could not incapacitate Xhorace and opted to use a powerful spell to destroy the thief as he was running away from him.\n\n• Shocked by the loss of their good and longtime friend, the party set on a 20-day journey to the Archivist. Towards a place called the Inverted Tower.\n\n• This toll sat on Ash's soul heavily - and because of it she finally understood the burden of death so intimately that her armor awoke from its slumber.\n\nWe leave our heroes at the doorstep of the Inverted Tower. It's base extending far into the dark Astral sky."
    },
@@ -1477,6 +1477,11 @@ WORLD.add({
      "Ash broke the spellbook's hold, and the party promised to keep it safe (S2E03-04)"
     ],
     [
+     "stilled-tongue",
+     "",
+     "She released Vecna's tongue from it, read Vecna's thoughts in it, and used it to defeat her (S2E03-04)"
+    ],
+    [
      "navigator",
      "odd",
      "She hears its whispers through her growing powers (S2E05)"
@@ -1520,7 +1525,7 @@ WORLD.add({
      "c": "toa"
     },
     {
-     "t": "Killed by Asriel's spell in Anchor; the party found him in Pandemonium and brought him back (S2E10, S2E13).",
+     "t": "Killed in Anchor by Asriel, who used Wish to cast him across the planes into Pandemonium, to suffer for stealing from him; the party found him there and brought him back (S2E10, S2E13).",
      "v": "seen",
      "c": "toa"
     },
@@ -1619,7 +1624,7 @@ WORLD.add({
     [
      "asriel",
      "enemy",
-     "Asriel killed him as he ran off with the cat (S2E10)"
+     "Asriel's Wish cast him into Pandemonium as he ran off with the cat (S2E10)"
     ],
     [
      "bechlozoth",
@@ -3255,7 +3260,7 @@ WORLD.add({
     [
      "kano",
      "enemy",
-     "Corrupted by her spellbook (S2E03)"
+     "Corrupted by the Tome that holds her tongue (S2E03)"
     ],
     [
      "gith",
@@ -4656,7 +4661,7 @@ WORLD.add({
    "role": "Owner of the cat, in Anchor",
    "facts": [
     {
-     "t": "His cat familiar is the key to the Archivist. He killed Xhorace with a spell as the party stole it (S2E10).",
+     "t": "His cat familiar is the key to the Archivist. As the party stole it he used Wish on Xhorace, casting him across the planes into Pandemonium to suffer for the theft (S2E10).",
      "v": "seen",
      "c": "toa"
     }
@@ -4665,7 +4670,7 @@ WORLD.add({
     [
      "xhorace",
      "enemy",
-     "Asriel killed him as he ran off with the cat (S2E10)"
+     "Asriel's Wish cast him into Pandemonium as he ran off with the cat (S2E10)"
     ],
     [
      "ash",
@@ -5421,7 +5426,7 @@ WORLD.add({
    "role": "Founder of Bearcub's grove, from Princes of the Apocalypse",
    "facts": [
     {
-     "t": "Of the sacred grove in the High Forest, with Bearcub and Yurok. Vecna's spellbook corrupted Kano's mind until Ash broke its hold (S2E03-04).",
+     "t": "Of the sacred grove in the High Forest, with Bearcub and Yurok. The Tome of the Stilled Tongue, Vecna's spellbook, corrupted Kano's mind until Ash broke its hold (S2E03-04).",
      "v": "seen",
      "c": "toa"
     }
@@ -5430,12 +5435,77 @@ WORLD.add({
     [
      "vecna",
      "enemy",
-     "Corrupted by her spellbook (S2E03)"
+     "Corrupted by the Tome that holds her tongue (S2E03)"
     ],
     [
      "ash",
      "ally",
      "Ash broke the spellbook's hold, and the party promised to keep it safe (S2E03-04)"
+    ],
+    [
+     "stilled-tongue",
+     "",
+     "It corrupted his mind in the grove (S2E03)"
+    ],
+    [
+     "the-grove",
+     "",
+     "Founded it with Bearcub and Yurok"
+    ]
+   ]
+  },
+  {
+   "id": "stilled-tongue",
+   "name": "The Tome of the Stilled Tongue",
+   "kind": "item",
+   "role": "Vecna's spellbook, holding her tongue",
+   "facts": [
+    {
+     "t": "Called Vecna's spellbook here. In Bearcub's grove it corrupted Kano's mind; Ash released Vecna's tongue from it to break its hold (S2E03), and read Vecna's allies in it (S2E04). Memento Mori used it to defeat Vecna.",
+     "v": "seen",
+     "c": "toa"
+    }
+   ],
+   "links": [
+    [
+     "kano",
+     "",
+     "It corrupted his mind in the grove (S2E03)"
+    ],
+    [
+     "ash",
+     "",
+     "She released Vecna's tongue from it, read Vecna's thoughts in it, and used it to defeat her (S2E03-04)"
+    ],
+    [
+     "the-grove",
+     "",
+     "It corrupted Kano there (S2E03)"
+    ]
+   ]
+  },
+  {
+   "id": "the-grove",
+   "name": "The grove",
+   "kind": "place",
+   "role": "Founded by Bearcub, Kano and Yurok",
+   "facts": [
+    {
+     "t": "In the High Forest. There the Tome of the Stilled Tongue corrupted Kano, and Ash broke its hold (S2E03).",
+     "v": "seen",
+     "c": "toa"
+    }
+   ],
+   "links": [
+    [
+     "kano",
+     "",
+     "Founded it with Bearcub and Yurok"
+    ],
+    [
+     "stilled-tongue",
+     "",
+     "It corrupted Kano there (S2E03)"
     ]
    ]
   },

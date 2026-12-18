@@ -189,7 +189,7 @@ WORLD.add({
   {
    "who": "mingan",
    "c": "skt",
-   "t": "Mingan the Vampire, of the Rampant Giants. Cured of vampirism, he went on to found a guild of vampire hunters and stole Neverwinter's crown.",
+   "t": "Mingan the Vampire, of the Rampant Giants: a human fighter who posed as a cleric with no actual knowledge of religion. Cured of vampirism, he went on to found a guild of vampire hunters and stole Neverwinter's crown.",
    "v": "seen"
   },
   {

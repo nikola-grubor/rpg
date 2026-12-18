@@ -9,22 +9,29 @@ WORLD.add({
    "years": "1489 DR",
    "party": [
     {
-     "name": "Broxigar"
+     "name": "Broxigar",
+     "cls": "Half-orc barbarian",
+     "player": "Bajale"
     },
     {
      "name": "Sarah",
-     "cls": "Sorcerer"
+     "cls": "Sorcerer",
+     "player": "Paja"
     },
     {
      "name": "August Telen",
-     "cls": "Bard"
+     "cls": "Human bard",
+     "player": "Mik"
     },
     {
      "name": "Ivellious",
-     "cls": "Elf ranger, later the dragonborn paladin N'dar"
+     "cls": "Elf ranger, later the dragonborn paladin N'dar",
+     "player": "Lale"
     },
     {
-     "name": "Adraith the Purple"
+     "name": "Adraith the Purple",
+     "cls": "Sorcerer",
+     "player": "Kozica"
     }
    ],
    "summary": "The war against Tiamat's cult. It is the only campaign the party lost: Ivellious died to Tiamat, and August made the devil's bargain that later made him Bhaal's vessel."
@@ -80,7 +87,7 @@ WORLD.add({
     {
      "name": "Aziro Komonosuke",
      "player": "Lale",
-     "cls": "(left)"
+     "cls": "Elf fighter, a knight (left)"
     },
     {
      "name": "Numrini'th Yril'Lysaen",
@@ -100,20 +107,32 @@ WORLD.add({
    "party": [
     {
      "name": "Mingan",
-     "id": "mingan"
+     "id": "mingan",
+     "cls": "Human fighter posing as a cleric; a vampire, later cured",
+     "player": "Luka"
     },
     {
-     "name": "Gul'ash"
+     "name": "Gul'ash",
+     "id": "gulash",
+     "cls": "Warlock",
+     "player": "Bajale"
     },
     {
-     "name": "Brut Lazić"
+     "name": "Brut Lazić",
+     "id": "brut",
+     "cls": "Human fighter from Sembia",
+     "player": "Paja"
     },
     {
-     "name": "Eliopa Calamita"
+     "name": "Eliopa Calamita",
+     "id": "eliopa",
+     "cls": "Ranger",
+     "player": "Mik"
     },
     {
      "name": "Gabriel Angelos",
-     "id": "gabriel-angelos"
+     "id": "gabriel-angelos",
+     "cls": "Fire genasi sorcerer"
     }
    ],
    "summary": "The giants' war. Mingan, a cured vampire, went on to found a vampire-hunter guild and stole Neverwinter's crown; Brut Lazić is kept alive by soul coins.",
@@ -128,46 +147,64 @@ WORLD.add({
    "years": "1491–1492 DR",
    "party": [
     {
-     "name": "Perrily Melonhill",
-     "cls": "died closing the air portal"
+     "name": "Perrilby Melonhill",
+     "cls": "Halfling wizard, a watermelon farmer; died closing the air portal",
+     "id": "perrilby",
+     "player": "Paja"
     },
     {
      "name": "Bridget Blunt",
      "id": "bridget",
-     "cls": "Assassin, the Fox"
+     "cls": "Half-elf assassin, the Fox",
+     "player": "Paja"
     },
     {
-     "name": "Astron"
+     "name": "Astron",
+     "id": "astron",
+     "cls": "Minotaur fighter with two axes",
+     "player": "Mik"
     },
     {
      "name": "Wirra daVir",
      "id": "wirra",
-     "cls": "Half-drow bard, captain"
+     "cls": "Half-drow bard, captain",
+     "player": "Mik"
     },
     {
-     "name": "The Little General"
+     "name": "The Little General",
+     "id": "little-general",
+     "cls": "Fire genasi assassin; lost an eye, turned to stone",
+     "player": "Lale"
     },
     {
      "name": "Ari",
      "cls": "High elf warlock",
-     "id": "ari"
+     "id": "ari",
+     "player": "Lale"
     },
     {
-     "name": "Lhar Hammerbeard"
+     "name": "Lhar Hammerbeard",
+     "id": "lhar",
+     "cls": "Dwarf war cleric and brewer; died in a water bubble",
+     "player": "Luka"
     },
     {
      "name": "Yurok",
-     "id": "yurok"
+     "id": "yurok",
+     "cls": "Wood elf ranger",
+     "player": "Luka"
     },
     {
      "name": "Kano",
      "id": "kano",
-     "cls": "Monk of the Hin Fist"
+     "cls": "Human monk of the Hin Fist",
+     "player": "Luka"
     },
     {
      "name": "Bearcub",
      "id": "bearcub",
-     "cls": "Half-orc, half-goliath barbarian"
+     "cls": "Half-orc, half-goliath totem barbarian",
+     "player": "Bajale"
     },
     {
      "name": "Gabriel Angelos",
@@ -259,6 +296,7 @@ WORLD.add({
     },
     {
      "name": "Kheledrim",
+     "cls": "Ranger",
      "player": "Lale"
     }
    ]
@@ -872,7 +910,7 @@ WORLD.add({
    "id": "adraith",
    "name": "Adraith the Purple",
    "v": "seen",
-   "t": "A wizard of the Host Tower who keeps turning up.",
+   "t": "A sorcerer of the Host Tower who keeps turning up.",
    "steps": [
     {
      "c": "rot",

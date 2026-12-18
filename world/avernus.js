@@ -134,7 +134,7 @@ WORLD.add({
    "id": "adraith",
    "name": "Adraith the Purple",
    "kind": "person",
-   "role": "Wizard of the Host Tower; PC in Rise of Tiamat",
+   "role": "Sorcerer of the Host Tower; PC in Rise of Tiamat",
    "facts": [
     {
      "t": "The party's old friend from the Host Tower of the Arcane. She helped open Amrik's infernal puzzle box at Candlekeep (S01E10).",

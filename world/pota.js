@@ -26,6 +26,73 @@ WORLD.add({
  },
  "entries": [
   {
+   "id": "perrilby",
+   "name": "Perrilby Melonhill",
+   "kind": "person",
+   "role": "PC · halfling wizard (died)",
+   "facts": [
+    {
+     "t": "A halfling watermelon farmer turned adventurer, and a wizard. He died closing the air portal; his player went on as Bridget Blunt.",
+     "v": "seen",
+     "c": "pota"
+    }
+   ],
+   "links": []
+  },
+  {
+   "id": "astron",
+   "name": "Astron",
+   "kind": "person",
+   "role": "PC · minotaur fighter (died)",
+   "facts": [
+    {
+     "t": "A minotaur fighter and seaman with two axes, given to pride and wrath. He died fighting Vanifer, the Prophet of Elemental Fire, and was avenged. Wirra named her ship Astron's Pride after him; his player went on as Wirra daVir.",
+     "v": "seen",
+     "c": "pota"
+    }
+   ],
+   "links": [
+    [
+     "vanifer",
+     "enemy",
+     "Killed him in the fight against Elemental Fire"
+    ],
+    [
+     "wirra",
+     "",
+     "She named her ship Astron's Pride after him"
+    ]
+   ]
+  },
+  {
+   "id": "little-general",
+   "name": "The Little General",
+   "kind": "person",
+   "role": "PC · fire genasi assassin (died)",
+   "facts": [
+    {
+     "t": "A fire genasi assassin and rogue, proud, who lost an eye and was turned to stone. His player went on as Ari.",
+     "v": "seen",
+     "c": "pota"
+    }
+   ],
+   "links": []
+  },
+  {
+   "id": "lhar",
+   "name": "Lhar Hammerbeard",
+   "kind": "person",
+   "role": "PC · dwarf war cleric (died)",
+   "facts": [
+    {
+     "t": "A dwarf brewer and war cleric, given to gluttony, who died in a water bubble. His player went on as Yurok, then Kano.",
+     "v": "seen",
+     "c": "pota"
+    }
+   ],
+   "links": []
+  },
+  {
    "id": "ari",
    "name": "Ari",
    "kind": "person",
@@ -84,7 +151,7 @@ WORLD.add({
    "id": "bridget",
    "name": "Bridget Blunt",
    "kind": "person",
-   "role": "PC · the Fox, assassin",
+   "role": "PC · half-elf assassin, the Fox",
    "facts": [
     {
      "t": "The many-named assassin, also known as the Fox or Vulpes, seeking immortality with a side of revenge.",
@@ -137,6 +204,11 @@ WORLD.add({
      "c": "pota"
     },
     {
+     "t": "Named her ship Astron's Pride after Astron, the minotaur who died fighting Vanifer.",
+     "v": "seen",
+     "c": "pota"
+    },
+    {
      "t": "She has visions of Ascarle before it fell (Ch. 3). At the end she keeps the ship and the title of its captain; a woman is trapped on her ship.",
      "v": "seen",
      "c": "pota"
@@ -164,7 +236,7 @@ WORLD.add({
    "id": "yurok",
    "name": "Yurok",
    "kind": "person",
-   "role": "PC",
+   "role": "PC · wood elf ranger",
    "facts": [
     {
      "t": "Practised his stealth on Dragon Isle's gypsies and found the red dragon's lair with Bearcub (Ch. 1). With Kano and Bearcub he founded a grove.",
@@ -184,7 +256,7 @@ WORLD.add({
    "id": "kano",
    "name": "Kano",
    "kind": "person",
-   "role": "PC · monk of the Hin Fist",
+   "role": "PC · human monk of the Hin Fist",
    "facts": [
     {
      "t": "A monk of the Hin Fist, the order that guards the Tome of the Stilled Tongue. He came from Neverwinter aboard Astron's Pride with Taern Hornblade to help the party (Ch. 3).",
@@ -245,6 +317,36 @@ WORLD.add({
     ]
    ],
    "av": "priscilla"
+  },
+  {
+   "id": "the-grove",
+   "name": "The grove",
+   "kind": "place",
+   "role": "Founded by Bearcub, Kano and Yurok",
+   "facts": [
+    {
+     "t": "A grove founded at the end of Princes of the Apocalypse by Bearcub, Kano and Yurok, who mean to keep it whole.",
+     "v": "seen",
+     "c": "pota"
+    }
+   ],
+   "links": [
+    [
+     "bearcub",
+     "",
+     "Founded it and wants to keep it"
+    ],
+    [
+     "kano",
+     "",
+     "Founded it"
+    ],
+    [
+     "yurok",
+     "",
+     "Founded it"
+    ]
+   ]
   },
   {
    "id": "vanifer",
@@ -638,10 +740,15 @@ WORLD.add({
    "id": "stilled-tongue",
    "name": "The Tome of the Stilled Tongue",
    "kind": "item",
-   "role": "Book tied to Vecna",
+   "role": "Holds Vecna's tongue",
    "facts": [
     {
-     "t": "Guarded by the Hin Fist; somehow tied to Vecna (Ch. 3).",
+     "t": "A magic tome with Vecna's tongue nailed to its front cover; at times it writes out her thoughts.",
+     "v": "seen",
+     "c": "pota"
+    },
+    {
+     "t": "Guarded by the Hin Fist (Ch. 3).",
      "v": "seen",
      "c": "pota"
     }
@@ -650,7 +757,7 @@ WORLD.add({
     [
      "vecna",
      "",
-     "Somehow tied to her"
+     "Holds her tongue, nailed to its cover, and writes out her thoughts"
     ]
    ]
   },

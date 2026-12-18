@@ -1121,10 +1121,15 @@ WORLD.add({
    "id": "aziro",
    "name": "Aziro Komonosuke",
    "kind": "person",
-   "role": "PC (left) · elven knight",
+   "role": "PC (left) · elf fighter, a knight",
    "facts": [
     {
-     "t": "Killed the apprentice of Vendes Baenre who tortured him.",
+     "t": "An elven knight. Killed the apprentice of Vendes Baenre who tortured him, and took her daemonweave scale (S02E00).",
+     "v": "seen",
+     "c": "oota"
+    },
+    {
+     "t": "Was sent with the paladin Malmos to investigate the Archwizard (S02E04). Later took up a greatsword and the Sharpshooter feat.",
      "v": "seen",
      "c": "oota"
     }
