@@ -1,5 +1,5 @@
 /* Campaign emblems: small line drawings made for this site, keyed by campaign id. Drawn in currentColor, 48x48.
-   Used by the World page's timeline. A campaign without one simply shows none. */
+   Used by the World page's row of campaigns and its story lines. A campaign without one simply shows none. */
 const EMBLEMS=(()=>{
 const svg=body=>`<svg class="emblem" viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" overflow="visible" aria-hidden="true">${body}</svg>`;
 return{
@@ -16,5 +16,13 @@ return{
  /* Rhyme of the Frostmaiden: a snowflake */
  frostmaiden:svg(`<path d="M24 24L24.0 4.0M24.0 11.0L20.5 7.5M24.0 11.0L27.5 7.5M24.0 17.0L21.5 14.5M24.0 17.0L26.5 14.5M24 24L6.7 14.0M12.7 17.5L7.9 18.8M12.7 17.5L11.4 12.7M17.9 20.5L14.6 21.4M17.9 20.5L17.0 17.1M24 24L6.7 34.0M12.7 30.5L11.4 35.3M12.7 30.5L7.9 29.2M17.9 27.5L17.0 30.9M17.9 27.5L14.6 26.6M24 24L24.0 44.0M24.0 37.0L27.5 40.5M24.0 37.0L20.5 40.5M24.0 31.0L26.5 33.5M24.0 31.0L21.5 33.5M24 24L41.3 34.0M35.3 30.5L40.1 29.2M35.3 30.5L36.6 35.3M30.1 27.5L33.4 26.6M30.1 27.5L31.0 30.9M24 24L41.3 14.0M35.3 17.5L36.6 12.7M35.3 17.5L40.1 18.8M30.1 20.5L31.0 17.1M30.1 20.5L33.4 21.4"/>`),
  /* Descent into Avernus: the eclipse over the fallen city */
- avernus:svg(`<circle cx="24" cy="15" r="8"/><circle cx="24" cy="15" r="12" stroke-dasharray="2 4"/><path d="M4 44v-7h5v-5h5v8h5v-5h5v-6h5v8h5v-4h5v11z"/>`)
+ avernus:svg(`<circle cx="24" cy="15" r="8"/><circle cx="24" cy="15" r="12" stroke-dasharray="2 4"/><path d="M4 44v-7h5v-5h5v8h5v-5h5v-6h5v8h5v-4h5v11z"/>`),
+ /* Sea of Swords: a ship under sail */
+ swords:svg(`<path d="M6 33h36l-6 9H12zM24 33V5M24 8c9 3 12 10 12 19H24M24 12c-7 3-10 8-11 15h11M4 46q5-4 10 0t10 0 10 0 10 0"/>`),
+ /* Explorer's Guild: a compass */
+ explorers:svg(`<circle cx="24" cy="24" r="19"/><path d="M32 16l-5 11-11 5 5-11zM24 5v4M24 39v4M5 24h4M39 24h4"/>`),
+ /* Scoundrels of Baldur's Gate: a dagger */
+ scoundrels:svg(`<path d="M24 45l-5-9V19h10v17zM24 19v18M12 19h24M24 19V8M21 8a3 3 0 1 1 6 0"/>`),
+ /* Arabian Nights: a lamp and its smoke */
+ arabian:svg(`<path d="M5 25c5 0 8 2 10 5 2-4 6-6 11-6s9 3 10 6c4-1 6-4 6-7M15 30c1 6 5 9 11 9s9-4 10-9M20 44h12M24 39v5M23 24c0-3 6-3 6 0M26 18c-5-4 5-6 0-13"/>`)
 }})();

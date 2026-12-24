@@ -85,13 +85,35 @@ input[type=checkbox]{width:22px;height:22px;accent-color:var(--brass);margin:0;f
 .pips{display:flex;gap:6px;flex-wrap:wrap}
 .pips i{width:18px;height:18px;border-radius:50%;border:2px solid var(--brass)}
 .pips i.on{background:var(--brass)}
-.pips i.plan{background:repeating-linear-gradient(45deg,var(--brass) 0 2px,transparent 2px 5px)}
 
 /* Links in lists and headings: quiet until pointed at. Links in running text keep their underline. */
-.hotl a,.town a,.box li a,.sug h3 a,.npc h3 a,aside li button,.dr button,.card h3 a{text-decoration:none!important}
-:is(.hotl a,.town a,.box li a,.sug h3 a,.npc h3 a,aside li button,.dr button,.card h3 a):is(:hover,:focus-visible){text-decoration:underline!important;color:var(--brass)!important}
+.hotl a,.town a,.npc h3 a,aside li button,.dr button,.card h3 a{text-decoration:none!important}
+:is(.hotl a,.town a,.npc h3 a,aside li button,.dr button,.card h3 a):is(:hover,:focus-visible){text-decoration:underline!important;color:var(--brass)!important}
 
 /* Orange (--fire) means "needs attention now": errors, deletes, deadly fights, cliffhangers, enemies. Everything else uses brass. */
 .chip{display:inline-flex;align-items:center;gap:6px;padding:3px 12px;border:1px solid var(--line);border-radius:999px;font-size:16px;color:var(--bone);text-decoration:none;line-height:1.5}
 a.chip:hover{border-color:var(--brass);color:var(--brass)}
 .tbd{color:var(--soft);font-style:italic}
+
+/* Notable people with portraits, under a campaign's party */
+.npcs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:16px}
+.npcs li{display:flex;gap:14px;align-items:center;margin:0;padding:12px;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+.npcs li.hid{border:1px dashed var(--dmc)}
+.npcs img{flex:none;width:88px;height:88px;border-radius:50%;object-fit:cover;object-position:50% 15%;background:var(--deep);border:1px solid var(--line)}
+.npcs a{font:var(--title-weight) 21px/1.25 var(--title-font);color:var(--bone);text-decoration:none}.npcs a:hover{text-decoration:underline}
+.npcs p{margin:2px 0 0;color:var(--mute);font-size:16px;line-height:1.4}
+.npcs p b{color:var(--dmc)}
+.pcs+#npcband{margin-top:40px}
+
+/* A section that opens: its heading and a line saying what's inside. Used on the Overview and the World page. */
+details.fold{border-top:1px solid var(--line)}
+details.fold:last-of-type{border-bottom:1px solid var(--line)}
+details.fold>summary{display:grid;grid-template-columns:minmax(0,1fr) 24px;gap:2px 16px;align-items:center;padding:18px 0;cursor:pointer;list-style:none}
+details.fold>summary::-webkit-details-marker{display:none}
+details.fold>summary h2{font-size:28px;margin:0}
+details.fold>summary p{grid-column:1;margin:0;color:var(--mute);font-size:18px;line-height:1.45;max-width:90ch}
+details.fold>summary::after{content:"";grid-column:2;grid-row:1/span 2;justify-self:center;width:10px;height:10px;border:solid var(--brass);border-width:0 2px 2px 0;transform:translateY(-3px) rotate(45deg);transition:transform .15s}
+details.fold[open]>summary::after{transform:translateY(3px) rotate(-135deg)}
+details.fold>summary:hover h2{color:var(--brass)}
+details.fold>.in{padding:4px 0 32px}
+@media(prefers-reduced-motion:reduce){details.fold>summary::after{transition:none}}

@@ -96,7 +96,14 @@ WORLD.add({
     }
    ],
    "file": "oota.js",
-   "outcome": "They banished Lolth among the demon lords and unmasked Valindra. Zal'zirra called the drow houses to unity, the twins refused Glasya, Ulf went home to Calimshan, and Revanus went to Avernus to help Oron Doom-Seeker."
+   "outcome": "They banished Lolth among the demon lords and unmasked Valindra. Zal'zirra called the drow houses to unity, the twins refused Glasya, Ulf went home to Calimshan, and Revanus went to Avernus to help Oron Doom-Seeker.",
+   "npcs": {
+    "who": [
+     "gromph",
+     "vendes",
+     "lolth"
+    ]
+   }
   },
   {
    "id": "skt",
@@ -214,7 +221,22 @@ WORLD.add({
    ],
    "summary": "Elemental Evil, and after it the voyage of Wirra's ship: Dragon Isle, Xonthal's Prison and the sunken city of Ascarle. Bridget Blunt went on to become Bhaal; Ari is now Bhaal's Jester in Hell.",
    "file": "pota.js",
-   "outcome": "Bridget became part of Bhaal. Wirra kept the ship and its captaincy; Bearcub was held to lead the Many-Arrows tribe, and he, Kano and Yurok founded a grove. Priscilla, Bolo's daughter, took the Hand and Eye of Vecna and became Vecna. Hazirawn lies in the Fields of Triumph."
+   "outcome": "Bridget became part of Bhaal. Wirra kept the ship and its captaincy; Bearcub was held to lead the Many-Arrows tribe, and he, Kano and Yurok founded a grove. Priscilla, Bolo's daughter, took the Hand and Eye of Vecna and became Vecna. Hazirawn lies in the Fields of Triumph.",
+   "npcs": {
+    "who": [
+     "adraith",
+     "taern",
+     "ethevin",
+     "maya",
+     "zostra",
+     "vazash",
+     "lum",
+     "inkskin",
+     "pwent",
+     "hugo",
+     "elder-brain"
+    ]
+   }
   },
   {
    "id": "toa",
@@ -256,7 +278,12 @@ WORLD.add({
     "2018-09-28",
     "2020-03-27"
    ],
-   "outcome": "After Season 2 Ash gave her life to kill Vecna with the Sword of Kas. Vecna was destroyed for good, or so they think."
+   "outcome": "After Season 2 Ash gave her life to kill Vecna with the Sword of Kas. Vecna was destroyed for good, or so they think.",
+   "npcs": {
+    "who": [
+     "shago"
+    ]
+   }
   },
   {
    "id": "frostmaiden",
@@ -301,7 +328,15 @@ WORLD.add({
      "cls": "Wood elf fighter and ranger",
      "player": "Lale"
     }
-   ]
+   ],
+   "npcs": {
+    "who": [
+     "lavender",
+     "colin",
+     "ristretto",
+     "xhorace"
+    ]
+   }
   },
   {
    "id": "avernus",
@@ -315,7 +350,22 @@ WORLD.add({
    ],
    "home": "avernus-history.html",
    "summary": "The current campaign: Elturel dragged into Hell, Zariel's two swords, Bhaal's return. It has its own pages.",
-   "file": "avernus.js"
+   "file": "avernus.js",
+   "npcs": {
+    "who": [
+     "liara",
+     "general",
+     "dillard",
+     "xandala",
+     "gwen",
+     "luekin",
+     "reddragon",
+     "langwrath",
+     "ash",
+     "bridget",
+     "ari"
+    ]
+   }
   },
   {
    "id": "explorers",

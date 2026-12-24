@@ -56,7 +56,14 @@ ul.items li.gone{color:var(--mute);text-decoration:line-through}
 <p class="deck">Each character's Beliefs, the Belief dice they have earned, and what they carry.</p>
 <div class="pcs" id="pcs"></div>
 </div></section>
+<section class="band alt" id="npcband" hidden><div class="wrap"><h2>Notable people</h2><ul class="npcs" id="npcs"></ul></div></section>
 <script src="avernus-data.js"></script>
+<script>
+/* Notable people with portraits: npcs.who of the Avernus campaign (world/campaigns.js) */
+{const L=(((WORLD.C.avernus||{}).npcs||{}).who||[]).map(i=>AV.byId[i]).filter(Boolean);
+document.getElementById("npcs").innerHTML=WORLD.npcsHTML(L.map(n=>({id:n[0],name:n[1],role:n[3],href:"avernus-characters.html#"+n[0],camps:["avernus","frostmaiden","toa","pota"]})));
+document.getElementById("npcband").hidden=!L.length}
+</script>
 <script>
 {
 const {P,esc}=AV,STATE={active:"Active",suspended:"Suspended",completed:"Completed",broken:"Broken"};

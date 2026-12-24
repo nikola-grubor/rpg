@@ -1,5 +1,5 @@
 /* The world codex: every campaign in one world. Data files call WORLD.add(<JSON>); load.js loads each campaign's file in order, then WORLD.ready fires.
-   Campaign {id,name,kind,inWorld,file?,system?,years?,played?,party?,summary,outcome?,src}; session {code,date,title,text,v};
+   Campaign {id,name,kind,inWorld,file?,system?,years?,played?,party?,npcs?:{who:[entry ids shown with a portrait under the party]},summary,outcome?,src}; session {code,date,title,text,v};
    entry {id,name,kind,role,av?,facts:[{t,v,c}],notes?:[{h?,t,v,c}],links:[[id,type,why]],src}; session.more is a longer account.
    impact {from,to,t,v,who:[entry ids]}: how one campaign shaped another. storyline {id,name,t,v,steps:[{c,t,v,who}]}: one thread followed across campaigns, in order. table {since,story}: when the group started playing, and what came before this world. daily.js (beside campaigns.js) adds memes [{id,file,title,c,who,v}] (images in site/memes/) and quotes [{t,who,c,s?,v}]; ofDay picks one a day. An entry's ties are its connections as each file gave them ({to,type,why,c}); from is the campaign whose file is loading (load.js sets it), so a campaign's map shows only its own. bridges: functions load.js runs after the files, before ready (avernus-bridge.js). v is "seen" (players saw it), "dm" (DM only) or "idea" (never played). */
 const WORLD=(()=>{
@@ -25,6 +25,9 @@ function ofDay(list,d=new Date()){const n=list.length;if(!n)return null;const da
   const p=[...list.keys()];for(let i=n-1;i>0;i--){const j=Math.floor(rnd()*(i+1));[p[i],p[j]]=[p[j],p[i]]}
   return list[p[day%n]]}
 function facts(e,{v,c}={}){return e.facts.filter(f=>(!v||f.v==v)&&(!c||f.c==c))}
+/* Notable people with portraits, under a campaign's party. people: [{id,name,role,href,dm?,more?:html,camps:[folders to look for a picture in, best first]}] */
+function npcsHTML(people){return people.map(p=>{const src=p.camps.flatMap(c=>[`portraits/${c}/${p.id}.jpg`,`portraits/${c}/${p.id}.png`]);
+ return `<li${p.dm?' class="hid"':""}><img src="${esc(src[0])}" data-next="${esc(src.slice(1).join(" "))}" alt="" onerror="const n=this.dataset.next.split(' ').filter(Boolean);if(n.length){this.dataset.next=n.slice(1).join(' ');this.src=n[0]}else this.remove()"><div><a href="${esc(p.href)}">${esc(p.name)}</a>${p.role?`<p>${esc(p.role)}</p>`:""}${p.dm?"<p><b>DM only</b></p>":""}</div>${p.more||""}</li>`}).join("")}
 function byCampaign(cid){return Object.values(E).filter(e=>e.campaigns.includes(cid))}
 function impactsFor(cid){return impacts.filter(i=>i.from==cid||i.to==cid)}
 function ready(fn){done?fn():waiting.push(fn)}
@@ -70,5 +73,5 @@ ${box("Personality traits",p(x.trait))+box("Ideals",p(x.ideal))+box("Bonds",p(x.
 ${box("Spells",(x.spells||[]).length?`${x.cast?`<div class="cscombat cast">${stat("Spellcasting ability",ABIL[x.cast])+stat("Save DC",8+x.pb+mod(x.cast))+stat("Spell attack",sg(x.pb+mod(x.cast)))}</div>`:""}<div class="csspells">${x.spells.map(([n,l])=>`<div><h5>${n?"Level "+n:"Cantrips"}${n&&(x.slots||[])[n-1]?` <small>${x.slots[n-1]} slot${x.slots[n-1]>1?"s":""}</small>`:""}</h5><ul>${l.map(([s,r])=>`<li${r?' class="prep"':""}>${esc(s)}</li>`).join("")}</ul></div>`).join("")}</div>${x.spells.some(l=>l[1].some(s=>s[1]))?`<p class="cskey"><i class="dot on"></i> prepared</p>`:""}`:"")}
 <div class="cstwo">${box("Features and traits",`<ul class="cslist">${(x.feats||[]).map(f=>`<li>${esc(f)}</li>`).join("")}</ul>`)}${box("Equipment",`${x.coin?`<p><b>${esc(x.coin)}</b></p>`:""}<ul class="cslist">${(x.gear||[]).map(f=>`<li>${esc(f)}</li>`).join("")}</ul>`)}</div>
 ${box("Languages",p((x.langs||[]).join(", ")))}${box("Journal and notes",p(x.notes))}</div>`};
-const api={from:"",C,S,E,table,memes,quotes,trivia,triviaHTML,deeds,deedsOf,deedHTML,profiles,profilesOf,profileHTML,sheets,sheetOf,sheetHTML,dayNumber,ofDay,order,timeline,rules,impacts,storylines,bridges,add,facts,byCampaign,impactsFor,impactHTML,memeHTML,quoteHTML,ready,fire,esc,href,KIND,CKIND,TIES};return api;
+const api={from:"",C,S,E,table,memes,quotes,trivia,triviaHTML,deeds,deedsOf,deedHTML,profiles,profilesOf,profileHTML,sheets,sheetOf,sheetHTML,dayNumber,ofDay,order,timeline,rules,impacts,storylines,bridges,add,facts,byCampaign,npcsHTML,impactsFor,impactHTML,memeHTML,quoteHTML,ready,fire,esc,href,KIND,CKIND,TIES};return api;
 })();

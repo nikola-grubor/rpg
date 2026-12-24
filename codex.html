@@ -93,6 +93,8 @@ function back(){backTo=from&&from!=cur()?from:null;from=null;const b=$("#back");
  if(backTo&&W.E[backTo]){b.hidden=false;b.textContent="Back to "+W.E[backTo].name}else{b.hidden=true;b.textContent=""}}
 const both=()=>{back();list();entry()};
 $("#q").addEventListener("input",list);$("#camp").addEventListener("change",list);
+/* A search sent from the World page: codex.html#q=<words> */
+if(/^#q=/.test(location.hash)){$("#q").value=decodeURIComponent(location.hash.slice(3));history.replaceState(null,"",location.pathname+location.search)}
 addEventListener("hashchange",both);both();
 });
 </script>
