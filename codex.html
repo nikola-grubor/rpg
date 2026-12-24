@@ -81,7 +81,7 @@ function entry(){
   (camps.length?`<p class="tags">${camps.map(i=>`<a href="${W.href("campaign.html",i)}">${esc(W.C[i].name)}</a>`).join("")}</p>`:"")+
   (W.profilesOf(e.id).length?`<div class="profiles">${W.profilesOf(e.id).map(x=>W.profileHTML(x,camps.length>1)).join("")}</div>`:"")+
   (W.deedsOf(e.id).length?`<section class="camp rel deeds"><h3>Achievements</h3><ul class="deedlist">${camps.filter(i=>W.deedsOf(e.id,i).length).map(i=>W.deedsOf(e.id,i).map(x=>W.deedHTML(x,camps.length>1)).join("")).join("")}</ul></section>`:"")+
-  camps.map(i=>{const F=W.facts(e,{c:i}),N=e.notes.filter(n=>n.c==i);return `<section class="camp"><h3>${esc(W.C[i].name)}</h3>${F.length?`<ul class="facts">${F.map(fact).join("")}</ul>`:N.length?"":"<p class='note'>Appears here.</p>"}${N.length?`<details class="more"><summary>In depth</summary>${N.map(note).join("")}</details>`:""}</section>`}).join("")+
+  camps.map(i=>{const F=W.facts(e,{c:i}),N=e.notes.filter(n=>n.c==i);return `<section class="camp"><h3>${esc(W.C[i].name)}</h3>${F.length?`<ul class="facts">${F.map(fact).join("")}</ul>`:N.length?"":"<p class='note'>Appears here.</p>"}${N.length?`<details class="more"><summary>In depth</summary>${N.map(note).join("")}</details>`:""}${W.sheetOf(e.id,i)?`<details class="more sheet"><summary>Character sheet</summary>${W.sheetHTML(W.sheetOf(e.id,i))}</details>`:""}</section>`}).join("")+
   (cross.length?`<section class="camp rel"><h3>Across campaigns</h3><ul class="impacts">${cross.map(x=>W.impactHTML(x)).join("")}</ul></section>`:"")+
   (conns?`<section class="camp rel conns"><h3>Connections</h3>${conns}</section>`:"");
 }

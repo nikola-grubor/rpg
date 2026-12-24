@@ -267,7 +267,7 @@ WORLD.add({
    "years": "1494 DR",
    "summary": "The Ibrin hunting lodge of Ten-Towns against the endless winter: the Mad King Xhorace and his Chardalyn dragon, Valindra's schemes, and the buried Netherese city of Ythrin.",
    "file": "frostmaiden.js",
-   "outcome": "The Fateweaver's army of souls was broken at the end of times. Kannuki led the goliaths south, Forten became Ilmater's light, Kheledrim chose Bhaal, Luekin raised Ythrin and guards the Dale, and Nemo rose with the domains of the grave and of freedom.",
+   "outcome": "The Fateweaver's army of souls was broken at the end of times. Kannuki led the goliaths south, Forten became Ilmater's light, Khelemdir chose Bhaal, Luekin raised Ythrin and guards the Dale, and Nemo rose with the domains of the grave and of freedom.",
    "party": [
     {
      "name": "Luekin",
@@ -290,13 +290,15 @@ WORLD.add({
      "player": "Paja"
     },
     {
-     "name": "Ninnith",
-     "cls": "Human fighter",
+     "name": "Ninnith Vafir",
+     "id": "ninnith",
+     "cls": "Half-elf fighter (Eldritch Knight)",
      "player": "Lale"
     },
     {
-     "name": "Kheledrim",
-     "cls": "Ranger",
+     "name": "Khelemdir Enweynys",
+     "id": "kheledrim",
+     "cls": "Wood elf fighter and ranger",
      "player": "Lale"
     }
    ]
@@ -385,6 +387,42 @@ WORLD.add({
     {
      "name": "Lady Josephine Artois",
      "id": "josephine"
+    }
+   ]
+  },
+  {
+   "id": "swords",
+   "name": "Sea of Swords: Wirra's Legacy",
+   "kind": "played",
+   "inWorld": true,
+   "file": "swords.js",
+   "system": "Dungeon World",
+   "years": "a later age",
+   "summary": "The Age of Piracy. The crew of the Defender of Saltmarsh, sent to protect their village, turn pirate to survive, with Admiral Alvarez behind them and rumours of Wirra's Legacy ahead.",
+   "party": [
+    {
+     "name": "Serge Sparrow",
+     "id": "serge",
+     "cls": "Human thief",
+     "player": "Lale"
+    },
+    {
+     "name": "Gustav",
+     "id": "gustav",
+     "cls": "Dwarf cleric of the Merchant",
+     "player": "Bajale"
+    },
+    {
+     "name": "Fin Barrel, the Dentist",
+     "id": "the-dentist",
+     "cls": "Elf fighter",
+     "player": "Luka"
+    },
+    {
+     "name": "Khajiit",
+     "id": "khajiit",
+     "cls": "Tabaxi bard",
+     "player": "Mik"
     }
    ]
   },
@@ -499,6 +537,11 @@ WORLD.add({
    "when": "",
    "text": "Descent into Avernus",
    "c": "avernus"
+  },
+  {
+   "when": "A later age",
+   "text": "Sea of Swords: Wirra's Legacy",
+   "c": "swords"
   }
  ],
  "rules": [
@@ -696,7 +739,7 @@ WORLD.add({
     },
     {
      "c": "frostmaiden",
-     "t": "Bhaal rewarded Nemo for killing his sisters, and Kheledrim chose to serve him.",
+     "t": "Bhaal rewarded Nemo for killing his sisters, and Khelemdir chose to serve him.",
      "v": "seen",
      "who": [
       "bhaal",

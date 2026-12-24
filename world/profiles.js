@@ -75,7 +75,7 @@ WORLD.add({
   {
    "who": "nemo",
    "c": "frostmaiden",
-   "t": "Chosen by Auril, for reasons he never learned; the goliaths named him Skyholder. He takes the memories of those he stabs. He killed his twin sisters and Bhaal gave him the weapon Manslaughter. He ended the campaign with divine essence, taking the domains of the grave and of freedom.",
+   "t": "Chosen by Auril, for reasons he never learned; the goliaths named him Skyholder. He takes the memories of those he stabs. He killed his sisters and Bhaal gave him the weapon Manslaughter. He ended the campaign with divine essence, taking the domains of the grave and of freedom.",
    "v": "seen"
   },
   {

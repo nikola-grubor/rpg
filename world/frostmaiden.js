@@ -35,7 +35,7 @@ WORLD.add({
   {
    "from": "frostmaiden",
    "to": "avernus",
-   "t": "Bhaal's reach before his return: he rewarded Nemo for killing his sisters, and Kheledrim chose to serve him.",
+   "t": "Bhaal's reach before his return: he rewarded Nemo for killing his sisters, and Khelemdir chose to serve him.",
    "v": "seen",
    "who": [
     "bhaal",
@@ -189,7 +189,7 @@ WORLD.add({
    {
     "code": "E21",
     "title": "Fighting the Past",
-    "text": "Nemo sent his twin sisters to Valhalla, and Bhaal offered him a reward for it. Ninnith died, and they left her in the chair of her workshop with the cold let in to keep her. Level 8.",
+    "text": "Nemo sent his sisters to Valhalla, and Bhaal offered him a reward for it. Ninnith died, and they left her in the chair of her workshop with the cold let in to keep her. Level 8.",
     "v": "seen",
     "more": "Sent twins to Valhalla. Ninnith died. Her body was left in the chair in her workshop. Everything was shut and the cold was let in the protect her. The children are left in the carrage and need resolution. Bhaal offered Nemo a reward for killing his sisters. Luekin was taken the leopard skin which allowed him to copy daylight. And burning the two cursed axes is worth 14 levels of spells. Noose 4 the Moose Inn."
    },
@@ -262,7 +262,7 @@ WORLD.add({
    {
     "code": "E33",
     "title": "The First Clue",
-    "text": "Forten's temple, Kannuki's Saga and the goliaths, Nemo's travels, Kheledrim's path to atonement. Valindra eliminated her rivals Adraith and Dannika.",
+    "text": "Forten's temple, Kannuki's Saga and the goliaths, Nemo's travels, Khelemdir's path to atonement. Valindra eliminated her rivals Adraith and Dannika.",
     "v": "seen"
    },
    {
@@ -280,7 +280,7 @@ WORLD.add({
    {
     "code": "E36",
     "title": "End of Times",
-    "text": "The Fateweaver brought an army of souls against Ten-Towns to call Yngvi, the God of Conquest, with the Realmsword and the Sagashield, and died. Kannuki finished his Saga and led the nomadic goliaths south. Forten chose to be Ilmater's light. Kheledrim chose to serve Bhaal and helped Wirra to Evermeet. Luekin raised the lost city of Ythrin and became the guardian of Icewind Dale. Nemo took the domains of the grave and of freedom.",
+    "text": "The Fateweaver brought an army of souls against Ten-Towns to call Yngvi, the God of Conquest, with the Realmsword and the Sagashield, and died. Kannuki finished his Saga and led the nomadic goliaths south. Forten chose to be Ilmater's light. Khelemdir chose to serve Bhaal and helped Wirra to Evermeet. Luekin raised the lost city of Ythrin and became the guardian of Icewind Dale. Nemo took the domains of the grave and of freedom.",
     "v": "seen"
    }
   ]
@@ -419,7 +419,7 @@ WORLD.add({
      "c": "frostmaiden"
     },
     {
-     "t": "Takes the memories of those he stabs. Killed his twin sisters, and Bhaal rewarded him with the weapon Manslaughter.",
+     "t": "Takes the memories of those he stabs. Killed his sisters, and Bhaal rewarded him with the weapon Manslaughter.",
      "v": "seen",
      "c": "frostmaiden"
     },
@@ -448,7 +448,7 @@ WORLD.add({
     [
      "blackwych",
      "family",
-     "Nemo's twin sisters, whom he killed (E20-21)"
+     "Nemo's four sisters, whom he killed (E20-21)"
     ],
     [
      "adraith",
@@ -734,7 +734,7 @@ WORLD.add({
   },
   {
    "id": "kheledrim",
-   "name": "Kheledrim",
+   "name": "Khelemdir Enweynys",
    "kind": "person",
    "role": "PC · ranger, hunting a traitor commander",
    "facts": [
@@ -753,12 +753,12 @@ WORLD.add({
     [
      "bhaal",
      "pact",
-     "Kheledrim chose to serve him in the end"
+     "Khelemdir chose to serve him in the end"
     ],
     [
      "wirra",
      "ally",
-     "Kheledrim helped her get to Evermeet"
+     "Khelemdir helped her get to Evermeet"
     ]
    ],
    "notes": [
@@ -784,9 +784,9 @@ WORLD.add({
   },
   {
    "id": "ninnith",
-   "name": "Ninnith",
+   "name": "Ninnith Vafir",
    "kind": "person",
-   "role": "PC · human fighter, lodge hunter (died)",
+   "role": "PC · half-elf fighter, lodge hunter (died)",
    "facts": [
     {
      "t": "A hunter of the lodge and a terrible drinker. Died after the fight with the Tiger Tribe; the party left her in the chair of her workshop, with the cold let in to keep her. Kannuki carries her axe.",
@@ -1239,7 +1239,7 @@ WORLD.add({
    "role": "Lord of Murder",
    "facts": [
     {
-     "t": "Rewarded Nemo for killing his sisters with the weapon Manslaughter. Kheledrim chose to serve him.",
+     "t": "Rewarded Nemo for killing his sisters with the weapon Manslaughter. Khelemdir chose to serve him.",
      "v": "seen",
      "c": "frostmaiden"
     }
@@ -1258,7 +1258,7 @@ WORLD.add({
     [
      "kheledrim",
      "pact",
-     "Kheledrim chose to serve him in the end"
+     "Khelemdir chose to serve him in the end"
     ]
    ],
    "av": "bhaal"
@@ -1486,7 +1486,7 @@ WORLD.add({
    "role": "",
    "facts": [
     {
-     "t": "Nemo set her and Kronnan'yaren to find the Dark Duchess. Kheledrim helped her reach Evermeet.",
+     "t": "Nemo set her and Kronnan'yaren to find the Dark Duchess. Khelemdir helped her reach Evermeet.",
      "v": "seen",
      "c": "frostmaiden"
     }
@@ -1495,7 +1495,7 @@ WORLD.add({
     [
      "kheledrim",
      "ally",
-     "Kheledrim helped her get to Evermeet"
+     "Khelemdir helped her get to Evermeet"
     ],
     [
      "nemo",
@@ -2145,7 +2145,7 @@ WORLD.add({
    "id": "blackwych",
    "name": "The Blackwych sisters",
    "kind": "person",
-   "role": "Nemo's twin sisters",
+   "role": "Nemo's four sisters",
    "facts": [
     {
      "t": "Their corruption reached the Shaman's tunnel (E14). Killed under Lonelywood: Nemo stabbed Ingrid and stole her memories (E20). Bhaal offered him a reward for it (E21).",
@@ -2162,7 +2162,7 @@ WORLD.add({
     [
      "nemo",
      "family",
-     "Nemo's twin sisters, whom he killed (E20-21)"
+     "Nemo's four sisters, whom he killed (E20-21)"
     ],
     [
      "bhaal",
@@ -2525,6 +2525,21 @@ WORLD.add({
      "Perished as it explored his tower (E12)"
     ]
    ]
+  },
+  {
+   "id": "ristretto",
+   "name": "Ristretto",
+   "kind": "creature",
+   "role": "A tiny dragon in a coffee cup",
+   "facts": [
+    {
+     "t": "A tiny dragon who lives in a coffee cup and breathes espresso. The lodge found him in the north, and he stayed.",
+     "v": "seen",
+     "c": "frostmaiden"
+    }
+   ],
+   "links": []
   }
- ]
+ ],
+ "sheets": []
 });

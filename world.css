@@ -176,3 +176,35 @@ details.more p,details.more .seen{margin:0 0 10px;max-width:72ch}
 #entry .profile{margin:0 0 10px;font-size:18px;line-height:1.6;color:var(--bone)}
 #entry .profile b{color:var(--brass);font-weight:600}
 #entry .profile.dm{border:1px dashed var(--dmc);border-radius:8px;padding:8px 12px}
+/* Character sheet in the codex (WORLD.sheetHTML): three columns like the printed 5e sheet, fewer when the entry is narrow */
+.csheet{container-type:inline-size;margin:4px 0 12px;font-size:16px;line-height:1.4}
+.csheet p,.csheet ul,.csheet dl,.csheet dd{margin:0}.csheet ul{list-style:none;padding:0}details.more .csheet p{margin:0;max-width:none}
+.csheet small{font-size:15px;color:var(--mute);font-weight:400}
+details.more .csheet .csnote{margin-bottom:10px;color:var(--mute)}.csheet .csnote b{color:var(--dmc)}
+.csheet .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.cshead,.csb,.csab,.cscombat>div,.csheet .cspb{border:1px solid var(--line);border-radius:8px;background:var(--deep)}
+.cshead{padding:12px 14px;margin-bottom:12px}
+.csname{font:700 28px/1.15 Alegreya,Georgia,serif;color:var(--bone);margin-bottom:8px}
+.cshead dl{display:flex;flex-wrap:wrap;gap:8px 24px}.cshead dd{color:var(--ink);font-weight:500}.cshead dt{font-size:15px;color:var(--mute)}
+.csgrid{display:grid;grid-template-columns:108px minmax(0,5fr) minmax(0,7fr);gap:12px;align-items:start}
+.csabs,.cscol{display:grid;gap:12px}
+.csab{display:flex;flex-direction:column;align-items:center;padding:8px 4px;text-align:center}
+.csab span{font-size:15px;color:var(--mute)}.csab b{font:700 28px/1.15 Alegreya,Georgia,serif;color:var(--bone)}
+.csab i{font-style:normal;font-weight:700;border:1px solid var(--brass);border-radius:999px;padding:0 14px;margin-top:2px}.csab small{margin-top:4px;line-height:1.2}
+.csheet .cspb{padding:8px 12px}.cspb b{font-size:21px;color:var(--bone);margin-right:6px}
+.csb{padding:10px 12px}.csb h4{font:700 18px/1.25 Alegreya,Georgia,serif;color:var(--bone);margin:0 0 6px}
+.csrows li{display:flex;align-items:center;gap:7px;padding:2px 0}.csrows b{min-width:28px;text-align:right;color:var(--bone)}
+.csheet .dot{flex:none;display:inline-block;width:11px;height:11px;border-radius:50%;border:2px solid var(--soft)}
+.csheet .dot.on,.csheet .dot.two{background:var(--brass);border-color:var(--brass)}.csheet .dot.two{outline:2px solid var(--brass);outline-offset:2px}
+details.more .csheet .cskey{margin-top:8px;font-size:15px;color:var(--mute)}.cskey .dot{margin:0 5px 0 3px}.cskey .dot+.dot{margin-left:14px}
+.csab b,.cscombat b{font-variant-numeric:lining-nums}
+.cscombat{display:flex;flex-wrap:wrap;gap:8px}
+.cscombat>div{flex:1 1 92px;padding:8px 6px;text-align:center;display:flex;flex-direction:column;justify-content:center}
+.cscombat b{font:700 21px/1.2 Alegreya,Georgia,serif;color:var(--bone)}.cscombat span{font-size:15px;color:var(--mute)}
+.cscombat.cast{margin-bottom:12px}
+.csb table{width:100%;border-collapse:collapse}.csb th{font-size:15px;font-weight:500;color:var(--mute);text-align:left}.csb td,.csb th{padding:4px 8px 4px 0;vertical-align:top}.csb td{border-top:1px solid var(--line)}
+.csheet>.csb,.cstwo{margin-top:12px}
+.csspells{columns:190px;column-gap:20px}.csspells>div{break-inside:avoid;padding-bottom:10px}.csspells h5{font:700 16px/1.3 "Alegreya Sans",sans-serif;color:var(--brass);margin:0 0 2px}
+.csspells li{padding-left:18px;position:relative}.csspells li::before{content:"";position:absolute;left:0;top:6px;width:7px;height:7px;border-radius:50%;border:2px solid var(--soft)}.csspells li.prep::before{background:var(--brass);border-color:var(--brass)}
+.cstwo{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}.cslist li{padding:2px 0}
+@container (max-width:600px){.csgrid{grid-template-columns:minmax(0,1fr)}.csabs{grid-template-columns:repeat(3,minmax(0,1fr))}.cstwo{grid-template-columns:minmax(0,1fr)}}

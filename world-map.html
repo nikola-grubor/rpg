@@ -31,7 +31,7 @@ svg{display:block;width:100vw;height:auto}
 <p class="back"><a href="world.html">Back to the World</a> · to save the poster, see the README (it is a 3840×2160 screenshot)</p>
 <script>
 /* Colours: a campaign's skin accent where it has one, otherwise its own. */
-const OWN={rot:"#c79bf2",skt:"#9fb6c9",pota:"#e8a06a",explorers:"#e3cf8a",scoundrels:"#e58fb0"};
+const OWN={rot:"#c79bf2",skt:"#9fb6c9",pota:"#e8a06a",explorers:"#e3cf8a",scoundrels:"#e58fb0",swords:"#7fd1c4"};
 function campColour(c){const el=document.createElement("i");el.setAttribute("data-skin",c);document.body.appendChild(el);
   const v=getComputedStyle(el).getPropertyValue("--brass").trim(),base=getComputedStyle(document.body).getPropertyValue("--brass").trim();el.remove();
   return OWN[c]||(v&&v!=base?v:"#cfc6b8")}
