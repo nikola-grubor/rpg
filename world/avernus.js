@@ -77,7 +77,7 @@ WORLD.add({
    "role": "Jungle peninsula",
    "facts": [
     {
-     "t": "Xandala serves in Chult as an advisor to its king, and came to Baldur's Gate as its ambassador and intelligence agent. A Thayan asset works for Merrick's Post Office from Chult.",
+     "t": "Xandala serves in Chult as an advisor to its king, and came to Baldur's Gate as its ambassador and intelligence agent.",
      "v": "seen",
      "c": "avernus"
     }
