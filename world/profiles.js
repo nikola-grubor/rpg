@@ -201,7 +201,7 @@ WORLD.add({
   {
    "who": "argie",
    "c": "avernus",
-   "t": "Renault Guy \"R.G.\" de Peugeot, a noble-born arcane trickster and Bhaalspawn, Ash's younger brother. He wants to clear the Peugeot name, free Ash from the Raven Queen and win Xandala, and keeps his Dark Urge down with the Raven Queen's Thorn. He took his Slayer form and saw Bhaal's Avatar return, and an ancient red dragon branded him as part of its hoard.",
+   "t": "Renault Guy \"R.G.\" de Peugeot, a noble-born arcane trickster and Bhaalspawn, Ash's younger brother. He wants to clear the Peugeot name, free Ash from the Raven Queen and win Xandala, and fights his Dark Urge. He took his Slayer form and saw Bhaal's Avatar return, and an ancient red dragon branded him as part of its hoard.",
    "v": "seen"
   },
   {

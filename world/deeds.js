@@ -411,7 +411,7 @@ WORLD.add({
    "who": "argie",
    "c": "avernus",
    "t": "Thorn of the Raven Queen",
-   "why": "Holds his Dark Urge down with her Thorn",
+   "why": "Was given her Thorn against his Dark Urge",
    "v": "seen"
   },
   {
