@@ -1448,6 +1448,38 @@ WORLD.add({
    "c": "",
    "who": [],
    "v": "seen"
+  },
+  {
+   "id": "bahati-immovable-gonzalez",
+   "file": "bahati_immovable_gonzalez.jpg",
+   "title": "Bahati, the immovable Gonzalez",
+   "c": "toa",
+   "who": [
+    "bon-bon"
+   ],
+   "v": "seen"
+  },
+  {
+   "id": "bhaaliranje",
+   "file": "bhaaliranje.jpg",
+   "title": "Bhaaliranje",
+   "c": "avernus",
+   "who": [
+    "bhaal"
+   ],
+   "v": "seen"
+  },
+  {
+   "id": "oroz-advive-argie",
+   "file": "oroz_advive_argie.jpg",
+   "title": "Oroz advises Argie",
+   "c": "avernus",
+   "who": [
+    "oroz",
+    "argie",
+    "bhaal"
+   ],
+   "v": "seen"
   }
  ],
  "quotes": [
@@ -1544,6 +1576,52 @@ WORLD.add({
    "c": "toa",
    "s": "S1E29",
    "v": "seen"
+  },
+  {
+   "t": "The light does not ask where you have been. It remembers where you were going.",
+   "who": "caldus",
+   "c": "avernus",
+   "v": "seen"
+  },
+  {
+   "t": "You wield nothing here that I do not own.",
+   "who": "bel",
+   "c": "avernus",
+   "v": "seen"
+  },
+  {
+   "t": "To use the weapons of the enemy against him is the only way to defeat him. If we are bound by rules, and they are not, there can be no victory.",
+   "who": "kaluna",
+   "c": "avernus",
+   "v": "seen"
+  },
+  {
+   "t": "The skull. The spear. Before he wakes.",
+   "who": "reddragon",
+   "c": "avernus",
+   "s": "S02E41",
+   "v": "seen"
+  },
+  {
+   "t": "Be careful, for when we meet again I hope everyone will be alive…",
+   "who": "saja",
+   "c": "toa",
+   "s": "S1E21",
+   "v": "seen"
+  },
+  {
+   "t": "I would watch that pretty hat of yours. Who knows what next will happen?",
+   "who": "kronnan",
+   "c": "pota",
+   "s": "Ch. 2",
+   "v": "seen"
+  },
+  {
+   "t": "It is him. I've searched so long.",
+   "who": "paavu",
+   "c": "frostmaiden",
+   "s": "E13",
+   "v": "seen"
   }
  ],
  "trivia": [
@@ -1598,6 +1676,51 @@ WORLD.add({
     "oroz",
     "argie",
     "langwrath"
+   ],
+   "v": "seen"
+  },
+  {
+   "t": "Bon-Bon-Bahati stormed Port Nyanzaru over his wukka nuts. After the first fight the party gave him one back, and he promised to come back the next day and keep attacking until he had them all. His spirit ended up in Bagzy's necklace.",
+   "c": "toa",
+   "who": [
+    "bon-bon",
+    "bagzy",
+    "maple-tea"
+   ],
+   "v": "seen"
+  },
+  {
+   "t": "Losing your pants is a tradition. Ari woke up in a brothel on Dragon Isle and flew to his ship with none on; Argie walked out of a dragon's shop with his in his hand.",
+   "c": "avernus",
+   "who": [
+    "ari",
+    "argie"
+   ],
+   "v": "seen"
+  },
+  {
+   "t": "The Post Office that Argie wrote to from Avernus was founded by his sister Ash in Port Nyanzaru, with Merrik the Scribe running it for her.",
+   "c": "toa",
+   "who": [
+    "ash",
+    "argie",
+    "merrick"
+   ],
+   "v": "seen"
+  },
+  {
+   "t": "The spear Unyielding used to be a person: Lum Metalhand, let loose on the party in a prison, turned into it when they beat him.",
+   "c": "pota",
+   "who": [
+    "lum"
+   ],
+   "v": "seen"
+  },
+  {
+   "t": "Thavius Kreeg had met a party before Avernus. In Out of the Abyss he was already High Overseer when the heroes came up from the Underdark at Elturel.",
+   "c": "oota",
+   "who": [
+    "kreeg"
    ],
    "v": "seen"
   }
