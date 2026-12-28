@@ -5726,6 +5726,11 @@ WORLD.add({
    "role": "Grey orc tattoo master",
    "facts": [
     {
+     "t": "One of the Grey Orcs' tribe. The Horned Rabbit he worships is a god of Chult.",
+     "v": "seen",
+     "c": "toa"
+    },
+    {
      "t": "The only tattoo master in Chult, an old grey orc of the forest who makes potions to strengthen the link of mind, body and soul. He traded with the party and told them how spirit tattoos work: show strength of character, find your spirit, and ink its power into your skin. He worships the Horned Rabbit (S1E05).",
      "v": "seen",
      "c": "toa"

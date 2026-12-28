@@ -422,6 +422,11 @@ WORLD.add({
    ],
    "links": [
     [
+     "mordana",
+     "enemy",
+     "The fight in the mountains"
+    ],
+    [
      "brox",
      "ally",
      "Fought Tiamat together (Ch. 18)"
@@ -1344,10 +1349,15 @@ WORLD.add({
    "id": "kunk",
    "name": "Kunk",
    "kind": "person",
-   "role": "Orc of Sarah's old party",
+   "role": "Grey Orc of Sarah's old party",
    "facts": [
     {
      "t": "One of the strongest orcs in Faerûn, and one of the stupidest: the strength of a T-Rex, and an Intelligence of 6. Played by Mik.",
+     "v": "seen",
+     "c": "rot"
+    },
+    {
+     "t": "He learned the Grey Orcs' ways from Ung, Rabbit and the Shaman, something from each of them.",
      "v": "seen",
      "c": "rot"
     },
@@ -1363,6 +1373,31 @@ WORLD.add({
     }
    ],
    "links": [
+    [
+     "grey-orcs",
+     "member",
+     "One of the Grey Orcs"
+    ],
+    [
+     "ung",
+     "ally",
+     "Kunk learned something from each of the three"
+    ],
+    [
+     "rabbit",
+     "ally",
+     "Kunk learned something from each of the three"
+    ],
+    [
+     "orc-shaman",
+     "ally",
+     "Kunk learned something from each of the three"
+    ],
+    [
+     "mordana",
+     "enemy",
+     "The fight in the mountains"
+    ],
     [
      "adraith",
      "ally",
@@ -1409,6 +1444,11 @@ WORLD.add({
    ],
    "links": [
     [
+     "mordana",
+     "enemy",
+     "The fight in the mountains"
+    ],
+    [
      "tiamat",
      "enemy",
      "The fight finished (Ch. 18)"
@@ -1422,6 +1462,206 @@ WORLD.add({
      "kunk",
      "ally",
      "The same old party"
+    ]
+   ]
+  },
+  {
+   "id": "grey-orcs",
+   "name": "The Grey Orcs",
+   "kind": "faction",
+   "role": "A breed of orc obsessed with survival",
+   "facts": [
+    {
+     "t": "Known for their survival instincts, their great build and their incredible strength. They live to test their mettle.",
+     "v": "seen",
+     "c": "rot"
+    },
+    {
+     "t": "\"Is he 'eela 'ard? Now I wanna fight 'em.\"",
+     "v": "seen",
+     "c": "rot"
+    }
+   ],
+   "links": [
+    [
+     "ung",
+     "member",
+     "The leader of the three"
+    ],
+    [
+     "rabbit",
+     "member",
+     "The one with the shield"
+    ],
+    [
+     "orc-shaman",
+     "member",
+     "A troll among orcs"
+    ],
+    [
+     "kunk",
+     "member",
+     "One of the Grey Orcs"
+    ],
+    [
+     "lum",
+     "member",
+     "Their warlord"
+    ],
+    [
+     "harkin",
+     "member",
+     "The tattoo master of Chult"
+    ],
+    [
+     "sheki",
+     "member",
+     "A paladin"
+    ],
+    [
+     "ront",
+     "member",
+     "Escaped the drow in the Underdark"
+    ]
+   ]
+  },
+  {
+   "id": "ung",
+   "name": "Ung",
+   "kind": "person",
+   "role": "Leader of a Grey Orc party",
+   "facts": [
+    {
+     "t": "Very strong and powerful. He led Rabbit and the Shaman from one challenge to the next.",
+     "v": "seen",
+     "c": "rot"
+    },
+    {
+     "t": "The three met Kunk, Sarah and Sir Quintus on one of their adventures, travelled on, and were never seen again.",
+     "v": "seen",
+     "c": "rot"
+    }
+   ],
+   "links": [
+    [
+     "grey-orcs",
+     "member",
+     "The leader of the three"
+    ],
+    [
+     "rabbit",
+     "ally",
+     "Travelled together"
+    ],
+    [
+     "orc-shaman",
+     "ally",
+     "Travelled together"
+    ],
+    [
+     "kunk",
+     "ally",
+     "Kunk learned something from each of the three"
+    ]
+   ]
+  },
+  {
+   "id": "rabbit",
+   "name": "Rabbit",
+   "kind": "person",
+   "role": "Grey Orc with a shield",
+   "facts": [
+    {
+     "t": "The only one who chose a shield as his weapon. The others mocked him for being scared, and called him Rabbit.",
+     "v": "seen",
+     "c": "rot"
+    }
+   ],
+   "links": [
+    [
+     "grey-orcs",
+     "member",
+     "The one with the shield"
+    ],
+    [
+     "ung",
+     "ally",
+     "Travelled together"
+    ],
+    [
+     "orc-shaman",
+     "ally",
+     "Travelled together"
+    ],
+    [
+     "kunk",
+     "ally",
+     "Kunk learned something from each of the three"
+    ]
+   ]
+  },
+  {
+   "id": "orc-shaman",
+   "name": "The Shaman",
+   "kind": "person",
+   "role": "Troll who travelled with the Grey Orcs",
+   "facts": [
+    {
+     "t": "A troll who spilled his own guts to read the future in them, and then regenerated. He kept the others healthy.",
+     "v": "seen",
+     "c": "rot"
+    }
+   ],
+   "links": [
+    [
+     "grey-orcs",
+     "member",
+     "A troll among orcs"
+    ],
+    [
+     "ung",
+     "ally",
+     "Travelled together"
+    ],
+    [
+     "rabbit",
+     "ally",
+     "Travelled together"
+    ],
+    [
+     "kunk",
+     "ally",
+     "Kunk learned something from each of the three"
+    ]
+   ]
+  },
+  {
+   "id": "mordana",
+   "name": "Mordana",
+   "kind": "person",
+   "role": "Great and powerful wizard",
+   "facts": [
+    {
+     "t": "Kunk, Sarah and Sir Quintus fought Mordana on one of their adventures before they retired: up in the mountains, in a dense forest full of arcane tigers. A sad, romantic story lay behind it.",
+     "v": "seen",
+     "c": "rot"
+    }
+   ],
+   "links": [
+    [
+     "kunk",
+     "enemy",
+     "The fight in the mountains"
+    ],
+    [
+     "quintus",
+     "enemy",
+     "The fight in the mountains"
+    ],
+    [
+     "sarah",
+     "enemy",
+     "The fight in the mountains"
     ]
    ]
   }

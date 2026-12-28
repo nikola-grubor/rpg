@@ -543,12 +543,23 @@ WORLD.add({
    "role": "Prisoner, now the spear Unyielding",
    "facts": [
     {
-     "t": "Released on the party in Xonthal's Prison; defeated, he became a magic spear called Unyielding. He lost his hand in the Sunset Mountains fighting his brother (Ch. 2).",
+     "t": "Released on the party in Xonthal's Prison; defeated, he became a magic spear called Unyielding. He lost his hand in the Sunset Mountains, where he and his brother fought long ago (Ch. 2).",
+     "v": "seen",
+     "c": "pota"
+    },
+    {
+     "t": "Once the warlord of the Grey Orcs. He had a falling out with his brother.",
      "v": "seen",
      "c": "pota"
     }
    ],
-   "links": []
+   "links": [
+    [
+     "grey-orcs",
+     "member",
+     "Their warlord"
+    ]
+   ]
   },
   {
    "id": "inkskin",

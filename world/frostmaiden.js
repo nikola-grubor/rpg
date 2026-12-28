@@ -262,7 +262,7 @@ WORLD.add({
    {
     "code": "E33",
     "title": "The First Clue",
-    "text": "Forten's temple, Kannuki's Saga and the goliaths, Nemo's travels, Khelemdir's path to atonement. Valindra eliminated her rivals Adraith and Dannika.",
+    "text": "Forten's temple, Kannuki's Saga and the goliaths, Nemo's travels, Khelemdir's path to atonement. Valindra eliminated her rival Dannika.",
     "v": "seen"
    },
    {
@@ -1068,7 +1068,7 @@ WORLD.add({
    "role": "Archlich of the Arcane Brotherhood",
    "facts": [
     {
-     "t": "Posed as Xandala to read the party's minds. Eliminated her rivals Adraith and Dannika, and was talked into turning back.",
+     "t": "Posed as Xandala to read the party's minds. Eliminated her rival Dannika, and was talked into turning back.",
      "v": "seen",
      "c": "frostmaiden"
     }
@@ -1083,11 +1083,6 @@ WORLD.add({
      "dannika",
      "enemy",
      "Valindra eliminated Dannika (The First Clue)"
-    ],
-    [
-     "adraith",
-     "enemy",
-     "Valindra pushed Adraith aside as a rival (The First Clue)"
     ],
     [
      "ibrin-lodge",
@@ -1204,7 +1199,7 @@ WORLD.add({
    "role": "Sorcerer of the Arcane Brotherhood",
    "facts": [
     {
-     "t": "Took the dead of Caer-Dineval in exchange for prisoners and planned a rich expedition. Taught Nemo Infernal. Valindra eliminated her.",
+     "t": "Took the dead of Caer-Dineval in exchange for prisoners and planned a rich expedition. Taught Nemo Infernal.",
      "v": "seen",
      "c": "frostmaiden"
     }
@@ -1214,11 +1209,6 @@ WORLD.add({
      "black-sword",
      "odd",
      "She took their dead in exchange for prisoners (E07)"
-    ],
-    [
-     "valindra",
-     "enemy",
-     "Valindra pushed Adraith aside as a rival (The First Clue)"
     ],
     [
      "nemo",
@@ -2223,7 +2213,7 @@ WORLD.add({
    "role": "Rival of Valindra",
    "facts": [
     {
-     "t": "Eliminated by Valindra along with Adraith (The First Clue).",
+     "t": "Eliminated by Valindra (The First Clue).",
      "v": "seen",
      "c": "frostmaiden"
     }
