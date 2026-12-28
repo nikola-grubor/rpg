@@ -297,7 +297,7 @@ WORLD.add({
    "file": "toa.js",
    "played": [
     "2018-09-28",
-    "2020-03-27"
+    "2020-04-17"
    ],
    "outcome": "After Season 2 Ash gave her life to kill Vecna with the Sword of Kas. Vecna was destroyed for good, or so they think.",
    "npcs": {
@@ -770,6 +770,17 @@ WORLD.add({
    "who": [
     "xhorace",
     "bruenor"
+   ]
+  },
+  {
+   "from": "toa",
+   "to": "avernus",
+   "t": "Xandala died in Duke Zlato's forge when she threw the Ring of Winter into it, and Bagzy's wish brought her back.",
+   "v": "seen",
+   "who": [
+    "xandala",
+    "bagzy",
+    "ring-of-winter"
    ]
   }
  ],

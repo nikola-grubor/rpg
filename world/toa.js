@@ -534,6 +534,74 @@ WORLD.add({
     "title": "The Spirits Beyond: Chapter 2",
     "text": "No recap in the notebook.",
     "v": "seen"
+   },
+   {
+    "code": "S2E26",
+    "title": "For the Damaged Liquor",
+    "text": "Garro's liquor stash, a bottle for each year of service, was pillaged. Ash bought elven sweetwine, and Nympa, Ash, Xhorace and Xandala got drunk.",
+    "v": "seen",
+    "date": "2020-03-27"
+   },
+   {
+    "code": "S2E27",
+    "title": "The Ritual of Hospitality",
+    "text": "In Yarfolk Village they rescued a slave, a princess, among customs that made everyone uncomfortable. Bagzy wanted the villagers to fight Vecna.",
+    "v": "seen"
+   },
+   {
+    "code": "S2E28",
+    "title": "The True Duke of Ironslag",
+    "text": "In the Adamantine Forge, Duke Zlato was making weapons for Vecna in great numbers. He drank in Maegera the Dawn Titan, and they beat him. Then Duchess Brimskarda came out, too strong for them. The others wanted to retreat, but Bagzy forced the fight, and they lost. Xandala threw the Ring of Winter into the forge: the ring was undone, the whole layer blew up, and everyone died but Bagzy, who got away with Old Snarl's help. Level 18.",
+    "v": "seen"
+   },
+   {
+    "code": "S2E29",
+    "title": "Welcome to Calimshan!",
+    "text": "Bagzy came to Calimshan to look for a way to bring the others back.",
+    "v": "seen"
+   },
+   {
+    "code": "S2E30",
+    "title": "The Anvil",
+    "text": "The djinn they needed was in the Eye of the Anvil, the hottest part of the Calim Desert.",
+    "v": "seen"
+   },
+   {
+    "code": "S2E31",
+    "title": "The Crash",
+    "text": "Pope's airship ran into a flock of flying sand whales and crashed on the Anvil. An Explorer's Guild expedition nearby helped to repair it, and they went searching by low light.",
+    "v": "seen"
+   },
+   {
+    "code": "S2E32",
+    "title": "The Raid",
+    "text": "They raided the hideout of the Hashashin. Kevrac Shardbearer. Level 19.",
+    "v": "seen"
+   },
+   {
+    "code": "S2E33",
+    "title": "Carrier Suicide",
+    "text": "They came face to face with Vecna herself. Karma used the Red Sending Stone, and the fleet saved them before she returned. While the Squad stood before the military court of Halruaa for it, Bagzy took the astrolabe back to Old Snarl.",
+    "v": "seen"
+   },
+   {
+    "code": "S2E34",
+    "title": "The Resurrection",
+    "text": "The wish of the djinn in the astrolabe brought the others back to life. Level 20.",
+    "v": "seen"
+   },
+   {
+    "code": "S2E35",
+    "title": "Battle at Triboar Field",
+    "text": "No recap in the notebook.",
+    "v": "seen"
+   },
+   {
+    "code": "S2E36",
+    "title": "Vecna the Ascended",
+    "text": "No recap in the notebook.",
+    "v": "seen",
+    "date": "2020-04-17"
    }
   ]
  },
@@ -745,6 +813,11 @@ WORLD.add({
      "bag-of-water",
      "ally",
      "One of their supporting characters"
+    ],
+    [
+     "zlato",
+     "enemy",
+     "Defeated in his forge (S2E28)"
     ]
    ]
   },
@@ -776,6 +849,11 @@ WORLD.add({
     },
     {
      "t": "Saw the Raven Queen in Evernight and learned she would soon choose a champion (S1E28).",
+     "v": "seen",
+     "c": "toa"
+    },
+    {
+     "t": "Forced the fight with Brimskarda when the others wanted to retreat, and was the only one to get out of the forge alive (S2E28). He went to Calimshan for the astrolabe, and its wish brought the others back (S2E29-34).",
      "v": "seen",
      "c": "toa"
     }
@@ -945,6 +1023,21 @@ WORLD.add({
      "trickster-gods",
      "odd",
      "He took in Shagambi's Kamadan (S1E37)"
+    ],
+    [
+     "old-snarl",
+     "ally",
+     "Helped him escape (S2E28), and got the astrolabe from him (S2E33)"
+    ],
+    [
+     "squad",
+     "ally",
+     "Searched Calimshan with him to bring his friends back (S2E29-33)"
+    ],
+    [
+     "astrolabe",
+     "",
+     "He found it, to bring the others back"
     ]
    ],
    "notes": [
@@ -1001,6 +1094,11 @@ WORLD.add({
     },
     {
      "t": "After the campaign she became one of the Seven Immortal Sisters of Mystra, who mend the Weave.",
+     "v": "seen",
+     "c": "toa"
+    },
+    {
+     "t": "Died in the forge with the others, and was brought back by Bagzy's wish (S2E28, S2E34).",
      "v": "seen",
      "c": "toa"
     }
@@ -1100,6 +1198,11 @@ WORLD.add({
      "tunnel-bob",
      "",
      "They talked while she and Xhorace hid in the tunnels (S2E08)"
+    ],
+    [
+     "brimskarda",
+     "enemy",
+     "Threatened to kill her while the others lay smouldering (S2E28)"
     ]
    ],
    "notes": [
@@ -1281,6 +1384,11 @@ WORLD.add({
     },
     {
      "t": "After Season 2 she gave her life to kill Vecna. She struck the final blow with the Sword of Kas, and Vecna was destroyed for good, or so they think.",
+     "v": "seen",
+     "c": "toa"
+    },
+    {
+     "t": "Died in the forge with the others, and was brought back by Bagzy's wish (S2E28, S2E34).",
      "v": "seen",
      "c": "toa"
     }
@@ -1841,6 +1949,11 @@ WORLD.add({
      "t": "The Fey fox's plot needs a vessel for a new prophet, and it could be Xandala (S2E16).",
      "v": "seen",
      "c": "toa"
+    },
+    {
+     "t": "Died in Duke Zlato's forge. The fight was lost, so she threw the Ring of Winter into it and blew up the whole layer (S2E28). The wish brought her back (S2E34).",
+     "v": "seen",
+     "c": "toa"
     }
    ],
    "links": [
@@ -1872,7 +1985,7 @@ WORLD.add({
     [
      "ring-of-winter",
      "odd",
-     "She believes she is meant to bear it after her father (S1E20)"
+     "She believed she was meant to bear it after her father (S1E20), and destroyed it in the fire giants' forge (S2E28)"
     ],
     [
      "merrick",
@@ -2639,6 +2752,11 @@ WORLD.add({
      "t": "Artus Cimber's ring. Scholars say it could freeze the world thrice over; its power caused the sphere of winter in the jungle (S1E07, S1E21).",
      "v": "seen",
      "c": "toa"
+    },
+    {
+     "t": "Destroyed: Xandala threw it into Duke Zlato's forge, and the blast took the whole layer (S2E28).",
+     "v": "seen",
+     "c": "toa"
     }
    ],
    "links": [
@@ -2650,7 +2768,7 @@ WORLD.add({
     [
      "xandala",
      "odd",
-     "She believes she is meant to bear it after her father (S1E20)"
+     "She believed she was meant to bear it after her father (S1E20), and destroyed it in the fire giants' forge (S2E28)"
     ],
     [
      "drufi",
@@ -3249,6 +3367,11 @@ WORLD.add({
      "t": "The last fight was on one of the Chultan islands: the party led her there, away from the Port. She called meteors down from the sky and rained terror on them (the DM, 28.12.2026).",
      "v": "seen",
      "c": "toa"
+    },
+    {
+     "t": "She had a flying city: a Netherese enclave raised from the Shadowfell. Before the last fight on the island, the Squad's airship carried Oppen and Heimmer's Weavebomb into it (the DM, 28.12.2026).",
+     "v": "seen",
+     "c": "toa"
     }
    ],
    "links": [
@@ -3281,6 +3404,16 @@ WORLD.add({
      "gith",
      "ally",
      "Ash read it in her thoughts (S2E04)"
+    ],
+    [
+     "zlato",
+     "ally",
+     "Armed her for the war (S2E28)"
+    ],
+    [
+     "squad",
+     "enemy",
+     "Flew the Weavebomb into her city"
     ]
    ]
   },
@@ -4536,6 +4669,11 @@ WORLD.add({
      "maple-tea",
      "ally",
      "Recruited by Maple-Tea (S1E23); build his fire bombs (S1E26)"
+    ],
+    [
+     "weavebomb",
+     "",
+     "They built it"
     ]
    ]
   },
@@ -4677,6 +4815,11 @@ WORLD.add({
    "facts": [
     {
      "t": "His cat familiar is the key to the Archivist. As the party stole it he used Wish on Xhorace, casting him across the planes into Pandemonium to suffer for the theft (S2E10).",
+     "v": "seen",
+     "c": "toa"
+    },
+    {
+     "t": "A vampire, and his cat carried a universe (the players, 28.12.2026).",
      "v": "seen",
      "c": "toa"
     }
@@ -4883,8 +5026,13 @@ WORLD.add({
    "id": "mortem",
    "name": "Mortem",
    "kind": "person",
-   "role": "Adviser to the King of Neverwinter",
+   "role": "Overwizard of Neverwinter, adviser to its king",
    "facts": [
+    {
+     "t": "His amulet stopped every ranged attack, so they took arrows of slaying from a lost Netherese ship to kill him (the players, 28.12.2026).",
+     "v": "seen",
+     "c": "toa"
+    },
     {
      "t": "Held the key to the Tomb of Forbiddance. The party killed the adviser with a red Nether arrow and hid the body in a barrel on a Halruaan flying ship (S2E19). Later it disappeared (S2E22).",
      "v": "seen",
@@ -5836,6 +5984,196 @@ WORLD.add({
      "memento-mori",
      "ally",
      "One of their supporting characters"
+    ]
+   ]
+  },
+  {
+   "id": "zlato",
+   "name": "Duke Zlato",
+   "kind": "person",
+   "role": "Fire giant duke of Ironslag",
+   "facts": [
+    {
+     "t": "Made weapons for Vecna in his Adamantine Forge, in great numbers. He drank in Maegera the Dawn Titan, and the party defeated him (S2E28).",
+     "v": "seen",
+     "c": "toa"
+    }
+   ],
+   "links": [
+    [
+     "vecna",
+     "ally",
+     "Armed her for the war (S2E28)"
+    ],
+    [
+     "memento-mori",
+     "enemy",
+     "Defeated in his forge (S2E28)"
+    ],
+    [
+     "brimskarda",
+     "family",
+     "His wife"
+    ]
+   ]
+  },
+  {
+   "id": "brimskarda",
+   "name": "Duchess Brimskarda",
+   "kind": "person",
+   "role": "Fire giant, Duke Zlato's wife",
+   "facts": [
+    {
+     "t": "Came out when her husband fell. The party lost to her, and she threatened to kill Nympa (S2E28).",
+     "v": "seen",
+     "c": "toa"
+    }
+   ],
+   "links": [
+    [
+     "zlato",
+     "family",
+     "His wife"
+    ],
+    [
+     "nympa",
+     "enemy",
+     "Threatened to kill her while the others lay smouldering (S2E28)"
+    ]
+   ]
+  },
+  {
+   "id": "old-snarl",
+   "name": "Old Snarl",
+   "kind": "person",
+   "role": "Helped Bagzy out of the forge",
+   "facts": [
+    {
+     "t": "Helped Bagzy to escape from the forge (S2E28). Bagzy brought him the astrolabe (S2E33).",
+     "v": "seen",
+     "c": "toa"
+    }
+   ],
+   "links": [
+    [
+     "bagzy",
+     "ally",
+     "Helped him escape (S2E28), and got the astrolabe from him (S2E33)"
+    ]
+   ]
+  },
+  {
+   "id": "squad",
+   "name": "The Squad",
+   "kind": "faction",
+   "role": "Halruaan special forces",
+   "facts": [
+    {
+     "t": "Captain Karma, Mr. M and Pope, whose airship they flew. Their search in Calimshan was a spin-off, played until the main party was brought back (S2E29-34).",
+     "v": "seen",
+     "c": "toa"
+    },
+    {
+     "t": "Before the last fight against Vecna they flew the Weavebomb into her city, meaning to crash the airship with it. At the last moment Mr. M, a cleric, cast Word of Recall and saved them (the DM, 28.12.2026).",
+     "v": "seen",
+     "c": "toa"
+    },
+    {
+     "t": "The run was played to the music of Black Hawk Down, the scene where the Humvees drive through the city and lose people one by one.",
+     "v": "seen",
+     "c": "toa"
+    }
+   ],
+   "links": [
+    [
+     "bagzy",
+     "ally",
+     "Searched Calimshan with him to bring his friends back (S2E29-33)"
+    ],
+    [
+     "vecna",
+     "enemy",
+     "Flew the Weavebomb into her city"
+    ],
+    [
+     "weavebomb",
+     "",
+     "Delivered it by airship"
+    ],
+    [
+     "karma",
+     "member",
+     "Its captain"
+    ]
+   ]
+  },
+  {
+   "id": "weavebomb",
+   "name": "The Weavebomb",
+   "kind": "item",
+   "role": "Oppen and Heimmer's bomb",
+   "facts": [
+    {
+     "t": "Built by Oppen and Heimmer, and flown into Vecna's city on the Squad's airship before the last fight on the island (the DM, 28.12.2026).",
+     "v": "seen",
+     "c": "toa"
+    }
+   ],
+   "links": [
+    [
+     "oppen",
+     "",
+     "They built it"
+    ],
+    [
+     "squad",
+     "",
+     "Delivered it by airship"
+    ]
+   ]
+  },
+  {
+   "id": "karma",
+   "name": "Captain Karma",
+   "kind": "person",
+   "role": "Captain of the Squad",
+   "facts": [
+    {
+     "t": "Called in the fleet with the Red Sending Stone when they faced Vecna, and was tried for it by the military court of Halruaa (S2E33).",
+     "v": "seen",
+     "c": "toa"
+    },
+    {
+     "t": "To atone for that career suicide, he meant to die crashing the airship and its bomb into Vecna's city. Mr. M's Word of Recall saved him (the DM, 28.12.2026).",
+     "v": "seen",
+     "c": "toa"
+    }
+   ],
+   "links": [
+    [
+     "squad",
+     "member",
+     "Its captain"
+    ]
+   ]
+  },
+  {
+   "id": "astrolabe",
+   "name": "The astrolabe of Calimshan",
+   "kind": "item",
+   "role": "Holds a djinn who grants a wish",
+   "facts": [
+    {
+     "t": "Bagzy sought it in the Calim Desert (S2E29-33), and the wish brought his friends back to life (S2E34).",
+     "v": "seen",
+     "c": "toa"
+    }
+   ],
+   "links": [
+    [
+     "bagzy",
+     "",
+     "He found it, to bring the others back"
     ]
    ]
   }

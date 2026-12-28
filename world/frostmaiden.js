@@ -196,20 +196,23 @@ WORLD.add({
    {
     "code": "E22",
     "title": "Revel's End",
-    "text": "",
-    "v": "seen"
+    "text": "At Revel's End they questioned prisoner 256, Vaelish Gant, once of the Arcane Brotherhood. Its wizards are racing for the lost Netherese city, and the winner becomes Archmage of Luskan. Then they sailed south with Wirra.",
+    "v": "seen",
+    "more": "We arrived at Revel's End. It is said that its better to face \"Rope's End, before Revel's End\". Our carriage landed outside the walls of the this foreboding complex. Wails of those imprison could be heard. Greeting us was a mustached Lord Commander Swirly who escorted us inside. Our meeting with the Prisoner was to begin soon. We let the kids, Luekin and Kannuki go to Wirra's ship as this didn't seem like the right place for them.\n\nPrisoner 256 turned out to be Vaelish Ghant, a previous member of the Arcane Brotherhood, who was involved in trying to usurp the Speakers of Ten-Towns and gain control of Icewind Dale in the days before. We interrogated him for the involvement of the Arcane Brotherhood in this current plot, because the Speakers feared another ploy by the Brotherhood.\n\nNemo used his knowledge of thieves chant and thayan code to convince him to speak more freely. Because of this we discovered there are other members of the Host Tower of the Arcane here, and that they are attempting to find the lost Netherese City which allegedly crashed somewhere here in the North. Meanwhile, these members of the Arcane Brotherhood (Adraith, Dzaan, Dannika, Harpell, Nass Lantomer) are all competing to become the new Archmage of Luskan and finally gain control of the North and its secrets. Valindra Cimber Shadowmantle is seeking to extent Neverwinter's influence and undermine the Arcane Brotherhood, perhaps even recruit more members to her own guild. They will soon be at odds, its just a matter of time.\n\nAfter learning this, we continued south, following the coast with Wirra, in order to help her and Kronnar find the Dark Duchess, hoping we could find something for us as well - we would need all the help we could get.\n\nTaken from the Ibrin Lodge Archives"
    },
    {
     "code": "E23",
     "title": "Syren's Song",
-    "text": "",
-    "v": "seen"
+    "text": "Sirens with half-frozen faces sang half the party under on the Sea of Moving Ice. Forten sank in his armour, and a sperm whale that answers to bells brought him back, ridden by Jendren Uruth, whose people once cared for Nemo.",
+    "v": "seen",
+    "more": "After a night of revelry with Wirra's crew, playing the \"Amnian Maiden\" and other drinking games we were finally away, sailing down the Sea of Moving Ice. Wirra had retrofitted Astron's Price with a magical hull which could ice break and heat the ice in front of it to ease her travel in these conditions. Watching out for water sprays freezing on the ship we made our way.\n\nOne of the toughest fights we had were against the Sirens of the Sea of Moving Ice. They attacked us out of nowhere and had faces half frozen in ice. Their song almost drowned half of our party. They also fought alongside some Merfolk.\n\nWe thought Forten would be lost when he fell into the Sea, and we lost sight of him - his armor carrying him to the depths. However, his weapon The Mort Flail, attracted a sperm whale which had obviously been trained to respond to bell sounds. He was carried back on its back to the surface with some other strange folk (Merfolk, an old man from Oyaviggaton, and an owl).\n\nJendren Uruth (the man atop the whale) recognized Nemo from back when his tribe used to take care of him on Oyaviggaton. Oyamirnatok took him there after he was saved from freezing in the Sea. However, they couldn't communicate effectively so their meeting had to be cut short.\n\nNext stop, Koto village."
    },
    {
     "code": "E24",
     "title": "The Sky Pillars of Helbindi",
-    "text": "Level 9.",
-    "v": "seen"
+    "text": "In Koto, Helvund the Elder told Kannuki to live his own Saga. Kannuki climbed the tallest pillar to the gate of Truth and won Annam's blessing; Khelemdir chose the gate of War and saw the commander he hunts. Luekin banished Dagr Bloodmane, the beast below. Level 9.",
+    "v": "seen",
+    "more": "The Village of Koto has a great stone watchtower atop which a giant keeps guard and watches over the approaching roads. He could clearly summon lightning. We learning his name: Starkad the Mauler. After proving our good natured visit we we taken to meet the Elders in the Hall of Gealdyr, where a giant eight-legged goat sat hear the village Elder as its protector and advisor; the legend said it carried the giant stone pillars to the place where they now stand, which we would discover later. Helvund the Elder spoke to Kannuki and explained that he must find and live his Saga - a great story which would go on to become myth. In finding his Wyrd, or Fate, we could try and gain revelation by climbing the Sky Pillars of Helbindi.\n\nWe investigated other fantastic locations near the village of Koto: The Fallen Ostorian Construct, the Mead Hall, Ordning Proving Grounds and the Sky Pillars of Helbindi.\n\nThrough great effort Kannuki and Kheledrim climbed the tallest pillar trying to reach revelation. Kheledrim cheated by using help from tools, pythons and rope, desecrating the rune upon the pillar in the process. Before the climb we discovered that there was a saga written upon the pillars in the ancient Ostorian Giant tongue, it talked about a three-headed demon clawing its way to the surface attempting to escape its chains. Everyone who fell from the pillar would be swallowed up by a hidden chamber below the snow and supposedly fed to the beast.\n\nNemo concluded that this three-headed creature was a metaphor for Bhaal, Myrkul and Bane. He went down willingly and found what he was seeking. His gift.\n\nKannuki and Khelderim climbed the pillar and passed its multiple sections:\n\nRegular Climb\nInverted Rim\nAlcoves which test your resolve to continue\nLayer beyond the clouds where the Wyrm coils around the pillar\nThe One-Hundred Armed Giant who carries lanterns which when lit make it easier to climb\n\nKheledrim climbed after Kannuki to help him move on from the Alcoves of Fainting Resolve. After navigating around the Hundred-Armed Giant and the Wyrm they were faced with multiple gates of destiny:\n\nDod (Death)\nFjell (Mountain)\nVind (Wind)\nWyrm\nKrig (War)\nLiv (Life)\nStyrkur (Strength)\n\nKheledrim chose War and lit the flint floor on fire with his arrow, then passed through the gate. He was rewarded with a Boon and vision his quarry [the commander]. Kannuki chose to reach the top, even though he was tempted by the last gate and the Fire Giant inside to take the legendary belt of Storm Giants Strength. Kanukki rose to the top, resisting the call of Styrkur and discovered the gate of Truth. The Wyrm explained it let him pass because Auril threatens the Dragon dominion of the skies in the North. Kannuki also understood that it not truly clear to them why Auril does what she does and that he must understand more before declaring to destroy Auril herself. For his perseverance he was rewarded with the Blessing of Annam the Fallfather.\n\nMeanwhile Luekin recovered all his lost undead minions and managed to Banish Dagr Bloodmane (the cursed beast below the pillars) back from whence he came.\n\nThe Saga Upon the Pillar\n\nI mark him in this great song, you know him.\nHe tasked me with composing a Saga.\nHe knew this would become a song.\nHe knew you would be here - those questions in those Eyes.\nHe knew the song would be ending here.\nI do know the beginning though, so I will do it justice.\nAttend me then brothers.\nWe stand in a place, ruined twice over, desecrated by our foe.\nSmashed in Rubble by the Duel of Fates.\nA sea of blood takes its source here.\nFilthy blood of the Enemy mixes with the heroism of our brothers.\nAnd there, oh there, at the bottom of that great pillar, at the wreckage, the dark gleam at the edge of the abyss that lies on the other side.\nCan you see it?\nThere lies the foulest of Blood alongside the Greatest.\nI saw both spilled.\nIt was the will of our Jarl that I witnessed, and that I bear witness.\nI have done the first, now I shall do the second.\nTake heed brothers, listen to my words; not for the sake of my poor skills but for\nthe will of our Jarl Helbindi."
    },
    {
     "code": "E25",
@@ -226,14 +229,16 @@ WORLD.add({
    {
     "code": "E27",
     "title": "Death on Dark Wings",
-    "text": "Xhorace's Chardalyn dragon flew on Ten-Towns.",
-    "v": "seen"
+    "text": "Xhorace's Chardalyn dragon flew on Ten-Towns and levelled village after village, and Forten fought its heart from inside. Luekin, with Colin, bound the archomental Yan-C-Bin at Dougan's Hole; Kannuki toppled a standing stone to free him, and he destroyed the dragon. Valindra shut the weakened Yan-C-Bin in a small lockbox.",
+    "v": "seen",
+    "more": "Doom of the North\n\nFrom the nearby village of Koto, we saw the twirling clouds above. Something enormous has risen above the horizon - and we felt the winds strengthen. A great Doom approaches the North.\n\nLuekin used a teleportation spell Valindra gave him to try and reach the Dwraven Stronghold of Bastion, following the pillars hear the spine of the world. Forten rushed with Luekin to protect the people of Dougan's Hole. The rest of us, Ibrin Hunters went to man the Great Ostorian Ballista to try and land the Black Ice Dragon.\n\nLuekin reached Bastion and meet the dwarves there, because he had helped them before, and held the tablet of Dwarf-Friend aloft, they allowed him entrance and gave him what he was seeking: a ruby worth 1.000 gold pieces.\n\nForten and Speaker Edgra Durmoot managed to evacuate most of Dougan's Hole before the Winged Menace managed to level it to the ground. Luekin would later return to the ruins of the town in order to call forth a powerful Archomental named Yan-C-Bin - The Prince of Elemental Air. Working together, Wizard and Sorcerer Apprentice Colin, they managed to Planar Bind the Howling Hatred, Price and Shadow of the Four Winds and command him to help us destroy the Black Ice Dragon. After three hours of casting he finally succumbed and agreed to help, but he had to be released from his bindings here, between the Twenty Stones of Thruun.\n\nMeanwhile, after the dragon had leveled Good Mead and Easthaven it turned to destroy the Ostorian Ballista. Fortan had brought the ritual pillars of Auril from Bryn Shander in order to use them as makeshift bolts. It had almost worked, pieces of the dragon were falling from the sky. The Dragon then attacked the Ballista and destroyed it, Forten managed to launch himself at the dragon in order to try and buy us some time by blinding it. He li up the sky and blinded the dragon by summoning daylight from his hands. However, none of us understood yet, how grave of a mistake this was. For we didn't remember that Black Ice fed on sunlight. The Dragon flew towards Caer-Dineval and Forten managed to enter its stomach, squeezing between the kinked Black Ice scales; from within he finally realized he had awoken the accursed Ice.\n\nTaken from the Ibrin Archives\n\nPermanent Bindings\n\nAfter the facing the might of the winged beast, we needed a breather and a moment to lick our wounds. Forten was trapped inside the belly of the flying beast, and he battled the very essence of the Black Ice Crystal - it tried possessing him, sending its hordes at him, even offered him power and riches, but he resisted and struck blow after blow to the crystalized heart of the Dragon wounding it immensely. After Vayline Harpell and Xandala chained dimension doors to save Forten from his almost certain demise (Xandala even assisting with more of her spells while Forten attack the corruption within) we regrouped at the Ostorian Ballista and spent the night there. The Dragon wrought havoc upon Caer-Dineval during the night. With first light, using multiple teleportation spells we travelled to Luekin to help him release Yan-C-Bin, the Shadow of the Four Winds, as he had him under control and under orders to destroy the Winged Black Ice Dragon.\n\nKannuki toppled one of the Twenty Stones of Thruun and released the menace upon Ten-Towns. Vayline Harpell revealed that One of the Immortal Nine Sisters of Selûne were here to strengthen the bindings and wards on the creature, and not so long ago, but he had no other choice.\n\nWe teleported (some teleportation's were mistakes, and it sprouted into an argument between Vayline and Luekin) into Caer-Konig to witness the devastation, and walked out to meet the carnage left by the two titans. Yan-C-Bin decimated the Dragon with ease it seemed to us, and if he was weakened he did not show it. However, he must have been weakened, as Valindra showed up soon enough after to imprison him inside a small lockbox which she stores away inside her robes. She confronted Luekin with questions of his loyalty (\"Correct me if I'm wrong, did you just send this Archomental to attack me?\") but their conversation just cemented their relationship. She gave Luekin 500 gp for his efforts and promised more if he could extract information about the Netherese city from other Arcane Brotherhood members. Valindra also pointed out where she thought the Burrows were, somewhere along the Glacier edge, far into the lost North.\n\nThen, Xhorace the Mad King, began opening up the sky so that Sunlight could hit the Black Ice Crystal. Dannika cast darkness to hide the Ice from the light as other shoveled and hid its surface with great effort. Kheledrim, Kannuki and Xandala then used her last teleportation spell to hide the Black Ice within the Lost Netherese Tower. As others helped the folk in Caer-Dineval dig themselves out of the Castle's walls. Forten summoned a St. Bernard Dog to help them sniff out all of the people there. They provided them with healing potions, food and more gear for their journey to Bryn Shander.\n\nFinally, everyone met up in Bryn Shander, where there was war-talk, resentment, and loud declarations of revenge.\n\nIt was time to strike against the hidden enemy of Icewind Dale.\n\nTaken From the Ibrin Lodge Archives"
    },
    {
     "code": "E28",
     "title": "War for Icewind Dale",
     "text": "Ten-Towns fought Xhorace's duergar army in a mass battle; only the mind masters went home. The party turned the weather, and Auril will seek revenge. Valindra was searching for something and gave them a Neverwinter pin; Vaylin Harpell, at dinner with Luekin, knew of the Codicil of White.",
-    "v": "seen"
+    "v": "seen",
+    "more": "We attended an impromptu war council in Bryn Shander. Our long term efforts in Ten-Towns meant the people were ready for the inevitable attack by Xhorace the Mad King of the Duergar. Everyone who could showed up with their residents and veteran soldiers. Edgra Doormoot went out of her way to find Gargarai the Mammoth, he had reformed his ways and so offered help. We helped arrange troops, the anxiety was palpable. Dannika, Xandala, Vayline Harpell and Luekin worked on casting battle magic across the fight. Before the eventual engagement, Luekin contacted the ship Id Ascendant by talking to the Navigator and asking for help. The Id Ascendant provided us with a fighting chance against the Royal Wyvern Riders, because we didn't have enough trained archers.\n\nThe Black Ice Dragon has softened up Good Mead, Dougan's Hole, Easthaven and Caer-Dineval; but we had defeated it. Soon, we were strategizing and navigating around the battlefield managing our forces against a vastly stronger foe. Nimsy Huddle's levees proved very valuable by holding the frozen lake crossing. Waylan and Nimsy were the only two armies which routed, but their leaders survived. Kannuki engaged Durth Sunblight in one-on-one combat (with the help of Nemo). Durth had been defeated, and upon his death exclaimed \"Father, at least I took down the Barbarian.\"\n\nValindra was seen at the battlefield in the aftermath of the conflict, she was looking for something but we couldn't figure out what. She gave Nemo a small pin with the sending spell, if they could find Adraith for her, as she has been avoiding her, she would help them find Xhorace's stronghold. Luekin and Vayline Harpell went out to have dinner and discuss where the Codicil of White might be.\n\nTaken from the Ibrin Archives"
    },
    {
     "code": "E29",
@@ -245,43 +250,50 @@ WORLD.add({
     "code": "E30",
     "title": "The Firehold of Khuldrum",
     "text": "In the Firehold they fought the drow of House Luzzan and Circatrix the Flamebeast; the Rune tamed the beast and the drow escaped. Nemo let Grimnir help him, and Forten asked Ilmater what to do as several gods vied for his fate.",
-    "v": "seen"
+    "v": "seen",
+    "more": "The Hidden Realm of Fire\n\nThe weather was getting worse when we started packing our things for the journey. Xhorace's Fortress was somewhere in the Spine of the World and we had to find it before it was too late. His left us with a promise he would return, or so we thought. Luekin returned to us after talking with Vayline Harpell, he seemed rather satisfied with himself. Kannuki and Kheledrim packed our things and made sure everything was where it was supposed to. Forten brought his St. Barnard dog with us, he would track and make sure we didn't overlook any paths.\n\nAs we entered the mountainous regions we realized what a trek this was going to be. Soon we were facing the bitter cold, restress warrior spirits which roamed the the peaks at night, and difficult terrain. Tuurn the Younger, a goliath in search of a Elder Tree Flower, and his companions helped us navigate the lower altitudes (they recognized Nemo as the \"Skybearer\") before we split in a hurry as Luekin had disturbed one of the burial mounds and caused the spirits to rise before twilight.\n\nForten noticed a hidden Dwarf-Path, guarded by a door which opens with a golden tablet given to Luekin by the Bastion dwarves - a single ruby powering its mechanisms (taken by Nemo without any trouble). But inside... a hidden truth. Strange red haired, half naked dwarves with golden runes casted into their skin. A strange magma-beast which harvests rock in the name of a dwarven firehold. Great weapons of fire which can only be wielded by those who cast precious metal runes of an elemental fire god-beast into themselves.\n\nWe descended down beneath, deep into the mountain, straying from the safety of the Dwarf-Path. Greeting us was a sight beyond the wildest tales, a Firehold. Fortress of the Fire-Dwarves, and sights of a great battle which had taken place between them and the Drow. We were not alone...\n\nTaken from the Archives of the Ibrin Lodge\n\nThe Master Rune\n\nInside the Khuzdrum Firehold there were Drow Assassin's of Luzzan and their Matriarch. Finishing the job which they started. Quickly thinking things through, we planned our approach and setup an ambush. Kannuki, caught of guard, \"forced\" Luekin's hand into attempting to seduce and verbally disarm the Drow Matriarch as she was much more powerful then us. Luekin and Forten working together managed to trick her into approaching the Fire Palace with a Bastion Dwarf-Friend-Key, but that was just what Snorri Ostensson was waiting for. He unleashed a stream of Lava or \"Earth-blood\" onto the unsuspecting Drow, which managed to disappear teleporting away disfigured and in horrible shape.\n\nHer house captain, assassins, pet beastie and the thousands of spiderlings attacked us and we barely managed to survive. We had help from Snorri (apart from his incessant shouting and rambling) and the magma-beast Nemo saved before all this happened.\n\nAfter the battle was over, we persuaded Snorri we were here to help and that Grimnir himself had sent us to him. He opened the gates threatening to wait us the end of the world inside the hold, for he cold not risk this Master Rune falling into the wrong hands. The Master Rune could bend the will of the Circatrix Firebeast, Avatar of Grimnir and with its power one could alter the flow of Lava within the mountain and who knows what else.\n\nThe Firedwarves had been secretly rearranging stones and building a labyrinthine complex of tunnels beneath Xhorace's fortress, in case they were ever at war. The Firedwarves did not trust the Duergar, Xhorace's \"Rat-men\" and their Black Ice wielding kin - it was anathema.\n\nFirst things first. Forten might attempt to wield the power of the Master Rune, and I'm not sure what is going to happen.\n\nTaken from the Ibrin Lodge Archives"
    },
    {
     "code": "E31",
     "title": "Flamebast Circatrix and the Master Rune",
     "text": "Shar was purged from the Silver Tower. Luekin and the Master Rune destroyed House Luzzan, and the Firehold fell. Snorri Ostenssen, the last fire dwarf, followed Forten, believing him Grimnir himself.",
-    "v": "seen"
+    "v": "seen",
+    "more": "The day was ending with a true Dwarven feast, the last of its kind, for the Firehold is no more. Snorri Ostenssen was the last of his kind of Dwarf - a true fire warrior. We talked about the future, for Snorri was concerned with what would happen to the Master Rune. We convinced him that he should let us try and have the rune be embedded inside Forten, his magical armor could withstand it (or so we believed). Snorri agreed saying that if the rune doesn't kill him, at least then it would be out of reach of worse hands.\n\nKannuki took to firing up the forges, believing himself a master craftsmen of giantkind. Nemo and Snorri took turns rhythmically softening up the breastplate of Forten's armor, crafting a place for the master rune. Kheledrim carefully watched the metal change shape, his job was to warn others when the process was to endanger Forten. Luekin took the Codex Duarigni, a book of Forge-secrets and read the magic runes within, awakening the rune. Forten had the hardest job, to endure. While the process was taking place, utter creative chaos broke loose, Luekin split his brain into a separate arcane awareness which could leave his body and use the Codex's magic to find the Drow Matron who had escaped him. Seeing through all the flames in Toril his mind traveled into the Underdark manifesting in the fireplace of the Luzzan Household. It was there he attempted to scare the recovering Matron into not pursuing her, which ultimately failed, and led to him resorting to more drastic measures. Kannuki fired up the forges too much, making everything harder, this led to Forten's armor cracking and everyone's interest getting the better of them as they wanted to see what was trapped within. As the Master Rune settled, it started unleashing Grimnir's power which needed to be channeled elsewhere it they were all to survive, Luekin sensed this danger, and allowed the Codex Duarigni to transfer the Fire of Grimnir to the Matron's Chamber in Menzoberranzan, the Drow Capital - utterly vaporizing her and saving his friends. Forten's mind fell into a hallucination where he saw vision of multiple deities, Ilmater, Shar and Grimnir fighting over his fate. He ultimately decided to let the fire of Grimnir burn Shar's shadow away. Coming to his senses, Forten sat up, the rune smoldering in the middle of his chest - he was alive.\n\nSnorri seeing the rune shine in a mortal being convinced himself that Forten must be an Avatar of Grimnir for he was no Dwarf and could not bear the flames of the Chaos Beast otherwise. He had been considering going down with the Firehold in glorious Doom, but this changed things. Nemo and Forten had invested time to persuade the brooding Dwarf to consider taking revenge for his fallen kin. Snorri Ostenssen rejoiced at this new purpose.\n\nThe Circatrix Flamebeast was appeased with the mellow words of Nemo and Forten who convinced it that Xhorace was responsible for the fate of the Firehold. The beast, in its anger, flooded the tunnels beneath Xhorace's Stronghold allowing the group to reach the Mad King unimpeded.\n\nThere in the middle of the Mad King's throne room, stood statues of Black Ice depicting scenes from his broken mind. Xhorace had thought them all figments of his imagination, thoughts he usually payed no heed, at some moment he may have realized Luekin was real but the situation was deescalated quickly and he returned to rambling, thinking himself alone. Xhorace had been in a difficult position, he had promised to unite the Dwarves and create a new kingdom for them. In addition, he missed his adventuring days and tried to reach out to his friends. Valindra seems to be responsible for his friends not responding, the endless winter rhyme of Auril had prevented him to do anything else... his plan was to take over Ten-Town and then go after Auril herself, but it all came undone when the Ibrin Lodge Intervened.\n\nTaken From the Ibrin Lodge Archives"
    },
    {
     "code": "E32",
     "title": "The Many Voices of the Mad King",
     "text": "They fought Xhorace the Mad King: sorcerer, gladiator and fighter in one.",
-    "v": "seen"
+    "v": "seen",
+    "more": "The defeat of Xhorace the Mad King led to a sudden decrease in the Dwarven Black Ice followers. With a period of relative peace ensuing after the banishment of the cursed axe, we finally took a breather and managed to look to ourselves for a time...\n\nTaken from the Ibrin Archives"
    },
    {
     "code": "E33",
     "title": "The First Clue",
-    "text": "Forten's temple, Kannuki's Saga and the goliaths, Nemo's travels, Khelemdir's path to atonement. Valindra eliminated her rival Dannika.",
-    "v": "seen"
+    "text": "Months of peace: the Master Rune thawed Paavu, and Lavender was sworn in as a Ranger of Ten-Towns. Forten's temple, Kannuki's Saga and the goliaths, Nemo's travels, Khelemdir's path to atonement. Valindra eliminated her rival Dannika.",
+    "v": "seen",
+    "more": "'Twas a slow time. The snows threatened to worsen, everyone was gathering as much timber as they could, some towns prepared their sacrifices to the Frostmaiden and eventual hardships that awaited us. Strangely enough, the weather did not harden as much as we thought, or maybe the timbers seemed to glow brighter and burn hotter - strange though it might have been, we were all glad to have more time.\n\nThe Lodge seemed empty. Forten was busy cleaning up the mess Xhorace had caused with his black ice and so was spending his time in Lonelywood. My brother, Colin, had finished his dream of visiting all of the Ten-Towns with Nemo. Just upon his return, which seemed to pass so quickly, he had promised to go with Luekin and study the art of magic. Kannuki seemed happy, using the Master Rune Forten managed to thaw Paavu the Twice-Orphaned from her icy prison. It was fun for a while, but then they had to leave to. Kannuki said something about pursuing his 'Saga' somewhere in the mountains. Kheledrim was the only one around the lodge, at least while he struggled to regain his memories. I could sometimes hear him arguing with himself. Sometimes, I thought there was someone else at the lodge, but usually it just turned out it was Finwyn, our beloved cat knocking over something or nestling closer to the fire. Strange though...\n\nWatching my custodians, I've learned a lot. Finally, during the second month after Xhorace's defeat I swore my oaths to the Speakers and was made a full fledged Ranger of Ten-Towns. Somebody had to take care of the Lodge, right?\n\nTaken from the Ibrin Lodge Archives, Year and a Half into the Rhyme"
    },
    {
     "code": "E34",
     "title": "The Next Step & The Buried City",
-    "text": "They read of the dragon wars in a library in Calimshan, and talked Valindra into turning back.",
-    "v": "seen"
+    "text": "They read of the dragon wars in a library in Calimshan. A whale carried them to Grimskalle, Auril's island, where they seized the Codicil of White from her sanctum and fled. Valindra followed them to Luekin's tower, and they talked Valindra into turning back.",
+    "v": "seen",
+    "more": "Close Encounters of The Valindra Kind\n\nDue to Kheledrim's accidental discovery of the Whale-Bell we were provided with a means of finding Grimskalle - the fabled island of the Frostmaiden. We were pursuing the Codicil of While, thinking it would hold the answers to ending the Rhyme and saving the North from its cold oblivion. We were not alone, Miraj (revealed to be Admiral Wirra) was looking to get her hands on the Codicil thinking it would help her reach Evermeet. Valindra, as we understood wanted to find this book of power for her own reasons. It was a race against time.\n\nNearly drowning on the Whale-ride we managed to reach the island, getting warned by the Meerfolk of the Norhtwaters, we finally found ourselves on Grimskalle, the Frostgiant Capitol. It was from here that the Great Jarl sent his troops to raid and pillage the Sword Coast and Icewind Dale. Kannuki told me this. He could see visions of the great Frostgiant long ships setting out on their terrible quest.\n\nOn the island we faced hidden challenges, with Auril looking to see if we could understand her, or at the very least supplicate ourselves to her will. It was Luekin's madness which proved invaluable. Using his powerful will he managed to walk naked in the cold, resisting the fierce winds with his resolve only. This seemed to impress the Frostmaiden, as she opened her sanctum to him. Soon after though, we got a visit from Valindra Cimber the Shadowmantle. It was expected to happen, we were talking about it for days. So we reacted. It was a shame we couldn't explore the Frost Queens Sanctum further, I still believe that there lie secrets and sagas so old, it would impress any scholar. We grabbed the Codicil and ran, using a teleportation circle of Luekin's design. Forten said a prayer, a could hear him begin the chant, he consecrated the circle in divine power - trying to prevent Valindra from reaching us. However, she seemed unfazed by this, and appeared inside Luekin's abode...\n\nWhat of the Gods?\n\nValindra wanted to talk to us, but I get the feeling she was more than willing to fight for the Codicil. She was caught of guard, however, by the presence of our whole troop. The whole lodge was there, in addition to Xandala Cimber, Snorri Ostenssen and Paavu the Monolith. It was thrilling, we were all trying to reason with her. Fighting her ideas that there existed a better world than this one. One without the Gods motivating the actions of the Material Plane. I've been thought many things about this land I live in.\n\n“The reality of existence here in Icewind Dale is harsh indeed, an environment unforgiving, where one mistake will cost you your life.”\n\nKnow I understand that the people here accept that, and thrive in spite of it. The land itself conspires to show us the reality of things, who people really are, and forces us to make choices which matter. I understood the motivation behind Valindra's actions, but I believed that we could beat our natures. Forten said that it's all about opportunity, there is a good god for everyone. For every evil there is a domain which opposes it, and what could be better then the pride of overcoming our evil nature.\n\nUltimately, it was Nemo and Xandala, which managed to convince her that maybe she should turn inward. Search to help on the small scale before looking to change the world for everyone. It that moment she seemed... more half-elven that anytime before. There was a hidden fragility, she was hurting, but didn't let anyone know why.\n\nI swear, I saw Forten's armor glowed a little when he spoke to her, or at least his words felt more mellow... more persuasive. Had the Gods played their hand or was it genuine? Either way, I think she wasn't going to interfere for the time being. I fear that she won't let up on the idea of a better world anytime soon.\n\nAll that was left was to enter the lost Netherese city and end the Rhyme once and for all.\n\nTaken from the Ibrin Lodge Archives"
    },
    {
     "code": "E35",
     "title": "The Descent",
     "text": "Down into the buried Netherese city of Ythrin. They learned that Grimnir is Surtr, an impostor god from another realm; that Yngvi is a god of conquest outside the Tablets of Fate; that the Rainbow Bridge is a sword that controls time and space; and that the phaerimm were made to destroy Netheril.",
-    "v": "seen"
+    "v": "seen",
+    "more": "Entering the scar in the ice beneath the World had a profound effect on me. I had the feeling no one had been here since before our time - a place in suspended animation. Forgotten. Conspired to be kept hidden form us.\n\nThe Netherese were on the brink of greatness, but even they failed. What does that mean for us? Was all this a conspiracy of the Gods, as this strange squirrel speaks, calling itself a messenger of the realms. Did the Gods orchestrate the demise of the Netherese when they began to threaten the deities themselves? Where the Phaerimm created just to wipe out one of the greatest civilizations and clean the slate. If this is true, then Yithrin is the last remnant of the Gods' treachery towards their own creations. And frighteningly, it seems our deities are not all powerful...\n\nand they most certainly are not alone.\n\nCould our planes just be a part of something greater - a vast Realmspace?\n\nValindra said that the gods were vain creatures, just like us, playing with our fates in some grand game between themselves. Making us be the pawns, slaves to our masters above; but \"as above so below\", and even our so called masters could have watchers of their own. The Netherese wanted to be free, but at what cost? Valindra was on to something, but we convinced her she was wrong. Even if her ways did seem extreme at first, some of us seem to be thinking about calling her back.\n\nThe Realmspace Sword, or Rainbowbridge, is supposedly and artefact which could alter the flow of time and space. The Messenger said that is could be used to open a gateway to anywhere one wanted. That, coupled with the fact we had an 'intruder' god among us all this time, hiding in the Flow of the Elemental Chaos, a cunning deity who calls himself Grimnir - it plans to release his friend the all powerful God of Conquest, Yingvi from who knows where, to our realm.\n\nWhat are we, the Hunters of a simple Lodge in Ten-Towns to do?\n\nTaken from the Ibrin Archives"
    },
    {
     "code": "E36",
     "title": "End of Times",
     "text": "The Fateweaver brought an army of souls against Ten-Towns to call Yngvi, the God of Conquest, with the Realmsword and the Sagashield, and died. Kannuki finished his Saga and led the nomadic goliaths south. Forten chose to be Ilmater's light. Khelemdir chose to serve Bhaal and helped Wirra to Evermeet. Luekin raised the lost city of Ythrin and became the guardian of Icewind Dale. Nemo took the domains of the grave and of freedom.",
-    "v": "seen"
+    "v": "seen",
+    "more": "Sometimes I think how strange it is that it us who are living through this and not someone else. I read about these people in books, looked at art and drawings of heroes from Neverwinter and Waterdeep, head tales as far as Chult from the merchant who visited us before the never-ending snows. Now, I stand here, one of my friends and guardians Kannuki holding something called a 'Sagashield' and a Luekin working his magic on 'The Realmsword'. Supposedly these great artefacts could alter realit itself and somehow, they are in our hands. I bet some God of Trickery is laughing his ass of in a dark corner in this crazy world.\n\nThese deities which are trying to cross over are from a place called Abeir, a twin planet to our Toril. Somehow they got split in the past during a Great Dawn War, or so Forten tell me. Luekin seems to nods at his tale with acceptance (incredible how much he knows!).\n\nThere is another thing I noticed. Let it be put down in record that Kheledrim and Nemo fought for the souls of these half-deities. I think Nemo might have consumed two of them. From where does he get his own power to do this? Me and Colin have been thinking about this while they considered if we should be resting or advancing towards the Fateweaver: from what Luekins has taught us, mortals on the material plane get power either through mastery of the Weave or Service to another - there is no middle ground. Now, if Nemo is consuming the divine essence of these beings, and his power to feed on souls was given to him by another, then this other must be feeding on them as well, right? Just what or who is Nemo feeding unintentionally? We have a bad feeling about this...\n\nKannuki fell at the hands of Vlagomir! Paavu tried to save him....\n\nThey made it. Forten is a blessing. That Kitchen Knight of Caer Dineval. Truly a savior. When those Ghosts came at us, we thought we were done for - but alas the light of faith!\n\nVlagomir and Valki are dead. Only the Fateweaver remains, and I can hear her armies approaching from Istgaard, the City of Unchosen! Those poor souls, robbed of their afterlife must want the end of us all.\n\nTraveling though this cold violet city of Ythrin reminds me of those ancient Snow-Elf Citadels of Old, stories told to us by our Grandfather Ibrin. This place must have been magnificent and filled with life. Some statues talked to us! They recognized the blood of Luekin! He could be one of the descendants of Karsus, whatever that means... he always kept that book away from Colin when they were studying - oh and he talked to some strange men in black robes (like those we saw at Keep Dineval) when we were travelling together. I hope we explains what that means, is he royalty?\n\nTaken from the Ibrin Archives"
    }
   ]
  },
@@ -383,6 +395,11 @@ WORLD.add({
      "house-luzzan",
      "enemy",
      "Destroyed by him and the Master Rune (Flamebeast)"
+    ],
+    [
+     "yan-c-bin",
+     "odd",
+     "Luekin bound him and sent him against the dragon (E27)"
     ]
    ],
    "av": "luekin",
@@ -499,6 +516,11 @@ WORLD.add({
      "kronnan",
      "pact",
      "Made the deal that sent Wirra and Kronnan'yaren to find the Dark Duchess (E17)"
+    ],
+    [
+     "gant",
+     "odd",
+     "Nemo got him to talk (E22)"
     ]
    ],
    "notes": [
@@ -609,6 +631,11 @@ WORLD.add({
      "auril",
      "odd",
      "Auril vied for him, but was not chosen"
+    ],
+    [
+     "yan-c-bin",
+     "odd",
+     "Kannuki toppled the stone that held him (E27)"
     ]
    ],
    "notes": [
@@ -745,6 +772,16 @@ WORLD.add({
     },
     {
      "t": "Chose to serve Bhaal, and helped Wirra reach Evermeet.",
+     "v": "seen",
+     "c": "frostmaiden"
+    },
+    {
+     "t": "Chose the gate of War on the Sky Pillars, and saw the commander he hunts (E24).",
+     "v": "seen",
+     "c": "frostmaiden"
+    },
+    {
+     "t": "Spent the quiet months alone at the lodge, struggling to regain his memories; Lavender heard him arguing with himself (E33).",
      "v": "seen",
      "c": "frostmaiden"
     }
@@ -949,6 +986,11 @@ WORLD.add({
      "arveiaturace",
      "family",
      "Colin's grandfather rides on the dragon's back (E18)"
+    ],
+    [
+     "yan-c-bin",
+     "odd",
+     "Colin helped with the binding (E27)"
     ]
    ]
   },
@@ -1093,6 +1135,11 @@ WORLD.add({
      "nemo",
      "odd",
      "Nemo never told her that he learned Infernal from Adraith"
+    ],
+    [
+     "yan-c-bin",
+     "odd",
+     "Valindra shut him in a lockbox she carries (E27)"
     ]
    ],
    "av": "valindra"
@@ -1189,6 +1236,11 @@ WORLD.add({
      "ibrin-lodge",
      "enemy",
      "Will seek revenge since it turned her weather (War for Icewind Dale)"
+    ],
+    [
+     "grimskalle",
+     "",
+     "Her sanctum is here"
     ]
    ]
   },
@@ -1529,6 +1581,16 @@ WORLD.add({
      "t": "Built around the still-beating heart of a red dragon; flew on Ten-Towns.",
      "v": "seen",
      "c": "frostmaiden"
+    },
+    {
+     "t": "Fed on sunlight, and levelled Dougan's Hole, Good Mead and Easthaven. Forten fought its crystal heart from inside, and Vaylin and Xandala brought him out (E27).",
+     "v": "seen",
+     "c": "frostmaiden"
+    },
+    {
+     "t": "Destroyed near Caer-Konig by Yan-C-Bin, whom the lodge set free at Dougan's Hole (E27).",
+     "v": "seen",
+     "c": "frostmaiden"
     }
    ],
    "links": [
@@ -1541,6 +1603,11 @@ WORLD.add({
      "nemo",
      "odd",
      "He saw its beating heart in a duergar's stolen memories (E11)"
+    ],
+    [
+     "yan-c-bin",
+     "enemy",
+     "Yan-C-Bin destroyed the dragon near Caer-Konig (E27)"
     ]
    ]
   },
@@ -1611,7 +1678,23 @@ WORLD.add({
      "c": "frostmaiden"
     }
    ],
-   "links": [],
+   "links": [
+    [
+     "starkad",
+     "",
+     "Keeps watch from its tower (E24)"
+    ],
+    [
+     "helvund",
+     "",
+     "Its Elder (E24)"
+    ],
+    [
+     "dagr",
+     "",
+     "The beast below its pillars (E24)"
+    ]
+   ],
    "notes": [
     {
      "t": "The Mead Hall of Ostoria (giant-made, the seat of Gealdyr the Goat), the Ordning proving grounds, the rune-covered Sky Pillars of Helbindi, and a fallen Ostorian construct: an enormous frost giant statue under the snow.",
@@ -2252,6 +2335,20 @@ WORLD.add({
    ]
   },
   {
+   "id": "durth",
+   "name": "Durth Sunblight",
+   "kind": "person",
+   "role": "Duergar commander",
+   "facts": [
+    {
+     "t": "Fell to Kannuki and Nemo in the battle for Icewind Dale: \"Father, at least I took down the Barbarian\" (E28).",
+     "v": "seen",
+     "c": "frostmaiden"
+    }
+   ],
+   "links": []
+  },
+  {
    "id": "id-ascendant",
    "name": "The Id Ascendant",
    "kind": "creature",
@@ -2513,6 +2610,166 @@ WORLD.add({
      "ibrin-lodge",
      "odd",
      "Perished as it explored his tower (E12)"
+    ]
+   ]
+  },
+  {
+   "id": "starkad",
+   "name": "Starkad the Mauler",
+   "kind": "person",
+   "role": "Frost giant berserker",
+   "facts": [
+    {
+     "t": "Keeps watch over Koto from the great stone tower and calls the lightning (E24).",
+     "v": "seen",
+     "c": "frostmaiden"
+    }
+   ],
+   "links": [
+    [
+     "koto",
+     "",
+     "Keeps watch from its tower (E24)"
+    ]
+   ]
+  },
+  {
+   "id": "helvund",
+   "name": "Helvund the Elder",
+   "kind": "person",
+   "role": "Elder of Koto",
+   "facts": [
+    {
+     "t": "Told Kannuki in the Hall of Gaeldyr to find and live his own Saga (E24).",
+     "v": "seen",
+     "c": "frostmaiden"
+    }
+   ],
+   "links": [
+    [
+     "koto",
+     "",
+     "Its Elder (E24)"
+    ]
+   ]
+  },
+  {
+   "id": "dagr",
+   "name": "Dagr Bloodmane",
+   "kind": "person",
+   "role": "Goliath priest of Bhaal",
+   "facts": [
+    {
+     "t": "The cursed beast below the Sky Pillars, who swallowed those who fell. Luekin banished him (E24).",
+     "v": "seen",
+     "c": "frostmaiden"
+    }
+   ],
+   "links": [
+    [
+     "koto",
+     "",
+     "The beast below its pillars (E24)"
+    ]
+   ]
+  },
+  {
+   "id": "yan-c-bin",
+   "name": "Yan-C-Bin",
+   "kind": "creature",
+   "role": "Prince of Elemental Air, the Howling Hatred",
+   "facts": [
+    {
+     "t": "The Shadow of the Four Winds, bound among the Twenty Stones of Thruun at Dougan's Hole. Not long before, one of the Immortal Nine Sisters of Selûne had come to strengthen his bindings (E27).",
+     "v": "seen",
+     "c": "frostmaiden"
+    },
+    {
+     "t": "Luekin bound him to the lodge's service with Colin's help, after three hours of casting. Kannuki toppled a stone to let him out, and he destroyed the Chardalyn dragon (E27).",
+     "v": "seen",
+     "c": "frostmaiden"
+    },
+    {
+     "t": "Valindra came while he was weak, shut him in a small lockbox and put it in her robes (E27).",
+     "v": "seen",
+     "c": "frostmaiden"
+    }
+   ],
+   "links": [
+    [
+     "chardalyn-dragon",
+     "enemy",
+     "Yan-C-Bin destroyed the dragon near Caer-Konig (E27)"
+    ],
+    [
+     "luekin",
+     "odd",
+     "Luekin bound him and sent him against the dragon (E27)"
+    ],
+    [
+     "colin",
+     "odd",
+     "Colin helped with the binding (E27)"
+    ],
+    [
+     "kannuki",
+     "odd",
+     "Kannuki toppled the stone that held him (E27)"
+    ],
+    [
+     "valindra",
+     "odd",
+     "Valindra shut him in a lockbox she carries (E27)"
+    ]
+   ]
+  },
+  {
+   "id": "grimskalle",
+   "name": "Grimskalle",
+   "kind": "place",
+   "role": "Auril's island, old capital of the frost giants",
+   "facts": [
+    {
+     "t": "Reached on a whale's back with the Whale-Bell that Khelemdir found. The Great Jarl once sent his longships from here (E34).",
+     "v": "seen",
+     "c": "frostmaiden"
+    },
+    {
+     "t": "Luekin walked naked through the cold by will alone, and Auril opened her sanctum to him. The lodge took the Codicil of White and fled by his teleportation circle, with Valindra behind them (E34).",
+     "v": "seen",
+     "c": "frostmaiden"
+    }
+   ],
+   "links": [
+    [
+     "auril",
+     "",
+     "Her sanctum is here"
+    ]
+   ]
+  },
+  {
+   "id": "gant",
+   "name": "Vaelish Gant",
+   "kind": "person",
+   "role": "Prisoner 256 of Revel's End",
+   "facts": [
+    {
+     "t": "Once of the Arcane Brotherhood, jailed for trying to take Icewind Dale from the Speakers. Nemo got him talking with thieves' cant and a Thayan code, and he told them why the Brotherhood's wizards had come (E22).",
+     "v": "seen",
+     "c": "frostmaiden"
+    }
+   ],
+   "links": [
+    [
+     "arcane-brotherhood",
+     "member",
+     "Once one of its wizards"
+    ],
+    [
+     "nemo",
+     "odd",
+     "Nemo got him to talk (E22)"
     ]
    ]
   },
