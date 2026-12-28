@@ -410,7 +410,7 @@ WORLD.add({
    "role": "PC · sorcerer",
    "facts": [
     {
-     "t": "Came to the Well of Dragons from another party, which had disbanded and retired (Ch. 17).",
+     "t": "Came to the Well of Dragons from another party, which had disbanded and retired somewhere in Waterdeep (Ch. 17).",
      "v": "seen",
      "c": "rot"
     },
@@ -1367,7 +1367,7 @@ WORLD.add({
      "c": "rot"
     },
     {
-     "t": "Came out of retirement to defeat Tiamat (Ch. 18).",
+     "t": "Retired somewhere in Waterdeep, and came out of retirement to defeat Tiamat (Ch. 18).",
      "v": "seen",
      "c": "rot"
     }
@@ -1437,7 +1437,7 @@ WORLD.add({
      "c": "rot"
     },
     {
-     "t": "Came out of retirement to defeat Tiamat (Ch. 18).",
+     "t": "Retired somewhere in Waterdeep, and came out of retirement to defeat Tiamat (Ch. 18).",
      "v": "seen",
      "c": "rot"
     }
