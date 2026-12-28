@@ -998,6 +998,11 @@ WORLD.add({
      "t": "Major shareholder of the Circlet, the Temple of Half-Horn in Chult, which now shelters an elder telepathic plant called Root.",
      "v": "seen",
      "c": "toa"
+    },
+    {
+     "t": "After the campaign she became one of the Seven Immortal Sisters of Mystra, who mend the Weave.",
+     "v": "seen",
+     "c": "toa"
     }
    ],
    "links": [

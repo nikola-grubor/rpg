@@ -186,6 +186,12 @@ WORLD.add({
        "line": "The faerie dragon who helped save Adraith",
        "quote": "I helped a little. Mostly, it was me.",
        "v": "seen"
+      },
+      {
+       "id": "ethevin",
+       "line": "She runs Dragon Isle, and stole Wirra's heart",
+       "quote": "I died last week. It did wonders for my accounts.",
+       "v": "seen"
       }
      ]
     }
@@ -262,6 +268,81 @@ WORLD.add({
        "id": "hugo",
        "line": "The faerie dragon who lit the way through the Mere",
        "quote": "Follow me. Not there. That's a dragon.",
+       "v": "seen"
+      }
+     ]
+    },
+    {
+     "name": "The Cult of the Dragon",
+     "people": [
+      {
+       "id": "tiamat",
+       "line": "The Dragon Queen, in human form",
+       "quote": "Four. You left me four. I have counted them every day since.",
+       "v": "seen"
+      },
+      {
+       "id": "severin",
+       "line": "He led the cult, and called Tiamat into the world",
+       "quote": "You came to stop me. You're only in time to watch.",
+       "v": "seen"
+      },
+      {
+       "id": "rezmir",
+       "line": "The black wyrmspeaker, and Hazirawn's bearer",
+       "quote": "You fight well in the light. Let us see you without it.",
+       "v": "seen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "c": "oota",
+   "groups": [
+    {
+     "name": "The party",
+     "people": [
+      {
+       "id": "revanus",
+       "line": "Zariel's paladin, with the Dawnbringer and too many oaths",
+       "quote": "I left her there once. I went back.",
+       "v": "seen"
+      },
+      {
+       "id": "zalzirra",
+       "line": "Heir of Menzoberranzan, who turned from Lolth to the moon",
+       "quote": "I was raised to kneel to a spider. I have stood up.",
+       "v": "seen"
+      },
+      {
+       "id": "andromalius",
+       "line": "Glasya's son, who talked his way out of everything but her",
+       "quote": "I didn't steal it. She left it on, and I left.",
+       "v": "seen"
+      },
+      {
+       "id": "killmir",
+       "line": "His twin, who sees through every mask",
+       "quote": "My brother lies for both of us. I don't have to.",
+       "v": "seen"
+      },
+      {
+       "id": "ulf",
+       "name": "Ulf",
+       "line": "A dwarf illusionist, and the first warforged in Faerûn",
+       "quote": "I went in a dwarf. I came out on time.",
+       "v": "seen"
+      }
+     ]
+    },
+    {
+     "name": "Menzoberranzan",
+     "people": [
+      {
+       "id": "gromph",
+       "line": "Archmage of Menzoberranzan, and Zal'zirra's uncle",
+       "quote": "She used my circle to let them in. So I taught it to run backwards.",
        "v": "seen"
       }
      ]

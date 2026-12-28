@@ -45,7 +45,7 @@ WORLD.add({
   {
    "who": "nympa",
    "c": "toa",
-   "t": "Bagzy's younger sister, a bard of the lost god Half-Horn whose eyes glow green when she plays. She carried Half-Horn's warning that Vecna was reborn, took in part of Ubtao to save him, freed the Mad God Cyric from the Inverted Tower, and strung a legendary instrument from the hairs of the four seasonal faeries.",
+   "t": "Bagzy's younger sister, a bard of the lost god Half-Horn whose eyes glow green when she plays. She carried Half-Horn's warning that Vecna was reborn, took in part of Ubtao to save him, freed the Mad God Cyric from the Inverted Tower, and strung a legendary instrument from the hairs of the four seasonal faeries. She is now one of the Seven Immortal Sisters of Mystra, who mend the Weave.",
    "v": "seen"
   },
   {

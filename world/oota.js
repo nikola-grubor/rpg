@@ -587,7 +587,7 @@ WORLD.add({
     [
      "gromph",
      "family",
-     "Zal'zirra's kinsman, who favours her (S02E18) and acknowledged her as heir (S02E23)"
+     "Zal'zirra's uncle, who favours her (S02E18) and acknowledged her as heir (S02E23)"
     ],
     [
      "revanus-sister",
@@ -1493,7 +1493,7 @@ WORLD.add({
     [
      "zalzirra",
      "family",
-     "Zal'zirra's kinsman, who favours her (S02E18) and acknowledged her as heir (S02E23)"
+     "Zal'zirra's uncle, who favours her (S02E18) and acknowledged her as heir (S02E23)"
     ],
     [
      "lolth",
