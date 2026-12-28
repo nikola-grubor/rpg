@@ -921,7 +921,7 @@ WORLD.add({
    "id": "klonk",
    "name": "Klonk",
    "kind": "person",
-   "role": "PC (left) · gloom stalker",
+   "role": "PC (left) · kenku gloom stalker",
    "facts": [
     {
      "t": "Faced death in the dreams; became a gloom stalker. Fraz-Urb'luu convinced him that law is slavery.",

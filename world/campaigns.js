@@ -98,7 +98,7 @@ WORLD.add({
     {
      "name": "Klonk",
      "player": "Mik",
-     "cls": "Gloom stalker (left)"
+     "cls": "Kenku gloom stalker (left)"
     },
     {
      "name": "Hassan Al-Pijami",

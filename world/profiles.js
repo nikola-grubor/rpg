@@ -129,7 +129,7 @@ WORLD.add({
   {
    "who": "klonk",
    "c": "oota",
-   "t": "Faced death in the dreams and became a gloom stalker; Fraz-Urb'luu convinced him that law is slavery. He sang the last verse of the song of the Knights of Dragon Down and summoned them.",
+   "t": "A kenku who faced death in the dreams and became a gloom stalker; Fraz-Urb'luu convinced him that law is slavery. He sang the last verse of the song of the Knights of Dragon Down and summoned them.",
    "v": "seen"
   },
   {

@@ -75,6 +75,12 @@ WORLD.add({
        "line": "Duergar king of the Chardalyn dragon",
        "quote": "Finally you've come to stop me! A hundred years too late!",
        "v": "seen"
+      },
+      {
+       "id": "auril",
+       "line": "The Frostmaiden, who keeps what she loves",
+       "quote": "It would have died by autumn. Now it never will.",
+       "v": "seen"
       }
      ]
     }
@@ -134,6 +140,12 @@ WORLD.add({
        "line": "The alchemist who was Vecna, finding herself again",
        "quote": "I remembered my name today. Tomorrow I'll try for the rest.",
        "v": "seen"
+      },
+      {
+       "id": "artus",
+       "line": "Bearer of the Ring of Winter, and Xandala's father",
+       "quote": "I've been looking for her longer than most people live.",
+       "v": "seen"
       }
      ]
     }
@@ -169,6 +181,12 @@ WORLD.add({
        "line": "Captain of Astron's Pride, on her second life",
        "quote": "I've died once already. I steer better now.",
        "v": "seen"
+      },
+      {
+       "id": "astron",
+       "line": "Two axes, one temper, and a ship that carries his name",
+       "quote": "Big fire. Good. I was getting cold.",
+       "v": "seen"
       }
      ]
     },
@@ -191,6 +209,17 @@ WORLD.add({
        "id": "ethevin",
        "line": "She runs Dragon Isle, and stole Wirra's heart",
        "quote": "I died last week. It did wonders for my accounts.",
+       "v": "seen"
+      }
+     ]
+    },
+    {
+     "name": "Elemental Evil",
+     "people": [
+      {
+       "id": "vanifer",
+       "line": "Prophet of Elemental Fire",
+       "quote": "You came all this way to be angry at me. How warm.",
        "v": "seen"
       }
      ]
@@ -292,6 +321,12 @@ WORLD.add({
        "line": "The black wyrmspeaker, and Hazirawn's bearer",
        "quote": "You fight well in the light. Let us see you without it.",
        "v": "seen"
+      },
+      {
+       "id": "varram",
+       "line": "The prisoner tied to the tree, the night the dragons came",
+       "quote": "You should have kept your armour on.",
+       "v": "seen"
       }
      ]
     }
@@ -332,6 +367,24 @@ WORLD.add({
        "name": "Ulf",
        "line": "A dwarf illusionist, and the first warforged in Faerûn",
        "quote": "I went in a dwarf. I came out on time.",
+       "v": "seen"
+      },
+      {
+       "id": "klonk",
+       "line": "He sang the last verse, and the knights came",
+       "quote": "I only knew the one song.",
+       "v": "seen"
+      },
+      {
+       "id": "hassan",
+       "line": "The prince's nephew, who signed before he read",
+       "quote": "Everyone was chanting. It seemed rude not to.",
+       "v": "seen"
+      },
+      {
+       "id": "numi",
+       "line": "The only drow let into Blingdenstone since the massacre",
+       "quote": "Someone is behind us. Someone is always behind us.",
        "v": "seen"
       }
      ]
