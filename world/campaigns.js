@@ -11,30 +11,51 @@ WORLD.add({
     {
      "name": "Broxigar",
      "cls": "Half-orc barbarian",
-     "player": "Bajale"
-    },
-    {
-     "name": "Sarah",
-     "cls": "Sorcerer",
-     "player": "Paja"
+     "player": "Bajale",
+     "id": "brox"
     },
     {
      "name": "August Telen",
      "cls": "Human bard",
-     "player": "Mik"
+     "player": "Mik",
+     "id": "august"
     },
     {
      "name": "Ivellious",
-     "cls": "Elf ranger, later the dragonborn paladin N'dar",
-     "player": "Lale"
+     "cls": "Elf ranger",
+     "player": "Lale",
+     "id": "ivellious"
+    },
+    {
+     "name": "N'dar",
+     "cls": "Dragonborn paladin of Bahamut",
+     "player": "Lale",
+     "id": "ndar"
     },
     {
      "name": "Adraith the Purple",
      "cls": "Sorcerer",
-     "player": "Kozica"
+     "player": "Kozica",
+     "id": "adraith"
+    },
+    {
+     "name": "Sarah",
+     "cls": "Sorcerer",
+     "player": "Paja",
+     "id": "sarah"
     }
    ],
-   "summary": "The war against Tiamat's cult. It is the only campaign the party lost: Ivellious died to Tiamat, and August made the devil's bargain that later made him Bhaal's vessel."
+   "summary": "The war against Tiamat's cult. It is the only campaign the party lost: Ivellious died in an ambush by the Cult of the Dragon, and August made the devil's bargain that later made him Bhaal's vessel.",
+   "file": "rot.js",
+   "outcome": "Tiamat defeated the party with 4 hit points left. Sarah's old party, Kunk and Sir Quintus Berkant, came out of retirement and sent her back to Avernus.",
+   "npcs": {
+    "who": [
+     "mahadi",
+     "kunk",
+     "quintus",
+     "hugo"
+    ]
+   }
   },
   {
    "id": "oota",
@@ -644,7 +665,7 @@ WORLD.add({
   {
    "from": "rot",
    "to": "avernus",
-   "t": "The party lost to Tiamat. Broxigar carries that loss into Avernus and wants Tiamat destroyed; August's bargain made him Bhaal's vessel; Ivellious, who died to Tiamat, searches Avernus for the party.",
+   "t": "The party lost to Tiamat. Broxigar carries that loss into Avernus and wants Tiamat destroyed; August's bargain made him Bhaal's vessel; Ivellious, who died in an ambush by the Cult of the Dragon, searches Avernus for the party.",
    "v": "seen",
    "who": []
   },

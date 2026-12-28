@@ -46,7 +46,7 @@ WORLD.add({
    "role": "PC · minotaur fighter (died)",
    "facts": [
     {
-     "t": "A minotaur fighter and seaman with two axes, given to pride and wrath. He died fighting Vanifer, the Prophet of Elemental Fire, and was avenged. Wirra named her ship Astron's Pride after him; his player went on as Wirra daVir.",
+     "t": "A minotaur fighter and seaman with two axes, given to pride and wrath. He died fighting Vanifer, the Prophet of Elemental Fire, in her lair, and was avenged. Wirra named her ship Astron's Pride after him; his player went on as Wirra daVir.",
      "v": "seen",
      "c": "pota"
     }
@@ -55,7 +55,7 @@ WORLD.add({
     [
      "vanifer",
      "enemy",
-     "Killed him in the fight against Elemental Fire"
+     "Killed him in her lair, in the fight against Elemental Fire"
     ],
     [
      "wirra",
@@ -356,6 +356,11 @@ WORLD.add({
    "facts": [
     {
      "t": "Betrayed Priscilla and tore off both her arms.",
+     "v": "seen",
+     "c": "pota"
+    },
+    {
+     "t": "Killed Astron in her lair.",
      "v": "seen",
      "c": "pota"
     }

@@ -53,7 +53,7 @@ if(sw){sw.type="button";sw.textContent="Show people they haven't met";sw.hidden=
 /* Back and forward can bring a page back as it was left: the switch is off then too */
 addEventListener("pageshow",e=>{if(e.persisted&&el.mounted===me)set(false)})}
 set(false)}
-/* A campaign's gallery (world/galleries.js): the full 3:4 picture first, <id>-full.jpg, then the round one */
-const ofCampaign=(W,c)=>((W.galleries.find(g=>g.c==c)||{}).groups||[]).map(g=>({name:g.name,who:g.people.filter(p=>W.E[p.id]).map(p=>({...p,name:p.name||W.E[p.id].name,met:p.v=="seen",src:["-full.jpg",".jpg",".png"].map(x=>`portraits/${c}/${p.id}${x}`)}))}));
+/* A campaign's gallery (world/galleries.js): the full 3:4 picture first, <id>-full.jpg, then the round one; someone with neither borrows a picture from another campaign they are in */
+const ofCampaign=(W,c)=>((W.galleries.find(g=>g.c==c)||{}).groups||[]).map(g=>({name:g.name,who:g.people.filter(p=>W.E[p.id]).map(p=>({...p,name:p.name||W.E[p.id].name,met:p.v=="seen",src:[...new Set([c,...W.E[p.id].campaigns])].flatMap(k=>["-full.jpg",".jpg",".png"].map(x=>`portraits/${k}/${p.id}${x}`))}))}));
 const show=(cards,i,{wide}={})=>dialog().open(cards,i,null,wide);
 return{mount,groups,ofCampaign,show}})();

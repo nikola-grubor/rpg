@@ -128,6 +128,12 @@ WORLD.add({
        "line": "Jungle guide, Prince of Beggars",
        "quote": "The path is safe. I said the path.",
        "v": "seen"
+      },
+      {
+       "id": "priscilla",
+       "line": "The alchemist who was Vecna, finding herself again",
+       "quote": "I remembered my name today. Tomorrow I'll try for the rest.",
+       "v": "seen"
       }
      ]
     }
@@ -170,9 +176,92 @@ WORLD.add({
      "name": "Friends",
      "people": [
       {
+       "id": "priscilla",
+       "line": "The best alchemist the party ever had",
+       "quote": "It's supposed to smoke. Not that much. But it's supposed to smoke.",
+       "v": "seen"
+      },
+      {
        "id": "hugo",
        "line": "The faerie dragon who helped save Adraith",
        "quote": "I helped a little. Mostly, it was me.",
+       "v": "seen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "c": "rot",
+   "groups": [
+    {
+     "name": "The party",
+     "people": [
+      {
+       "id": "brox",
+       "name": "Broxigar",
+       "line": "One on one, fate is on his side",
+       "quote": "They want one champion? Good. I'll go.",
+       "v": "seen"
+      },
+      {
+       "id": "august",
+       "line": "The bard who sold his soul to win a war",
+       "quote": "I should have asked about the small print.",
+       "v": "seen"
+      },
+      {
+       "id": "ivellious",
+       "line": "An elf ranger with far too much luck",
+       "quote": "So... where do you keep the gold?",
+       "v": "seen"
+      },
+      {
+       "id": "ndar",
+       "line": "Paladin of the Platinum Dragon, and arguing with him",
+       "quote": "He wants the sword back. He can wait.",
+       "v": "seen"
+      },
+      {
+       "id": "adraith",
+       "line": "Of the Arcane Brotherhood, and the only one who got away",
+       "quote": "Somebody had to live long enough to fetch help.",
+       "v": "seen"
+      },
+      {
+       "id": "sarah",
+       "line": "She came out of retirement for one more fight",
+       "quote": "I'd already hung up my coat. Hand it to me.",
+       "v": "seen"
+      }
+     ]
+    },
+    {
+     "name": "Friends",
+     "people": [
+      {
+       "id": "mahadi",
+       "name": "Bolo",
+       "line": "Potion-maker, for the body and the soul",
+       "quote": "Good for the body, good for the soul. Don't ask about the eels.",
+       "v": "seen"
+      },
+      {
+       "id": "kunk",
+       "line": "One of the strongest orcs alive, with a holy rock",
+       "quote": "Rock is holy. Rock told Kunk.",
+       "v": "seen"
+      },
+      {
+       "id": "quintus",
+       "line": "Legendary hunter, from the Snout of Omgar",
+       "quote": "I've shot bigger. Never one with five heads.",
+       "v": "seen"
+      },
+      {
+       "id": "hugo",
+       "line": "The faerie dragon who lit the way through the Mere",
+       "quote": "Follow me. Not there. That's a dragon.",
        "v": "seen"
       }
      ]

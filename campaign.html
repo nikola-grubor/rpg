@@ -80,7 +80,10 @@ function draw(){
  const HL=campaignHighlights(W,id);
  $("#partyband").hidden=!HL.party.length&&!HL.numbers.length;
  const star='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.3l7.1-.7z"/></svg>';
- $("#party").innerHTML=HL.party.map(m=>`<article class="pc"><div class="face"><span class="ini" aria-hidden="true">${esc(m.initials)}</span>${m.id?`<img src="portraits/${esc(id)}/${esc(m.id)}.jpg" alt="" onerror="if(/\\.jpg$/.test(this.src))this.src=this.src.replace(/\\.jpg$/,'.png');else this.remove()">`:""}</div>
+ /* The portrait from this campaign, else from another one the character is in */
+ const face=i=>{const src=[...new Set([id,...((W.E[i]||{}).campaigns||[])])].flatMap(c=>[`portraits/${c}/${i}.jpg`,`portraits/${c}/${i}.png`]);
+  return `<img src="${esc(src[0])}" data-next="${esc(src.slice(1).join(" "))}" alt="" onerror="const n=this.dataset.next.split(' ').filter(Boolean);if(n.length){this.dataset.next=n.slice(1).join(' ');this.src=n[0]}else this.remove()">`};
+ $("#party").innerHTML=HL.party.map(m=>`<article class="pc"><div class="face"><span class="ini" aria-hidden="true">${esc(m.initials)}</span>${m.id?face(m.id):""}</div>
 <div class="who"><h3>${m.id?`<a href="${W.href("codex.html",m.id)}">${esc(m.name)}</a>`:esc(m.name)}</h3>${m.cls||m.player?`<p class="cls">${esc(m.cls)}${m.cls&&m.player?" · ":""}${m.player?"played by "+esc(m.player):""}</p>`:""}
 ${m.title?`<p class="ach${m.won?" won":""}">${star}<span><b>${esc(m.title)}</b><small>${esc(m.line)}</small></span></p>`:""}${m.id&&W.deedsOf(m.id,id).length?`<ul class="deedchips">${W.deedsOf(m.id,id).map(x=>`<li${x.v=="dm"?' class="dm"':""}><a href="${W.href("codex.html",m.id)}" title="${esc(x.why||"")}">${esc(x.t)}</a></li>`).join("")}</ul>`:""}</div></article>`).join("");
  $("#party").previousElementSibling.hidden=!HL.party.length;
