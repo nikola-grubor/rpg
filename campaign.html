@@ -9,6 +9,7 @@
 <link rel="stylesheet" href="skins.css">
 <link rel="stylesheet" href="webmap.css">
 <link rel="stylesheet" href="world.css">
+<link rel="stylesheet" href="gallery.css">
 <script src="avernus-data.js"></script>
 <script src="world/world.js"></script>
 <script src="world/avernus-bridge.js"></script>
@@ -19,6 +20,7 @@
 <script src="webmap.js"></script>
 <script src="world/campaign-map.js"></script>
 <script src="world/highlights.js"></script>
+<script src="gallery.js"></script>
 </head>
 <body>
 <nav class="site" aria-label="Site" data-page="campaign"></nav>
@@ -34,6 +36,10 @@
 <h2>The party</h2><div class="pcs" id="party"></div>
 <div id="npcband" hidden><h2>Notable people</h2><ul class="npcs" id="npcs"></ul></div>
 <dl class="stats" id="numbers"></dl>
+</div></section>
+<section class="band" id="galband" hidden><div class="wrap">
+<div class="ghead"><h2>Portraits</h2><button id="sw"></button></div>
+<div class="gallery" id="gallery"></div>
 </div></section>
 <section class="band alt" id="mapband" hidden><div class="wrap">
 <h2>Connections</h2><div id="map"></div>
@@ -73,8 +79,11 @@ function draw(){
 <div class="who"><h3>${m.id?`<a href="${W.href("codex.html",m.id)}">${esc(m.name)}</a>`:esc(m.name)}</h3>${m.cls||m.player?`<p class="cls">${esc(m.cls)}${m.cls&&m.player?" · ":""}${m.player?"played by "+esc(m.player):""}</p>`:""}
 ${m.title?`<p class="ach${m.won?" won":""}">${star}<span><b>${esc(m.title)}</b><small>${esc(m.line)}</small></span></p>`:""}${m.id&&W.deedsOf(m.id,id).length?`<ul class="deedchips">${W.deedsOf(m.id,id).map(x=>`<li${x.v=="dm"?' class="dm"':""}><a href="${W.href("codex.html",m.id)}" title="${esc(x.why||"")}">${esc(x.t)}</a></li>`).join("")}</ul>`:""}</div></article>`).join("");
  $("#party").previousElementSibling.hidden=!HL.party.length;
- /* Notable people with portraits: the campaign's npcs.who, in that order. DM only when nothing about them here was seen. */
- const NP=((c.npcs&&c.npcs.who)||[]).filter(i=>W.E[i]).map(i=>{const e=W.E[i];return{id:i,name:e.name,role:(e.role||"").replace(/^PC · /,"").replace(/^./,x=>x.toUpperCase()),href:W.href("codex.html",i),dm:!e.av&&!e.facts.some(f=>f.c==id&&f.v=="seen"),camps:[...new Set([id,...e.campaigns])]}});
+ /* Large portraits, for the campaigns that have a gallery (world/galleries.js) */
+ const gal=Gallery.ofCampaign(W,id),inGal=new Set(gal.flatMap(g=>g.who).map(p=>p.id));
+ Gallery.mount({el:$("#gallery"),sw:$("#sw"),groups:gal,h:"h3",link:{text:"Codex",href:i=>W.href("codex.html",i)}});$("#galband").hidden=!gal.length;
+ /* Notable people with portraits who aren't in the gallery: the campaign's npcs.who, in that order. DM only when nothing about them here was seen. */
+ const NP=((c.npcs&&c.npcs.who)||[]).filter(i=>W.E[i]&&!inGal.has(i)).map(i=>{const e=W.E[i];return{id:i,name:e.name,role:(e.role||"").replace(/^PC · /,"").replace(/^./,x=>x.toUpperCase()),href:W.href("codex.html",i),dm:!e.av&&!e.facts.some(f=>f.c==id&&f.v=="seen"),camps:[...new Set([id,...e.campaigns])]}});
  $("#npcs").innerHTML=W.npcsHTML(NP);$("#npcband").hidden=!NP.length;
  $("#numbers").innerHTML=HL.numbers.map(x=>`<div><dt>${esc(x.n)}</dt><dd>${x.href?esc(x.label).replace(esc(W.E[x.href].name),`<a href="${W.href("codex.html",x.href)}">${esc(W.E[x.href].name)}</a>`):esc(x.label)}</dd></div>`).join("");
  /* The connection map: Avernus has its own page; a campaign without connections shows none */

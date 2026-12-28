@@ -365,6 +365,10 @@ WORLD.add({
      "reddragon",
      "langwrath",
      "dvim",
+     "iskandrel",
+     "caldus",
+     "merrick",
+     "ravenqueen",
      "ash",
      "bridget",
      "ari"

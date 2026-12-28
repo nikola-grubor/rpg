@@ -5,7 +5,7 @@ const base=list?list.src.replace(/campaigns\.js.*$/,""):"world/";
 const files=WORLD.order.filter(id=>WORLD.C[id].file);
 let i=0;
 function next(){
-  const extra=["daily.js","deeds.js","profiles.js"];
+  const extra=["daily.js","deeds.js","profiles.js","galleries.js"];
   if(i>=files.length&&i<files.length+extra.length){const s=document.createElement("script");WORLD.from="";s.src=base+extra[i++-files.length];s.onload=s.onerror=next;return document.head.appendChild(s)}
   if(i>=files.length+extra.length){WORLD.bridges.forEach(f=>f());return WORLD.fire()}
   const s=document.createElement("script");WORLD.from=files[i++];s.src=base+WORLD.C[WORLD.from].file;

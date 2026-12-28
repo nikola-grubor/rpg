@@ -8,6 +8,7 @@
 <link rel="stylesheet" href="base.css">
 <link rel="stylesheet" href="skins.css">
 <link rel="stylesheet" href="webmap.css">
+<link rel="stylesheet" href="gallery.css">
 <style>
 :root{--glow:#3a1513}
 .top h1{font-size:clamp(40px,6vw,68px)}
@@ -32,7 +33,13 @@
 
 <section class="band top"><div class="wrap">
 <h1>People</h1>
-<p class="deck">Everyone the party has met, and who is tied to whom. Pick anyone on the map or in the list to see what the party knows about them.</p>
+<p class="deck">The people the party has met. Pick a portrait to see it large, and use the arrow keys or a swipe for the next one.</p>
+<div class="gallery" id="gallery"></div>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+<h2>Who is tied to whom</h2>
+<p class="deck">Pick anyone on the map or in the list below to see what the party knows about them.</p>
 <div class="tools">
 <input type="search" id="q" placeholder="Find a character" aria-label="Find a character" list="names">
 <datalist id="names"></datalist>
@@ -44,13 +51,14 @@
 </div>
 </div></section>
 
-<section class="band alt"><div class="wrap">
+<section class="band"><div class="wrap">
 <h2>Everyone, grouped</h2>
 <div class="groups" id="dir"></div>
 </div></section>
 
 <script src="avernus-data.js"></script>
 <script src="webmap.js"></script>
+<script src="gallery.js"></script>
 <script>
 {
 const G={pc:["Player characters","var(--brass)"],kin:["Kin & past lives","var(--kin)"],ally:["Allies & friends","var(--styx)"],power:["Gods & archdevils","var(--blood)"],foe:["Foes & agents","var(--foe)"]};
@@ -79,6 +87,7 @@ const cnt=i=>E.filter(e=>idx[e[0]]==i||idx[e[1]]==i).length;
 document.getElementById('dir').innerHTML=Object.entries(G).map(([g,v])=>{const l=N.map((n,i)=>n[2]==g?`<li><button data-i="${i}"><span>${esc(n[1])}</span><small>${cnt(i)} links</small></button></li>`:'').join('');return l?`<div><h3><i style="background:${v[1]}"></i>${v[0]}</h3><ul>${l}</ul></div>`:''}).join('')+(N.some(n=>n[2]!='pc')?'':'<p class="none">Nothing here yet.</p>');
 document.getElementById('dir').addEventListener('click',e=>{const b=e.target.closest('button[data-i]');if(!b)return;pick(+b.dataset.i);document.querySelector('.stage').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
 const fromHash=()=>{const h=location.hash.slice(1);if(h in idx){pick(idx[h],true);return true}};
+Gallery.mount({el:document.getElementById('gallery'),groups:Gallery.groups(AV),link:{text:'What the party knows',href:id=>'avernus-characters.html#'+id,open:id=>{pick(idx[id]);document.querySelector('.stage').scrollIntoView()}}});
 if(N.length){if(!fromHash())pick(sel,true);else document.querySelector('.stage').scrollIntoView()}
 addEventListener('hashchange',fromHash);
 }

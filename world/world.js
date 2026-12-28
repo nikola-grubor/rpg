@@ -1,9 +1,9 @@
 /* The world codex: every campaign in one world. Data files call WORLD.add(<JSON>); load.js loads each campaign's file in order, then WORLD.ready fires.
    Campaign {id,name,kind,inWorld,file?,system?,years?,played?,party?,npcs?:{who:[entry ids shown with a portrait under the party]},summary,outcome?,src}; session {code,date,title,text,v};
    entry {id,name,kind,role,av?,facts:[{t,v,c}],notes?:[{h?,t,v,c}],links:[[id,type,why]],src}; session.more is a longer account.
-   impact {from,to,t,v,who:[entry ids]}: how one campaign shaped another. storyline {id,name,t,v,steps:[{c,t,v,who}]}: one thread followed across campaigns, in order. table {since,story}: when the group started playing, and what came before this world. daily.js (beside campaigns.js) adds memes [{id,file,title,c,who,v}] (images in site/memes/) and quotes [{t,who,c,s?,v}]; ofDay picks one a day. An entry's ties are its connections as each file gave them ({to,type,why,c}); from is the campaign whose file is loading (load.js sets it), so a campaign's map shows only its own. bridges: functions load.js runs after the files, before ready (avernus-bridge.js). v is "seen" (players saw it), "dm" (DM only) or "idea" (never played). */
+   impact {from,to,t,v,who:[entry ids]}: how one campaign shaped another. storyline {id,name,t,v,steps:[{c,t,v,who}]}: one thread followed across campaigns, in order. table {since,story}: when the group started playing, and what came before this world. daily.js (beside campaigns.js) adds memes [{id,file,title,c,who,v}] (images in site/memes/) and quotes [{t,who,c,s?,v}]; ofDay picks one a day. galleries.js adds galleries [{c,groups:[{name,people:[{id,name?,line,quote,v}]}]}], shown on a campaign's page. An entry's ties are its connections as each file gave them ({to,type,why,c}); from is the campaign whose file is loading (load.js sets it), so a campaign's map shows only its own. bridges: functions load.js runs after the files, before ready (avernus-bridge.js). v is "seen" (players saw it), "dm" (DM only) or "idea" (never played). */
 const WORLD=(()=>{
-const C={},S={},E={},table={},memes=[],quotes=[],trivia=[],deeds=[],profiles=[],sheets=[],order=[],timeline=[],rules=[],impacts=[],storylines=[],bridges=[];let done=false;const waiting=[];
+const C={},S={},E={},table={},memes=[],quotes=[],trivia=[],deeds=[],profiles=[],galleries=[],sheets=[],order=[],timeline=[],rules=[],impacts=[],storylines=[],bridges=[];let done=false;const waiting=[];
 const uniq=a=>[...new Set(a)];
 function addEntry(x){
   const e=E[x.id]||(E[x.id]={id:x.id,name:"",kind:"",role:"",facts:[],notes:[],links:[],ties:[],src:[],campaigns:[]});
@@ -16,7 +16,7 @@ function add(d){
   for(const [cid,list] of Object.entries(d.sessions||{}))(S[cid]=S[cid]||[]).push(...list);
   for(const x of d.entries||[])addEntry(x);
   timeline.push(...(d.timeline||[]));rules.push(...(d.rules||[]));impacts.push(...(d.impacts||[]));storylines.push(...(d.storylines||[]));Object.assign(table,d.table||{});
-  memes.push(...(d.memes||[]));quotes.push(...(d.quotes||[]));trivia.push(...(d.trivia||[]));deeds.push(...(d.deeds||[]));profiles.push(...(d.profiles||[]));sheets.push(...(d.sheets||[]));
+  memes.push(...(d.memes||[]));quotes.push(...(d.quotes||[]));trivia.push(...(d.trivia||[]));deeds.push(...(d.deeds||[]));profiles.push(...(d.profiles||[]));galleries.push(...(d.galleries||[]));sheets.push(...(d.sheets||[]));
 }
 /* One pick a day from the date alone (local midnight to midnight), the same for everyone. Each run through the list is shuffled anew, so nothing repeats until everything has had its day. */
 function dayNumber(d=new Date()){return Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5)}
@@ -73,5 +73,5 @@ ${box("Personality traits",p(x.trait))+box("Ideals",p(x.ideal))+box("Bonds",p(x.
 ${box("Spells",(x.spells||[]).length?`${x.cast?`<div class="cscombat cast">${stat("Spellcasting ability",ABIL[x.cast])+stat("Save DC",8+x.pb+mod(x.cast))+stat("Spell attack",sg(x.pb+mod(x.cast)))}</div>`:""}<div class="csspells">${x.spells.map(([n,l])=>`<div><h5>${n?"Level "+n:"Cantrips"}${n&&(x.slots||[])[n-1]?` <small>${x.slots[n-1]} slot${x.slots[n-1]>1?"s":""}</small>`:""}</h5><ul>${l.map(([s,r])=>`<li${r?' class="prep"':""}>${esc(s)}</li>`).join("")}</ul></div>`).join("")}</div>${x.spells.some(l=>l[1].some(s=>s[1]))?`<p class="cskey"><i class="dot on"></i> prepared</p>`:""}`:"")}
 <div class="cstwo">${box("Features and traits",`<ul class="cslist">${(x.feats||[]).map(f=>`<li>${esc(f)}</li>`).join("")}</ul>`)}${box("Equipment",`${x.coin?`<p><b>${esc(x.coin)}</b></p>`:""}<ul class="cslist">${(x.gear||[]).map(f=>`<li>${esc(f)}</li>`).join("")}</ul>`)}</div>
 ${box("Languages",p((x.langs||[]).join(", ")))}${box("Journal and notes",p(x.notes))}</div>`};
-const api={from:"",C,S,E,table,memes,quotes,trivia,triviaHTML,deeds,deedsOf,deedHTML,profiles,profilesOf,profileHTML,sheets,sheetOf,sheetHTML,dayNumber,ofDay,order,timeline,rules,impacts,storylines,bridges,add,facts,byCampaign,npcsHTML,impactsFor,impactHTML,memeHTML,quoteHTML,ready,fire,esc,href,KIND,CKIND,TIES};return api;
+const api={from:"",C,S,E,table,memes,quotes,trivia,triviaHTML,deeds,deedsOf,deedHTML,profiles,galleries,profilesOf,profileHTML,sheets,sheetOf,sheetHTML,dayNumber,ofDay,order,timeline,rules,impacts,storylines,bridges,add,facts,byCampaign,npcsHTML,impactsFor,impactHTML,memeHTML,quoteHTML,ready,fire,esc,href,KIND,CKIND,TIES};return api;
 })();
