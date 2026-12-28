@@ -1,6 +1,6 @@
 /* A campaign's overview: its party with achievement titles, and the campaign in numbers, all worked out from the codex.
    campaignHighlights(WORLD, campaignId) -> {party:[{name,cls,player,id,initials,title,line,won,stat,value}], numbers:[{n,label,href?}]}
-   Needs graph.js (campaignGraph, words, norm, KINDS). Design: docs/2026-12-17-campaign-overview-design.md.
+   Needs graph.js (campaignGraph, words, norm, KINDS). Design: docs/archive/2026-12-17-campaign-overview-design.md.
    A stat is won by whoever holds its highest value outright, at least 2 (a tie or a single one wins nothing); each member gets at most one won title, taking
    the stats in ORDER; a member who wins nothing takes the title of their strongest stat that nobody holds yet, with the bare number. */
 const HIGHLIGHT=(()=>{

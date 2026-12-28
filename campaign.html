@@ -21,6 +21,7 @@
 <script src="world/campaign-map.js"></script>
 <script src="world/highlights.js"></script>
 <script src="gallery.js"></script>
+<script src="scenes.js"></script>
 </head>
 <body>
 <nav class="site" aria-label="Site" data-page="campaign"></nav>
@@ -36,6 +37,10 @@
 <h2>The party</h2><div class="pcs" id="party"></div>
 <div id="npcband" hidden><h2>Notable people</h2><ul class="npcs" id="npcs"></ul></div>
 <dl class="stats" id="numbers"></dl>
+</div></section>
+<section class="band alt" id="sceneband" hidden><div class="wrap">
+<div class="ghead"><h2>Scenes</h2><button id="ssw"></button></div>
+<div class="scards" id="scenes"></div>
 </div></section>
 <section class="band" id="galband" hidden><div class="wrap">
 <div class="ghead"><h2>Portraits</h2><button id="sw"></button></div>
@@ -79,6 +84,8 @@ function draw(){
 <div class="who"><h3>${m.id?`<a href="${W.href("codex.html",m.id)}">${esc(m.name)}</a>`:esc(m.name)}</h3>${m.cls||m.player?`<p class="cls">${esc(m.cls)}${m.cls&&m.player?" · ":""}${m.player?"played by "+esc(m.player):""}</p>`:""}
 ${m.title?`<p class="ach${m.won?" won":""}">${star}<span><b>${esc(m.title)}</b><small>${esc(m.line)}</small></span></p>`:""}${m.id&&W.deedsOf(m.id,id).length?`<ul class="deedchips">${W.deedsOf(m.id,id).map(x=>`<li${x.v=="dm"?' class="dm"':""}><a href="${W.href("codex.html",m.id)}" title="${esc(x.why||"")}">${esc(x.t)}</a></li>`).join("")}</ul>`:""}</div></article>`).join("");
  $("#party").previousElementSibling.hidden=!HL.party.length;
+ /* Scenes from play (world/scenes.js) */
+ const SC=Scenes.of(W,id);Scenes.mount({el:$("#scenes"),sw:$("#ssw"),list:SC});$("#sceneband").hidden=!SC.length;
  /* Large portraits, for the campaigns that have a gallery (world/galleries.js) */
  const gal=Gallery.ofCampaign(W,id),inGal=new Set(gal.flatMap(g=>g.who).map(p=>p.id));
  Gallery.mount({el:$("#gallery"),sw:$("#sw"),groups:gal,h:"h3",link:{text:"Codex",href:i=>W.href("codex.html",i)}});$("#galband").hidden=!gal.length;
@@ -91,7 +98,8 @@ ${m.title?`<p class="ach${m.won?" won":""}">${star}<span><b>${esc(m.title)}</b><
  if(id=="avernus")$("#map").innerHTML='<p><a href="avernus-characters.html">Open the Avernus connection map</a></p>';
  else if(!(map=CampaignMap($("#map"),W,id)))$("#mapband").hidden=true;
  const S=W.S[id]||[];
- $("#sessions").innerHTML=S.length?S.map(s=>`<li${s.v=="dm"?' class="dm"':""}><h3>${esc(s.title||s.code)}</h3><p class="meta">${esc([s.code,s.date].filter(Boolean).join(" · "))}${s.v=="dm"?" · <b>DM only</b>":""}</p>${s.text?`<p>${esc(s.text)}</p>`:""}${s.more?`<details class="more"><summary>The longer account</summary>${s.more.split(/\n\n+/).map(p=>`<p>${esc(p)}</p>`).join("")}</details>`:""}</li>`).join(""):`<li><p class="note">No session notes for this campaign${c.home?": it has its own pages":""}.</p></li>`;
+ $("#sessions").innerHTML=S.length?S.map(s=>`<li data-code="${esc(s.code)}"${s.v=="dm"?' class="dm"':""}><h3>${esc(s.title||s.code)}</h3><p class="meta">${esc([s.code,s.date].filter(Boolean).join(" · "))}${s.v=="dm"?" · <b>DM only</b>":""}</p>${s.text?`<p>${esc(s.text)}</p>`:""}${s.more?`<details class="more"><summary>The longer account</summary>${s.more.split(/\n\n+/).map(p=>`<p>${esc(p)}</p>`).join("")}</details>`:""}</li>`).join(""):`<li><p class="note">No session notes for this campaign${c.home?": it has its own pages":""}.</p></li>`;
+ Scenes.beside($("#sessions"),SC);
  $("#ties").innerHTML=W.impactsFor(id).map(i=>W.impactHTML(i)).join("")||"<li class='note'>None recorded yet.</li>";
  const E=W.byCampaign(id).sort((a,b)=>a.name.localeCompare(b.name));
  $("#entries").innerHTML=E.length?Object.keys(W.KIND).filter(k=>E.some(e=>e.kind==k)).map(k=>`<div><h3>${W.KIND[k]}</h3><ul>${E.filter(e=>e.kind==k).map(e=>`<li><a href="${W.href("codex.html",e.id)}">${esc(e.name)}</a></li>`).join("")}</ul></div>`).join(""):"<p class='note'>Nothing in the codex yet.</p>";

@@ -21,6 +21,23 @@
 .ghead>*{margin-bottom:0}
 @media(max-width:620px){.gcards{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.gcard>.gname,.gcard>.gline,.gcard>.gquote{padding:0 10px}.gcard .gname{font-size:18px}.gcard .gquote{font-size:16px}}
 
+/* Scenes (scenes.js): wide pictures, and a small one beside its session */
+.scards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:24px}
+.scard{display:flex;flex-direction:column;align-items:stretch;height:auto;padding:0 0 18px;border-radius:12px;background:var(--panel);text-align:left;overflow:hidden}
+.alt .scard{background:var(--deep)}
+.scard:hover,.sthumb:hover{border-color:var(--brass)}
+.scard.unmet{border:1px dashed var(--dmc)}
+.scard>span{display:block;padding:0 18px}
+.scard .frame,.sthumb .frame{display:block;aspect-ratio:16/9;padding:0;background:var(--deep);overflow:hidden}
+.scard .frame{margin-bottom:14px}
+.scard .gname{font:700 21px/1.25 Alegreya,Georgia,serif;color:var(--bone)}
+.scard .gline{font-size:16px;line-height:1.4;color:var(--mute);margin-top:2px}
+.scard .sline{font-size:18px;line-height:1.45;color:var(--ink);margin-top:8px}
+.hasscene{display:flow-root}
+.sthumb{float:right;width:260px;height:auto;margin:4px 0 12px 28px;padding:0;border-radius:10px;background:none;overflow:hidden}
+.sthumb .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:620px){.sthumb{float:none;display:block;width:100%;margin:0 0 12px}}
+
 /* One person, filling the screen: nothing of the page shows behind it */
 html:has(dialog.show[open]){overflow:hidden}
 dialog.show{box-sizing:border-box;width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;padding:24px 72px;background:var(--deep);color:var(--ink);overflow:auto}
@@ -43,3 +60,10 @@ dialog.show[open]{display:grid;place-items:center}
  .show .frame{height:min(56vh,calc((100vw - 40px)*4/3))}
  .show .gquote{margin-top:16px}.show .more{margin-top:12px!important}
  .show .x{top:12px;right:12px}.show .go{top:8px}.show .prev{left:8px}.show .next{left:64px;right:auto}}
+/* One scene: the picture as large as fits, the words under it */
+.show.wide .gquote[hidden]{display:none}
+.show.wide figure{grid-template-columns:minmax(0,1fr);gap:20px;justify-items:center;text-align:center;max-width:none}
+.show.wide .frame{aspect-ratio:16/9;height:auto;width:min(100%,calc((100vh - 210px)*16/9))}
+.show.wide .gname{font-size:40px}
+.show.wide .gline{margin-top:8px!important}
+@media(max-width:760px){.show.wide .gname{font-size:28px}.show.wide .gline{font-size:18px}}

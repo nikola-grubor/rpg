@@ -3198,10 +3198,15 @@ WORLD.add({
    "id": "ur-mur",
    "name": "Ur, Mur and Dur",
    "kind": "item",
-   "role": "The dwarven weapons",
+   "role": "Twin hammers and their armour",
    "facts": [
     {
      "t": "Reunited at Hrakhamar and wielded by Xhorace (S1E23). Gathered at the Sunset Mountains they call the dwarven clans to forge the Axe of the Runelords (S2E11).",
+     "v": "seen",
+     "c": "toa"
+    },
+    {
+     "t": "Ur and Mur are twin hammers, each holding a sentient, angry dwarf. One deals radiant damage and the other fire, which Xhorace always wrongly took for necrotic. Dur is the set of armour that goes with them (the DM, 28.12.2026).",
      "v": "seen",
      "c": "toa"
     }
@@ -3232,6 +3237,11 @@ WORLD.add({
     },
     {
      "t": "After Season 2 Ash killed her with the Sword of Kas, at the cost of her own life. Vecna was destroyed for good, or so they think.",
+     "v": "seen",
+     "c": "toa"
+    },
+    {
+     "t": "The last fight was on one of the Chultan islands: the party led her there, away from the Port. She called meteors down from the sky and rained terror on them (the DM, 28.12.2026).",
      "v": "seen",
      "c": "toa"
     }

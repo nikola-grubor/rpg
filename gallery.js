@@ -6,6 +6,7 @@
      link    {text, href(id), open?(id)}: a small link in the full-screen view; open() handles it on the same page
      h       the tag of the group headings ("h2")
      onSwitch(on)  for a page that hides more than cards; with it, the switch always shows
+   Gallery.show(cards, i, {wide}) opens the full-screen view on cards of your own (scenes.js): each has an img and .person {id, name, line, quote?}.
    Gallery.groups(AV) gives the groups from AV.GALLERY, with names and pictures. People with no picture are listed by name.
    Only the picture, name, line and quote are ever shown. */
 const Gallery=(()=>{
@@ -19,10 +20,10 @@ function dialog(){if(box)return box;const d=document.createElement("dialog");d.c
 d.innerHTML='<button type="button" class="x" aria-label="Close">Close</button><button type="button" class="go prev" aria-label="Previous">‹</button><figure><span class="frame"><img alt=""></span><figcaption tabindex="-1" autofocus aria-live="polite"><p class="gname"></p><p class="gline"></p><blockquote class="gquote"></blockquote><p class="more"></p></figcaption></figure><button type="button" class="go next" aria-label="Next">›</button>';
 document.body.appendChild(d);
 const $=s=>d.querySelector(s);box={d,cards:[],i:0,link:null,live:false};
-const draw=()=>{const c=box.cards[box.i],p=c.person;$("img").src=c.querySelector("img").src;$(".gname").textContent=p.name;$(".gline").textContent=p.line;$(".gquote").textContent="“"+p.quote+"”";
+const draw=()=>{const c=box.cards[box.i],p=c.person;$("img").src=c.querySelector("img").src;$(".gname").textContent=p.name;$(".gline").textContent=p.line;$(".gquote").textContent=p.quote?"“"+p.quote+"”":"";$(".gquote").hidden=!p.quote;
 $(".more").innerHTML=box.link?`<a href="${esc(box.link.href(p.id))}">${esc(box.link.text)}</a>`:"";d.querySelectorAll(".go").forEach(b=>b.hidden=box.cards.length<2);d.scrollTop=0};
 const go=n=>{box.i=(box.i+n+box.cards.length)%box.cards.length;draw()};
-box.open=(cards,i,link)=>{Object.assign(box,{cards,i,link,live:true});draw();d.showModal()};
+box.open=(cards,i,link,wide=false)=>{Object.assign(box,{cards,i,link,live:true});d.classList.toggle("wide",wide);d.setAttribute("aria-label",wide?"Scene":"Portrait");draw();d.showModal()};
 /* Closing puts the focus back on the card of the person shown, unless a link leads elsewhere */
 const shut=(focus=true)=>{if(!box.live)return;box.live=false;if(d.open)d.close();if(focus)box.cards[box.i].focus()};box.shut=shut;
 $(".x").onclick=()=>shut();$(".prev").onclick=()=>go(-1);$(".next").onclick=()=>go(1);
@@ -54,4 +55,5 @@ addEventListener("pageshow",e=>{if(e.persisted&&el.mounted===me)set(false)})}
 set(false)}
 /* A campaign's gallery (world/galleries.js): the full 3:4 picture first, <id>-full.jpg, then the round one */
 const ofCampaign=(W,c)=>((W.galleries.find(g=>g.c==c)||{}).groups||[]).map(g=>({name:g.name,who:g.people.filter(p=>W.E[p.id]).map(p=>({...p,name:p.name||W.E[p.id].name,met:p.v=="seen",src:["-full.jpg",".jpg",".png"].map(x=>`portraits/${c}/${p.id}${x}`)}))}));
-return{mount,groups,ofCampaign}})();
+const show=(cards,i,{wide}={})=>dialog().open(cards,i,null,wide);
+return{mount,groups,ofCampaign,show}})();
