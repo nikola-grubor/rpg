@@ -242,13 +242,13 @@ WORLD.add({
       {
        "id": "marlos",
        "line": "Prophet of Elemental Earth. The Little General looked him in the eye",
-       "quote": "Oh, look up, do. Everybody's so shy about it! It's only a face, and I went to a great deal of trouble over it.",
+       "quote": "Look at me. Everyone does, in the end.",
        "v": "seen"
       },
       {
        "id": "ogremoch",
        "line": "The Mountain that Walks, whom they fought at the end",
-       "quote": "Mine. The gold is mine. The hill is mine. The little spoon in your pocket, that was mine as well.",
+       "quote": "You dug. I felt every stroke.",
        "v": "seen"
       }
      ]
