@@ -148,6 +148,23 @@ WORLD.add({
        "v": "seen"
       }
      ]
+    },
+    {
+     "name": "The enemy",
+     "people": [
+      {
+       "id": "ras-nisi",
+       "line": "Once Ubtao's chosen, later lord of the snake people",
+       "quote": "Another hero. Put the sword down, child, and pass me that bottle, the purple one. Then you may tell me why I deserve to die. I collect the reasons.",
+       "v": "seen"
+      },
+      {
+       "id": "acererak",
+       "line": "The archlich who built the Tomb of the Nine Gods",
+       "quote": "I labelled the doors! Honestly, too! And every single one of you opens the wrong one. Do you have any idea what that does to an artist?",
+       "v": "seen"
+      }
+     ]
     }
    ]
   },
@@ -220,6 +237,18 @@ WORLD.add({
        "id": "vanifer",
        "line": "Prophet of Elemental Fire",
        "quote": "You came all this way to be angry at me. How warm.",
+       "v": "seen"
+      },
+      {
+       "id": "marlos",
+       "line": "Prophet of Elemental Earth. The Little General looked him in the eye",
+       "quote": "Oh, look up, do. Everybody's so shy about it! It's only a face, and I went to a great deal of trouble over it.",
+       "v": "seen"
+      },
+      {
+       "id": "ogremoch",
+       "line": "The Mountain that Walks, whom they fought at the end",
+       "quote": "Mine. The gold is mine. The hill is mine. The little spoon in your pocket, that was mine as well.",
        "v": "seen"
       }
      ]
@@ -327,6 +356,12 @@ WORLD.add({
        "line": "The prisoner tied to the tree, the night the dragons came",
        "quote": "You should have kept your armour on.",
        "v": "seen"
+      },
+      {
+       "id": "neronvain",
+       "line": "The green wyrmspeaker, who almost beat them in his cave",
+       "quote": "You're dripping all over my cave. Never mind, never mind. She likes her supper rinsed.",
+       "v": "seen"
       }
      ]
     }
@@ -385,6 +420,12 @@ WORLD.add({
        "id": "numi",
        "line": "The only drow let into Blingdenstone since the massacre",
        "quote": "Someone is behind us. Someone is always behind us.",
+       "v": "seen"
+      },
+      {
+       "id": "aziro",
+       "line": "An elven knight who paid his torturer back",
+       "quote": "No, I don't want to talk about it. Pass me the whetstone.",
        "v": "seen"
       }
      ]

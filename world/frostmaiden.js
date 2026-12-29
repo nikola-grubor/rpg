@@ -421,6 +421,12 @@ WORLD.add({
      "v": "seen",
      "c": "frostmaiden",
      "h": "Gear"
+    },
+    {
+     "t": "Karsus's message, found in Ythrin: the gods directly intervened against Netheril; the phaerimm were made to stop its paradise of magic; the theft of the Tablets of Fate was arranged by a few like-minded gods. \"If I succeed, this will show that the Weave is more fundamental than its users.\" It ends: \"Perfect, now demonstrate it again.\"",
+     "v": "seen",
+     "c": "frostmaiden",
+     "h": "Karsus's message"
     }
    ]
   },

@@ -71,7 +71,7 @@ WORLD.add({
    "role": "PC · fire genasi assassin (died)",
    "facts": [
     {
-     "t": "A fire genasi assassin and rogue, proud, who lost an eye and was turned to stone. His player went on as Ari.",
+     "t": "A fire genasi assassin and rogue, proud, who lost an eye and was turned to stone by Marlos Urnrayle. His player went on as Ari.",
      "v": "seen",
      "c": "pota"
     }
@@ -361,6 +361,45 @@ WORLD.add({
     },
     {
      "t": "Killed Astron in her lair.",
+     "v": "seen",
+     "c": "pota"
+    }
+   ],
+   "links": []
+  },
+  {
+   "id": "marlos",
+   "name": "Marlos Urnrayle",
+   "kind": "person",
+   "role": "Prophet of Elemental Earth",
+   "facts": [
+    {
+     "t": "Turned the Little General to stone.",
+     "v": "seen",
+     "c": "pota"
+    }
+   ],
+   "links": [
+    [
+     "little-general",
+     "enemy",
+     "Marlos turned him to stone"
+    ],
+    [
+     "ogremoch",
+     "pact",
+     "Marlos was his prophet"
+    ]
+   ]
+  },
+  {
+   "id": "ogremoch",
+   "name": "Ogrémoch",
+   "kind": "power",
+   "role": "Elemental Prince of Earth",
+   "facts": [
+    {
+     "t": "The party fought him at the end of the campaign.",
      "v": "seen",
      "c": "pota"
     }
