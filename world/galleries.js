@@ -155,13 +155,13 @@ WORLD.add({
       {
        "id": "ras-nisi",
        "line": "Once Ubtao's chosen, later lord of the snake people",
-       "quote": "Another hero. Put the sword down, child, and pass me that bottle, the purple one. Then you may tell me why I deserve to die. I collect the reasons.",
+       "quote": "I defended a city for a god who left. The snake stayed.",
        "v": "seen"
       },
       {
        "id": "acererak",
        "line": "The archlich who built the Tomb of the Nine Gods",
-       "quote": "I labelled the doors! Honestly, too! And every single one of you opens the wrong one. Do you have any idea what that does to an artist?",
+       "quote": "Nobody leaves my tomb. Some are only slow to notice.",
        "v": "seen"
       }
      ]
@@ -360,7 +360,7 @@ WORLD.add({
       {
        "id": "neronvain",
        "line": "The green wyrmspeaker, who almost beat them in his cave",
-       "quote": "You're dripping all over my cave. Never mind, never mind. She likes her supper rinsed.",
+       "quote": "Mind the water. She is usually hungry by now.",
        "v": "seen"
       }
      ]
@@ -425,7 +425,7 @@ WORLD.add({
       {
        "id": "aziro",
        "line": "An elven knight who paid his torturer back",
-       "quote": "No, I don't want to talk about it. Pass me the whetstone.",
+       "quote": "I kept count. It helped.",
        "v": "seen"
       }
      ]
