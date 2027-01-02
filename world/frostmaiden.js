@@ -942,6 +942,21 @@ WORLD.add({
      "frozenfar",
      "ally",
      "Garret is her friend (E09)"
+    ],
+    [
+     "dugald",
+     "family",
+     "Dugald is her grandfather"
+    ],
+    [
+     "catriona",
+     "family",
+     "Lavender is her daughter"
+    ],
+    [
+     "corin",
+     "family",
+     "Lavender is his daughter"
     ]
    ]
   },
@@ -992,6 +1007,21 @@ WORLD.add({
      "arveiaturace",
      "family",
      "Colin's grandfather rides on the dragon's back (E18)"
+    ],
+    [
+     "dugald",
+     "family",
+     "Dugald is his grandfather"
+    ],
+    [
+     "catriona",
+     "family",
+     "Colin is her son"
+    ],
+    [
+     "corin",
+     "family",
+     "Colin is his son"
     ],
     [
      "yan-c-bin",

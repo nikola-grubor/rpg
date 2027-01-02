@@ -151,6 +151,110 @@ WORLD.add({
    ]
   },
   {
+   "id": "aziro",
+   "name": "Aziro Komonosuke",
+   "kind": "person",
+   "role": "PC (left) · elf fighter, a knight",
+   "facts": [
+    {
+     "t": "Shot at Liara Portyr at Dylan's raising. Broxigar beheaded him, and he burned in black fire and disappeared (S02E43).",
+     "v": "seen",
+     "c": "avernus"
+    }
+   ],
+   "links": []
+  },
+  {
+   "id": "kheledrim",
+   "name": "Khelemdir Enweynys",
+   "kind": "person",
+   "role": "PC · ranger, hunting a traitor commander",
+   "facts": [
+    {
+     "t": "Shot at Dylan Portyr at his raising. Broxigar brought him down. Luekin recognised his old comrade and saved his life (S02E43).",
+     "v": "seen",
+     "c": "avernus"
+    }
+   ],
+   "links": [
+    [
+     "brox",
+     "enemy",
+     "Broxigar brought him down on the roof (S02E43)"
+    ]
+   ]
+  },
+  {
+   "id": "colin",
+   "name": "Colin",
+   "kind": "person",
+   "role": "Lavender's brother, Luekin's apprentice",
+   "facts": [
+    {
+     "t": "Catriona answered the horn of the Cult of the Dragon. Corin died stopping her. Dugald took the children to Icewind Dale.",
+     "v": "seen",
+     "c": "avernus"
+    }
+   ],
+   "links": []
+  },
+  {
+   "id": "lavender",
+   "name": "Lavender",
+   "kind": "person",
+   "role": "Keeper of the lodge journal",
+   "facts": [
+    {
+     "t": "Catriona answered the horn of the Cult of the Dragon. Corin died stopping her. Dugald took the children to Icewind Dale.",
+     "v": "seen",
+     "c": "avernus"
+    }
+   ],
+   "links": []
+  },
+  {
+   "id": "catriona",
+   "name": "Lady Catriona Ibrin",
+   "kind": "person",
+   "role": "Lavender and Colin's mother",
+   "facts": [
+    {
+     "t": "Catriona answered the horn of the Cult of the Dragon. Corin died stopping her. Dugald took the children to Icewind Dale.",
+     "v": "seen",
+     "c": "avernus"
+    }
+   ],
+   "links": []
+  },
+  {
+   "id": "corin",
+   "name": "Sir Corin Rowanmantle",
+   "kind": "person",
+   "role": "Lavender and Colin's father",
+   "facts": [
+    {
+     "t": "Catriona answered the horn of the Cult of the Dragon. Corin died stopping her. Dugald took the children to Icewind Dale.",
+     "v": "seen",
+     "c": "avernus"
+    }
+   ],
+   "links": []
+  },
+  {
+   "id": "dugald",
+   "name": "Dugald Steenie Ibrin",
+   "kind": "person",
+   "role": "Lavender and Colin's grandfather",
+   "facts": [
+    {
+     "t": "Catriona answered the horn of the Cult of the Dragon. Corin died stopping her. Dugald took the children to Icewind Dale.",
+     "v": "seen",
+     "c": "avernus"
+    }
+   ],
+   "links": []
+  },
+  {
    "id": "nemo",
    "name": "Nemo",
    "kind": "person",

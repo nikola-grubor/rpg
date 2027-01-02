@@ -113,7 +113,7 @@ WORLD.add({
     {
      "name": "Numrini'th Yril'Lysaen",
      "player": "Lale",
-     "cls": "Drow (died)"
+     "cls": "Drow"
     }
    ],
    "file": "oota.js",

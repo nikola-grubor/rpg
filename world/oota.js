@@ -1001,10 +1001,15 @@ WORLD.add({
    "id": "numi",
    "name": "Numrini'th Yril'Lysaen",
    "kind": "person",
-   "role": "PC (died) · drow rune carver",
+   "role": "PC · drow rune carver",
    "facts": [
     {
      "t": "Faced paranoia in the dreams and began carving runes. The only drow to enter Blingdenstone since the massacre.",
+     "v": "seen",
+     "c": "oota"
+    },
+    {
+     "t": "He is alive. How he survived isn't known yet.",
      "v": "seen",
      "c": "oota"
     }

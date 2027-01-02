@@ -135,7 +135,7 @@ WORLD.add({
   {
    "who": "numi",
    "c": "oota",
-   "t": "Numrini'th Yril'Lysaen, a drow who faced paranoia in the dreams and began carving runes; the only drow to enter Blingdenstone since the massacre. He died before the end.",
+   "t": "Numrini'th Yril'Lysaen, a drow who faced paranoia in the dreams and began carving runes; the only drow to enter Blingdenstone since the massacre. He is alive.",
    "v": "seen"
   },
   {
