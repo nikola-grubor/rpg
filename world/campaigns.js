@@ -355,7 +355,10 @@ WORLD.add({
      "lavender",
      "colin",
      "ristretto",
-     "xhorace"
+     "xhorace",
+     "dugald",
+     "catriona",
+     "corin"
     ]
    }
   },

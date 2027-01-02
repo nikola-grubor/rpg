@@ -900,6 +900,16 @@ WORLD.add({
      "t": "Would not side with outsiders at the end, for Ninnith's sake.",
      "v": "seen",
      "c": "frostmaiden"
+    },
+    {
+     "t": "Lavender Catriona Ibrin, 19 during the campaign. She and Colin are the last two Ibrin Dragonsouls. Their grandfather fled Cormyr with them and never told them what they are.",
+     "v": "seen",
+     "c": "frostmaiden"
+    },
+    {
+     "t": "Her mother Catriona answered the horn, and her father Corin died stopping her, in Cormyr. Dugald could never bring himself to tell the children.",
+     "v": "seen",
+     "c": "frostmaiden"
     }
    ],
    "links": [
@@ -968,6 +978,21 @@ WORLD.add({
    "facts": [
     {
      "t": "\"Master of Stealth\". A sorcerer of draconic blood who keeps running off after invisible creatures; Luekin took him as an apprentice.",
+     "v": "seen",
+     "c": "frostmaiden"
+    },
+    {
+     "t": "Colin Ibrin. He was 12 during the campaign and is about 15 now, a draconic sorcerer with cold magic, still Luekin's apprentice.",
+     "v": "seen",
+     "c": "frostmaiden"
+    },
+    {
+     "t": "He and Lavender are the last two Ibrin Dragonsouls. Their grandfather fled Cormyr with them and never told them what they are.",
+     "v": "seen",
+     "c": "frostmaiden"
+    },
+    {
+     "t": "His mother Catriona answered the horn, and his father Corin died stopping her, in Cormyr. He didn't know until Luekin told him what he had found (S02E43 of Avernus).",
      "v": "seen",
      "c": "frostmaiden"
     }
@@ -1537,6 +1562,21 @@ WORLD.add({
      "t": "Rose from the snow on the road to Caer-Dineval and came again at Kelvin's Cairn. Lavender and Colin's grandfather rides on her back.",
      "v": "seen",
      "c": "frostmaiden"
+    },
+    {
+     "t": "She was the dragon of their grandfather's dragonsoul. She calls him her master, still carries him on her back, and protects Colin and Lavender.",
+     "v": "seen",
+     "c": "frostmaiden"
+    },
+    {
+     "t": "Dugald's death did not kill her, because she is still partly bonded with him and carries him. It cost her her sight.",
+     "v": "seen",
+     "c": "frostmaiden"
+    },
+    {
+     "t": "Her story of the exile: Tiamat won and called the dragons with her Darkhorn, the Ibrin refused to serve, Cormyr fell into civil war, and the family was cast out. In truth Dugald exiled himself, to save the children.",
+     "v": "seen",
+     "c": "frostmaiden"
     }
    ],
    "links": [
@@ -1554,6 +1594,11 @@ WORLD.add({
      "colin",
      "family",
      "Colin's grandfather rides on the dragon's back (E18)"
+    ],
+    [
+     "dugald",
+     "pact",
+     "His dragonsoul: she carries his body still"
     ]
    ]
   },
@@ -1820,6 +1865,11 @@ WORLD.add({
      "t": "A hunting lodge of Bryn Shander, first hired when the blizzards emptied the larders (E01). Its deeds made it the talk of the town, and Lavender kept its journal.",
      "v": "seen",
      "c": "frostmaiden"
+    },
+    {
+     "t": "Founded by Dugald \"Stone\" Steenie Ibrin after he befriended the winter wolf Garmund. It is now a trust for Lavender and Colin, who grew up on their grandfather's stories.",
+     "v": "seen",
+     "c": "frostmaiden"
     }
    ],
    "links": [
@@ -1937,6 +1987,11 @@ WORLD.add({
      "dzaan",
      "odd",
      "Perished as it explored his tower (E12)"
+    ],
+    [
+     "dugald",
+     "member",
+     "Dugald built it"
     ]
    ]
   },
@@ -2706,6 +2761,126 @@ WORLD.add({
      "koto",
      "",
      "The beast below its pillars (E24)"
+    ]
+   ]
+  },
+  {
+   "id": "dugald",
+   "name": "Dugald Steenie Ibrin",
+   "kind": "person",
+   "role": "Lavender and Colin's grandfather",
+   "facts": [
+    {
+     "t": "\"Stone\" Steenie Ibrin. He befriended the winter wolf Garmund, learned the secrets of the Dale from him and built the lodge.",
+     "v": "seen",
+     "c": "frostmaiden"
+    },
+    {
+     "t": "A Dragonsoul of Cormyr. To save the children he exiled himself and ran with them to Icewind Dale when they were very young. He helped raise them for a while, and never told them that they are Dragonsouls.",
+     "v": "seen",
+     "c": "frostmaiden"
+    },
+    {
+     "t": "Dead. His dragonsoul was the white dragon Arveiaturace. When he died she put him on her back, where she still carries him. Now she protects the children.",
+     "v": "seen",
+     "c": "frostmaiden"
+    },
+    {
+     "t": "Once Dragonsouls are bound to their dragon, the two share pain.",
+     "v": "seen",
+     "c": "frostmaiden"
+    }
+   ],
+   "links": [
+    [
+     "ibrin-lodge",
+     "member",
+     "Dugald built it"
+    ],
+    [
+     "lavender",
+     "family",
+     "Dugald is her grandfather"
+    ],
+    [
+     "colin",
+     "family",
+     "Dugald is his grandfather"
+    ],
+    [
+     "arveiaturace",
+     "pact",
+     "His dragonsoul: she carries his body still"
+    ],
+    [
+     "catriona",
+     "family",
+     "Dugald is her father"
+    ]
+   ]
+  },
+  {
+   "id": "catriona",
+   "name": "Lady Catriona Ibrin",
+   "kind": "person",
+   "role": "Lavender and Colin's mother",
+   "facts": [
+    {
+     "t": "Dugald's daughter, a Dragonsoul of Cormyr. The Cult of the Dragon sounded the Darkhorn years before Tiamat rose, as an early call, and she answered it.",
+     "v": "seen",
+     "c": "frostmaiden"
+    }
+   ],
+   "links": [
+    [
+     "dugald",
+     "family",
+     "Dugald is her father"
+    ],
+    [
+     "lavender",
+     "family",
+     "Lavender is her daughter"
+    ],
+    [
+     "colin",
+     "family",
+     "Colin is her son"
+    ],
+    [
+     "corin",
+     "love",
+     "Husband and wife; Corin died stopping her"
+    ]
+   ]
+  },
+  {
+   "id": "corin",
+   "name": "Sir Corin Rowanmantle",
+   "kind": "person",
+   "role": "Lavender and Colin's father",
+   "facts": [
+    {
+     "t": "A knight of Cormyr, who died stopping his wife from answering the horn.",
+     "v": "seen",
+     "c": "frostmaiden"
+    }
+   ],
+   "links": [
+    [
+     "catriona",
+     "love",
+     "Husband and wife; Corin died stopping her"
+    ],
+    [
+     "lavender",
+     "family",
+     "Lavender is his daughter"
+    ],
+    [
+     "colin",
+     "family",
+     "Colin is his son"
     ]
    ]
   },

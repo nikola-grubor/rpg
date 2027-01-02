@@ -64,6 +64,24 @@ WORLD.add({
        "line": "A tiny dragon in a coffee cup",
        "quote": "You may approach. Slowly. I am full.",
        "v": "seen"
+      },
+      {
+       "id": "dugald",
+       "line": "Lavender and Colin's grandfather",
+       "quote": "If they ask what they are, say they are Ibrins.",
+       "v": "seen"
+      },
+      {
+       "id": "catriona",
+       "line": "Their mother",
+       "quote": "I heard the horn. I hear it still.",
+       "v": "seen"
+      },
+      {
+       "id": "corin",
+       "line": "Their father, a knight of Cormyr",
+       "quote": "I swore to stand between her and harm. I kept my word.",
+       "v": "seen"
       }
      ]
     },
