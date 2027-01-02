@@ -8,12 +8,13 @@
      onSwitch(on)  for a page that hides more than cards; with it, the switch always shows
    Gallery.show(cards, i, {wide}) opens the full-screen view on cards of your own (scenes.js): each has an img and .person {id, name, line, quote?}.
    Gallery.groups(AV) gives the groups from AV.GALLERY, with names and pictures. People with no picture are listed by name.
+   A person's "later" {pic, name, line, quote} is a second card for what may still happen: always behind the switch, and never on the player site.
    Only the picture, name, line and quote are ever shown. */
 const Gallery=(()=>{
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 /* Avernus portraits first, then the other campaigns' */
 const CAMPS=["avernus","frostmaiden","toa","pota"],pics=id=>CAMPS.flatMap(c=>[`portraits/${c}/${id}.jpg`,`portraits/${c}/${id}.png`]);
-const groups=AV=>(AV.GALLERY.groups||AV.GALLERY).map(g=>({name:g.name,who:g.who.map(w=>({...w,name:w.name||AV.byId[w.id][1],src:pics(w.id)}))}));
+const groups=AV=>(AV.GALLERY.groups||AV.GALLERY).map(g=>({name:g.name,who:g.who.flatMap(w=>[{...w,name:w.name||AV.byId[w.id][1],src:pics(w.id)},...(w.later?[{...w.later,id:w.id,met:false,src:pics(w.later.pic)}]:[])])}));
 let box=null;
 /* The full-screen view: one <dialog> for the page. cards: the group's cards, as they are on the page now. */
 function dialog(){if(box)return box;const d=document.createElement("dialog");d.className="show";d.setAttribute("aria-label","Portrait");
